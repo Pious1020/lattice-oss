@@ -1,0 +1,99 @@
+[project]
+name = "lattice"
+version = "0.1.0"
+description = "AI-native mechanical design-run system. Assembly-first. Design state is the source of truth."
+license = "Apache-2.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "lattice-advanced-cad",
+    "lattice-design-state",
+    "lattice-assembly-graph",
+    "lattice-cad-feature-tools",
+    "lattice-cad-runner",
+    "lattice-dfma",
+    "lattice-engineering-workspaces",
+    "lattice-geometry-evidence",
+    "lattice-validator",
+    "lattice-bom",
+    "lattice-model-router",
+    "lattice-agent-orchestrator",
+    "lattice-onshape",
+    "lattice-evals",
+    "lattice-common",
+    "lattice-cad-ir",
+    "lattice-cad-generation",
+    "lattice-virtual-cad",
+    "lattice-package-builder",
+    "lattice-recipe-library",
+    "lattice-design-intent",
+    "lattice-generation-loop",
+    "lattice-design-planner",
+    "lattice-assembly-composer",
+    "lattice-research-tools",
+    "lattice-tool-runtime",
+]
+
+[project.scripts]
+lattice = "agent_orchestrator.cli:main"
+recipe-library = "recipe_library.cli:main"
+
+[project.optional-dependencies]
+cad = ["cadquery>=2.4"]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.uv.workspace]
+members = ["packages/*", "apps/api"]
+
+[tool.uv.sources]
+lattice-advanced-cad = { workspace = true }
+lattice-design-state = { workspace = true }
+lattice-assembly-graph = { workspace = true }
+lattice-cad-feature-tools = { workspace = true }
+lattice-cad-runner = { workspace = true }
+lattice-dfma = { workspace = true }
+lattice-engineering-workspaces = { workspace = true }
+lattice-geometry-evidence = { workspace = true }
+lattice-validator = { workspace = true }
+lattice-bom = { workspace = true }
+lattice-model-router = { workspace = true }
+lattice-agent-orchestrator = { workspace = true }
+lattice-onshape = { workspace = true }
+lattice-evals = { workspace = true }
+lattice-common = { workspace = true }
+lattice-cad-ir = { workspace = true }
+lattice-cad-generation = { workspace = true }
+lattice-virtual-cad = { workspace = true }
+lattice-package-builder = { workspace = true }
+lattice-recipe-library = { workspace = true }
+lattice-design-intent = { workspace = true }
+lattice-generation-loop = { workspace = true }
+lattice-design-planner = { workspace = true }
+lattice-assembly-composer = { workspace = true }
+lattice-research-tools = { workspace = true }
+lattice-tool-runtime = { workspace = true }
+
+[tool.lattice.package]
+publish = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "packages", "apps"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+# Vendored upstream recipe sources are data, not our code — lint the
+# normalizer and its outputs, never the raw/quarantined vendor scripts.
+extend-exclude = [
+    "packages/recipe-library/recipe_library/corpus/raw",
+    "packages/recipe-library/recipe_library/corpus/quarantine",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["lattice_meta"]

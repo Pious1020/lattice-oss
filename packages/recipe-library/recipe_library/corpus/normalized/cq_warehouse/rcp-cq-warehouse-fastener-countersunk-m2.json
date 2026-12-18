@@ -1,0 +1,84 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "fastener",
+    "head_countersunk",
+    "subtractive",
+    "threaded_shank"
+  ],
+  "compatibility": {
+    "features": [
+      "fastener",
+      "head_countersunk"
+    ],
+    "interface_kinds": [
+      "threaded_shank"
+    ],
+    "part_family": "fastener",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Countersunk head fastener M2",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "bfd99b022ca9dd5bb0f67c84634dd7ac5f96702ab3f9989c158323bc956c1840",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 0,
+    "marker": "class SocketHeadCapScrew",
+    "numeric_literals_seen": 430,
+    "top_level_assignments_seen": 3
+  },
+  "parameters": [
+    {
+      "default": 4.0,
+      "key": "head_diameter_mm",
+      "kind": "number",
+      "maximum": 16.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 1.1,
+      "key": "head_height_mm",
+      "kind": "number",
+      "maximum": 4.4,
+      "minimum": 0.275,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 8.0,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 40.0,
+      "minimum": 3.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 2.0,
+      "key": "shank_diameter_mm",
+      "kind": "number",
+      "maximum": 2.5,
+      "minimum": 1.5,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "src/cq_warehouse/fastener.py",
+  "raw_sha256": "250fcfc0ddc9d8d626abd2647c6fc40e2ac269557539ca104c502bc82cb29274",
+  "recipe_id": "rcp-cq-warehouse-fastener-countersunk-m2",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cq_warehouse",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "daa46507ecc429c0e2dce11d9d5ffd09b12a42af",
+  "upstream_url": "https://github.com/gumyr/cq_warehouse"
+}

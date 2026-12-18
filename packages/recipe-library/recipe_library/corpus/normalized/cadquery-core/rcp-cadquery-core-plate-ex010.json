@@ -1,0 +1,93 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "cadquery_core_example",
+    "planar_mount",
+    "plate",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "cadquery_core_example",
+      "plate"
+    ],
+    "interface_kinds": [
+      "planar_mount"
+    ],
+    "part_family": "plate",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Ex010 Defining an Edge with a Spline",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "b26183f1769d6d541998d20de0613753b50c3d648e2e26a425b354a93a4951e4",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 1,
+    "marker": "import cadquery as cq",
+    "numeric_literals_seen": 19,
+    "top_level_assignments_seen": 4
+  },
+  "parameters": [
+    {
+      "default": 4.0,
+      "key": "hole_diameter_mm",
+      "kind": "number",
+      "maximum": 20.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 18.56,
+      "key": "hole_spacing_mm",
+      "kind": "number",
+      "maximum": 100.0,
+      "minimum": 4.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 69.6,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 400.0,
+      "minimum": 10.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 4.0,
+      "key": "thickness_mm",
+      "kind": "number",
+      "maximum": 30.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 46.4,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 400.0,
+      "minimum": 10.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/Ex010_Defining_an_Edge_with_a_Spline.py",
+  "raw_sha256": "ce1e7fcca54e345b0df797ee88a9501b1ef686416cc4b8640011f957590de90c",
+  "recipe_id": "rcp-cadquery-core-plate-ex010",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cadquery-core",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "3e34909cee8e595b4ff69b5350a0f90f9e6466c4",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

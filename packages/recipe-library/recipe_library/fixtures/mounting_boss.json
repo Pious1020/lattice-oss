@@ -1,0 +1,144 @@
+{
+  "recipe_id": "fixture.mounting_boss",
+  "name": "Parametric Mounting Boss",
+  "description": "Printable enclosure or equipment mounting boss with a round or hex body, base flange, optional radial gussets, and one normalized blind screw interface that preserves wall and center-web material.",
+  "category": "fixtures/mounting",
+  "module": "mounting_boss",
+  "function": "build_mounting_boss",
+  "parameters": {
+    "height": {
+      "type": "number",
+      "default": 12.0,
+      "minimum": 2.0,
+      "maximum": 200.0,
+      "unit": "mm",
+      "description": "Requested overall height from the base mounting face; grows when needed to retain the center web."
+    },
+    "body_diameter": {
+      "type": "number",
+      "default": 10.0,
+      "minimum": 2.0,
+      "maximum": 200.0,
+      "unit": "mm",
+      "description": "Round outside diameter or hex across-flats width; grows around the selected hardware envelope and wall."
+    },
+    "body_shape": {
+      "type": "string",
+      "default": "round",
+      "enum": [
+        "round",
+        "hex"
+      ],
+      "description": "Boss body profile."
+    },
+    "flange_diameter": {
+      "type": "number",
+      "default": 18.0,
+      "minimum": 4.0,
+      "maximum": 300.0,
+      "unit": "mm",
+      "description": "Requested circular base-flange diameter; grows to surround the body and edge margin."
+    },
+    "flange_thickness": {
+      "type": "number",
+      "default": 2.4,
+      "minimum": 0.8,
+      "maximum": 50.0,
+      "unit": "mm",
+      "description": "Base-flange thickness."
+    },
+    "flange_edge_margin": {
+      "type": "number",
+      "default": 2.0,
+      "minimum": 0.8,
+      "maximum": 30.0,
+      "unit": "mm",
+      "description": "Minimum radial material beyond the body envelope."
+    },
+    "gusset_count": {
+      "type": "integer",
+      "default": 4,
+      "minimum": 0,
+      "maximum": 8,
+      "description": "Evenly spaced radial gussets; zero produces an ungusseted boss."
+    },
+    "gusset_thickness": {
+      "type": "number",
+      "default": 2.0,
+      "minimum": 0.8,
+      "maximum": 30.0,
+      "unit": "mm",
+      "description": "Tangential thickness of each printable triangular gusset."
+    },
+    "gusset_height": {
+      "type": "number",
+      "default": 7.0,
+      "minimum": 1.0,
+      "maximum": 190.0,
+      "unit": "mm",
+      "description": "Requested gusset top height from the base mounting face."
+    },
+    "screw_type": {
+      "type": "string",
+      "default": "M3",
+      "enum": [
+        "M2",
+        "M2.5",
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "description": "Metric hardware size normalized through hardware.py."
+    },
+    "hole_style": {
+      "type": "string",
+      "default": "heat_set",
+      "enum": [
+        "clearance",
+        "tapped",
+        "heat_set",
+        "counterbore",
+        "countersink"
+      ],
+      "description": "Standard axial screw-interface style from hardware.py."
+    },
+    "hole_depth": {
+      "type": "number",
+      "default": 8.0,
+      "minimum": 0.5,
+      "maximum": 100.0,
+      "unit": "mm",
+      "description": "Requested blind axial depth; clamped for a functional recess and retained center web."
+    },
+    "wall_thickness": {
+      "type": "number",
+      "default": 1.6,
+      "minimum": 0.8,
+      "maximum": 30.0,
+      "unit": "mm",
+      "description": "Minimum radial wall outside the complete hole or recess envelope."
+    },
+    "center_web": {
+      "type": "number",
+      "default": 1.2,
+      "minimum": 0.8,
+      "maximum": 20.0,
+      "unit": "mm",
+      "description": "Solid material retained between the blind interface and base mounting face."
+    }
+  },
+  "feature_tags": [
+    "base_mounting_face",
+    "hardware_interface",
+    "gusset_faces",
+    "boss_outline"
+  ],
+  "tags": [
+    "mounting-boss",
+    "enclosure",
+    "equipment-mount",
+    "parametric",
+    "printable",
+    "hardware-standard"
+  ]
+}

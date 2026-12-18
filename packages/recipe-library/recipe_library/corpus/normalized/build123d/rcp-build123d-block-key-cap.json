@@ -1,0 +1,84 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "block",
+    "build123d_example",
+    "planar_mount",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "block",
+      "build123d_example"
+    ],
+    "interface_kinds": [
+      "planar_mount"
+    ],
+    "part_family": "block",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "build123d key cap translation",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "607b19b49c79833990b0ed4209b86880dafb4e668ecfc5f3115e616db5768e48",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 0,
+    "marker": "build123d",
+    "numeric_literals_seen": 39,
+    "top_level_assignments_seen": 0
+  },
+  "parameters": [
+    {
+      "default": 8.0,
+      "key": "bore_diameter_mm",
+      "kind": "number",
+      "maximum": 40.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 14.88,
+      "key": "height_mm",
+      "kind": "number",
+      "maximum": 100.0,
+      "minimum": 2.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 62.0,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 300.0,
+      "minimum": 5.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 37.2,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 300.0,
+      "minimum": 5.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/key_cap.py",
+  "raw_sha256": "b3e60ac27fbd3ce647abfd6a884712b469092912a6687aa937718ccf49d1ffa8",
+  "recipe_id": "rcp-build123d-block-key-cap",
+  "retrieval_date": "2026-07-14",
+  "source_name": "build123d",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "72cecc0f8950507e6cf4d150b0413ca4c7561d6d",
+  "upstream_url": "https://github.com/gumyr/build123d"
+}

@@ -1,0 +1,39 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "hollow",
+    "cavity",
+    "shell",
+    "shelled",
+    "housing",
+    "enclosure",
+    "wall",
+    "thin",
+    "box",
+    "open"
+  ],
+  "compatibility": {
+    "features": [],
+    "interface_kinds": [],
+    "part_family": "shelled_housing",
+    "processes": [
+      "subtractive"
+    ]
+  },
+  "display_name": "Shelled Thin Wall Housing",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "ed49f2f12815385335fc60ca5ad0c4a0b92ec0307f2d87fde8d644d7f83a39c2",
+  "parameter_extraction": "authored",
+  "parameters": [],
+  "raw_path": "lattice-authored/rcp-lattice-shelled-housing.py",
+  "raw_sha256": "ed49f2f12815385335fc60ca5ad0c4a0b92ec0307f2d87fde8d644d7f83a39c2",
+  "recipe_id": "rcp-lattice-shelled-housing",
+  "retrieval_date": "2026-08-06",
+  "source_name": "lattice-rich",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "n/a",
+  "upstream_url": "https://github.com/Pious1020/lattice"
+}

@@ -1,0 +1,160 @@
+{
+  "recipe_id": "fixture.slotted_mounting_plate",
+  "name": "Slotted Mounting Plate",
+  "description": "Rounded adapter plate with two to eight hardware-aware elongated adjustment slots in a linear row or two-column rectangular layout. Unsafe counts, pitches, recess depths, edge clearances, and center openings are clamped to preserve printable ligaments.",
+  "category": "fixtures/mounting",
+  "module": "slotted_mounting_plate",
+  "function": "build_slotted_mounting_plate",
+  "parameters": {
+    "plate_width": {
+      "type": "number",
+      "default": 80.0,
+      "minimum": 12.0,
+      "maximum": 1000.0,
+      "description": "Requested plate width in millimetres; expands when needed to retain slot and opening edge ligaments."
+    },
+    "plate_height": {
+      "type": "number",
+      "default": 52.0,
+      "minimum": 12.0,
+      "maximum": 1000.0,
+      "description": "Requested plate height in millimetres; expands when needed to retain slot and opening edge ligaments."
+    },
+    "plate_thickness": {
+      "type": "number",
+      "default": 4.0,
+      "minimum": 1.2,
+      "maximum": 40.0,
+      "description": "Plate thickness in millimetres; grows to retain the canonical recess depth plus a smaller-slot throat."
+    },
+    "corner_radius": {
+      "type": "number",
+      "default": 4.0,
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "description": "Outside corner radius in millimetres, constrained by the protected edge margin."
+    },
+    "slot_count": {
+      "type": "integer",
+      "default": 4,
+      "minimum": 2,
+      "maximum": 8,
+      "description": "Number of elongated adjustment slots."
+    },
+    "slot_layout": {
+      "type": "string",
+      "default": "rectangular",
+      "enum": [
+        "linear",
+        "rectangular"
+      ],
+      "description": "Linear row or two-column rectangular slot arrangement."
+    },
+    "slot_orientation": {
+      "type": ["string", "number"],
+      "default": "vertical",
+      "examples": ["x", "horizontal", "longitudinal", "y", "vertical", "transverse", 45.0],
+      "description": "Long axis of each slot, expressed by a supported axis name or an angle in degrees."
+    },
+    "layout_axis": {
+      "type": "string",
+      "default": "x",
+      "enum": [
+        "x",
+        "y"
+      ],
+      "description": "Array direction for the linear layout."
+    },
+    "slot_length": {
+      "type": "number",
+      "default": 16.0,
+      "minimum": 2.0,
+      "maximum": 120.0,
+      "description": "Overall end-to-end through-slot length in millimetres; the hardware width sets its safe minimum."
+    },
+    "slot_pitch": {
+      "type": "number",
+      "default": 34.0,
+      "minimum": 1.2,
+      "maximum": 200.0,
+      "description": "Linear center pitch or rectangular column pitch in millimetres."
+    },
+    "row_pitch": {
+      "type": ["number", "null"],
+      "default": 28.0,
+      "minimum": 1.2,
+      "maximum": 200.0,
+      "description": "Rectangular-layout row pitch in millimetres; null reuses slot_pitch."
+    },
+    "edge_margin": {
+      "type": "number",
+      "default": 4.0,
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "description": "Requested material margin from the widest slot envelope to every outside edge."
+    },
+    "screw_type": {
+      "type": "string",
+      "default": "M3",
+      "enum": [
+        "M2",
+        "M2.5",
+        "M3",
+        "M4",
+        "M5"
+      ],
+      "description": "Canonical metric fastener size used to derive slot and head-entry widths."
+    },
+    "hole_style": {
+      "type": "string",
+      "default": "clearance",
+      "enum": [
+        "clearance",
+        "tapped",
+        "heat_set",
+        "counterbore",
+        "countersink"
+      ],
+      "description": "Hardware entry style; widened styles preserve the shaft slot's screw-center travel."
+    },
+    "center_opening": {
+      "type": "boolean",
+      "default": false,
+      "description": "Cut a centered rounded rectangular adapter opening while preserving slot ligaments."
+    },
+    "opening_width": {
+      "type": "number",
+      "default": 30.0,
+      "minimum": 2.4,
+      "maximum": 600.0,
+      "description": "Requested center-opening width in millimetres."
+    },
+    "opening_height": {
+      "type": "number",
+      "default": 20.0,
+      "minimum": 2.4,
+      "maximum": 600.0,
+      "description": "Requested center-opening height in millimetres."
+    },
+    "opening_corner_radius": {
+      "type": "number",
+      "default": 2.0,
+      "minimum": 0.0,
+      "maximum": 100.0,
+      "description": "Center-opening corner radius in millimetres."
+    }
+  },
+  "feature_tags": [
+    "mounting_face",
+    "adjustment_slots",
+    "adapter_outline"
+  ],
+  "tags": [
+    "mounting-plate",
+    "slotted",
+    "adjustable",
+    "adapter",
+    "parametric",
+    "m2-m5"
+  ]
+}

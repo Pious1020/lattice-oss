@@ -1,0 +1,86 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "enclosure",
+    "lid_lip",
+    "planar_mount",
+    "shell",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "enclosure",
+      "lid_lip",
+      "shell"
+    ],
+    "interface_kinds": [
+      "planar_mount"
+    ],
+    "part_family": "enclosure",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Parametric enclosure size 5",
+  "license_spdx": "MIT",
+  "normalized_sha256": "5850ecc2c0574177180d6c4654c2f327e48e2beada0ac9306df27e9fadc06cdc",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 0,
+    "marker": "p_outerWidth",
+    "numeric_literals_seen": 36,
+    "top_level_assignments_seen": 27
+  },
+  "parameters": [
+    {
+      "default": 40.25,
+      "key": "height_mm",
+      "kind": "number",
+      "maximum": 200.0,
+      "minimum": 8.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 138.0,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 500.0,
+      "minimum": 20.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 2.0,
+      "key": "wall_mm",
+      "kind": "number",
+      "maximum": 8.0,
+      "minimum": 0.8,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 92.0,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 500.0,
+      "minimum": 20.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/Parametric_Enclosure.py",
+  "raw_sha256": "60c7eaf2a6952ce0ba79d6d3fb288ff08595f7bd56d2915fad3480bf7371d654",
+  "recipe_id": "rcp-cadquery-contrib-enclosure-size-05",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cadquery-contrib",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "06b5e50a87fcf6808859f33d84e224fce675f8d7",
+  "upstream_url": "https://github.com/CadQuery/cadquery-contrib"
+}

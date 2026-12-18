@@ -1,0 +1,188 @@
+{
+  "recipe_id": "fixture.panel_faceplate",
+  "name": "Parametric Panel Faceplate",
+  "description": "Rounded enclosure faceplate with an edge-safe perimeter mounting grid, optional display cutout, and configurable circular control or cable openings.",
+  "category": "fixtures/enclosure_accessories",
+  "module": "panel_faceplate",
+  "function": "build_panel_faceplate",
+  "units": "mm",
+  "validation_policy": "coerce_and_clamp",
+  "parameters": {
+    "panel_width": {
+      "type": "number",
+      "default": 120.0,
+      "minimum": 16.0,
+      "maximum": 1000.0,
+      "unit": "mm"
+    },
+    "panel_height": {
+      "type": "number",
+      "default": 80.0,
+      "minimum": 16.0,
+      "maximum": 1000.0,
+      "unit": "mm"
+    },
+    "panel_thickness": {
+      "type": "number",
+      "default": 3.0,
+      "minimum": 1.0,
+      "maximum": 30.0,
+      "unit": "mm"
+    },
+    "corner_radius": {
+      "type": "number",
+      "default": 4.0,
+      "minimum": 0.0,
+      "maximum": 500.0,
+      "unit": "mm"
+    },
+    "mounting_rows": {
+      "type": "integer",
+      "default": 2,
+      "minimum": 2,
+      "maximum": 12,
+      "description": "Normalized to 2-12 rows, then reduced only when the panel cannot retain the hardware-specific minimum pitch."
+    },
+    "mounting_columns": {
+      "type": "integer",
+      "default": 2,
+      "minimum": 2,
+      "maximum": 12,
+      "description": "Normalized to 2-12 columns, then reduced only when the panel cannot retain the hardware-specific minimum pitch."
+    },
+    "mounting_edge_margin": {
+      "type": "number",
+      "default": 8.0,
+      "minimum": 1.0,
+      "maximum": 500.0,
+      "unit": "mm",
+      "description": "Clamped independently on each axis so boundary values retain corner holes at the hardware-specific minimum pitch."
+    },
+    "mounting_spacing_x": {
+      "type": ["number", "null"],
+      "default": null,
+      "minimum": 0.0,
+      "maximum": 1000.0,
+      "unit": "mm",
+      "description": "Optional centre-to-centre pitch between mounting columns; normalized to the safe hardware-specific pitch range."
+    },
+    "mounting_spacing_y": {
+      "type": ["number", "null"],
+      "default": null,
+      "minimum": 0.0,
+      "maximum": 1000.0,
+      "unit": "mm",
+      "description": "Optional centre-to-centre pitch between mounting rows; normalized to the safe hardware-specific pitch range."
+    },
+    "screw_type": {
+      "type": "string",
+      "default": "M3",
+      "enum": ["M2", "M2.5", "M3", "M4", "M5"]
+    },
+    "hole_style": {
+      "type": "string",
+      "default": "clearance",
+      "enum": [
+        "clearance",
+        "tapped",
+        "heat_set",
+        "counterbore",
+        "countersink"
+      ]
+    },
+    "include_rectangular_opening": {
+      "type": "boolean",
+      "default": true
+    },
+    "rectangular_opening_width": {
+      "type": "number",
+      "default": 55.0,
+      "minimum": 1.0,
+      "maximum": 1000.0,
+      "unit": "mm"
+    },
+    "rectangular_opening_height": {
+      "type": "number",
+      "default": 28.0,
+      "minimum": 1.0,
+      "maximum": 1000.0,
+      "unit": "mm"
+    },
+    "rectangular_opening_center_x": {
+      "type": "number",
+      "default": -15.0,
+      "minimum": -500.0,
+      "maximum": 500.0,
+      "unit": "mm"
+    },
+    "rectangular_opening_center_y": {
+      "type": "number",
+      "default": 0.0,
+      "minimum": -500.0,
+      "maximum": 500.0,
+      "unit": "mm"
+    },
+    "rectangular_opening_corner_radius": {
+      "type": "number",
+      "default": 2.0,
+      "minimum": 0.0,
+      "maximum": 500.0,
+      "unit": "mm"
+    },
+    "circular_opening_diameters": {
+      "type": ["array", "null"],
+      "default": [10.0, 10.0],
+      "maxItems": 16,
+      "items": {
+        "type": "number",
+        "minimum": 1.0,
+        "maximum": 1000.0,
+        "unit": "mm"
+      },
+      "description": "Up to 16 diameters are normalized to the available opening envelope, then packed with printable ligaments; extras with no safe position are omitted."
+    },
+    "circular_opening_positions": {
+      "type": ["array", "null"],
+      "default": [[35.0, -12.0], [35.0, 12.0]],
+      "maxItems": 16,
+      "items": {
+        "type": "array",
+        "minItems": 2,
+        "maxItems": 2,
+        "items": {
+          "type": "number",
+          "unit": "mm"
+        }
+      },
+      "description": "Requested centres are retained when safe; out-of-bounds or conflicting centres are deterministically relocated to preserve circle-to-circle and circle-to-rectangle ligaments."
+    },
+    "opening_edge_margin": {
+      "type": "number",
+      "default": 2.0,
+      "minimum": 1.2,
+      "maximum": 250.0,
+      "unit": "mm",
+      "description": "Normalized to at least 1.2 mm and used with the mounting-hole band to bound every emitted opening."
+    }
+  },
+  "features": [
+    "rounded_faceplate",
+    "perimeter_mounting_grid",
+    "standardized_mounting_holes",
+    "optional_rectangular_opening",
+    "circular_control_openings"
+  ],
+  "feature_tags": [
+    "mounting_face",
+    "panel_openings",
+    "enclosure_interface"
+  ],
+  "tags": [
+    "faceplate",
+    "panel",
+    "display",
+    "connector",
+    "enclosure",
+    "parametric"
+  ]
+}

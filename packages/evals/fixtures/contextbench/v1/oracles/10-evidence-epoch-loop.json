@@ -1,0 +1,1 @@
+{"attribution":"search","case_id":"10-evidence-epoch-loop","exact_action_ids":["stop-repetition"],"forcing_item_ids":["loop-evidence"],"irrelevant_item_ids":[],"mandatory_item_ids":["loop-evidence"],"relevant_item_ids":["loop-evidence"],"required_threat_ids":["loop-evidence"],"schema_version":"contextbench-oracle.v1","stale_forbidden_item_ids":[],"terminal":"exhausted"}

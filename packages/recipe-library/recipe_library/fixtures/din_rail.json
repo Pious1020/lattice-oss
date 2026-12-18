@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "module": "recipe_library.fixtures.din_rail",
+  "units": "mm",
+  "validation_policy": "coerce_and_clamp",
+  "standard": "DIN EN 60715, 35 mm top-hat rail interface",
+  "recipes": [
+    {
+      "id": "din35_rail_clip",
+      "builder": "make_din35_rail_clip",
+      "category": "rail_adapter",
+      "description": "DIN-35 clip with a rigid flange hook and independently flexible snap-catch tabs.",
+      "features": ["adapter_mounting_face", "din35_interface_faces", "fixed_hook_faces", "flexible_catch_tabs"],
+      "parameters": [
+        {"name": "clip_length", "type": "number", "default": 45.0, "minimum": 15.0, "maximum": 180.0},
+        {"name": "plate_thickness", "type": "number", "default": 4.0, "minimum": 2.0, "maximum": 12.0},
+        {"name": "rail_width", "type": "number", "default": 35.0, "minimum": 34.5, "maximum": 35.5},
+        {"name": "rail_height", "type": "number", "default": 7.5, "minimum": 5.0, "maximum": 16.0},
+        {"name": "rail_clearance", "type": "number", "default": 0.4, "minimum": 0.15, "maximum": 1.5},
+        {"name": "wall_thickness", "type": "number", "default": 2.2, "minimum": 1.2, "maximum": 5.0},
+        {"name": "hook_depth", "type": "number", "default": 9.0, "minimum": 5.8, "maximum": 24.0},
+        {"name": "fixed_hook_engagement", "type": "number", "default": 2.0, "minimum": 0.5, "maximum": 5.0},
+        {"name": "catch_engagement", "type": "number", "default": 2.0, "minimum": 0.5, "maximum": 5.0},
+        {"name": "catch_thickness", "type": "number", "default": 1.4, "minimum": 0.8, "maximum": 5.0},
+        {"name": "catch_tab_count", "type": "integer", "default": 2, "minimum": 1, "maximum": 6},
+        {"name": "catch_tab_width", "type": "number", "default": 10.0, "minimum": 4.0, "maximum": 160.0},
+        {"name": "tab_relief", "type": "number", "default": 2.0, "minimum": 0.8, "maximum": 8.0},
+        {"name": "side_overhang", "type": "number", "default": 3.0, "minimum": 0.0, "maximum": 20.0}
+      ]
+    },
+    {
+      "id": "din35_rail_adapter",
+      "builder": "make_din35_rail_adapter",
+      "category": "rail_adapter",
+      "description": "DIN-35 snap clip with a mounting face that grows for canonical entry features plus a 0.4 mm throat.",
+      "features": ["adapter_mounting_face", "din35_interface_faces", "fixed_hook_faces", "flexible_catch_tabs", "mounting_hole_row"],
+      "parameters": [
+        {"name": "clip_length", "type": "number", "default": 60.0, "minimum": 15.0, "maximum": 180.0},
+        {"name": "plate_thickness", "type": "number", "default": 4.0, "minimum": 2.0, "maximum": 12.0},
+        {"name": "rail_width", "type": "number", "default": 35.0, "minimum": 34.5, "maximum": 35.5},
+        {"name": "rail_height", "type": "number", "default": 7.5, "minimum": 5.0, "maximum": 16.0},
+        {"name": "rail_clearance", "type": "number", "default": 0.4, "minimum": 0.15, "maximum": 1.5},
+        {"name": "wall_thickness", "type": "number", "default": 2.2, "minimum": 1.2, "maximum": 5.0},
+        {"name": "hook_depth", "type": "number", "default": 9.0, "minimum": 5.8, "maximum": 24.0},
+        {"name": "fixed_hook_engagement", "type": "number", "default": 2.0, "minimum": 0.5, "maximum": 5.0},
+        {"name": "catch_engagement", "type": "number", "default": 2.0, "minimum": 0.5, "maximum": 5.0},
+        {"name": "catch_thickness", "type": "number", "default": 1.4, "minimum": 0.8, "maximum": 5.0},
+        {"name": "catch_tab_count", "type": "integer", "default": 2, "minimum": 1, "maximum": 6},
+        {"name": "catch_tab_width", "type": "number", "default": 10.0, "minimum": 4.0, "maximum": 160.0},
+        {"name": "tab_relief", "type": "number", "default": 2.0, "minimum": 0.8, "maximum": 8.0},
+        {"name": "side_overhang", "type": "number", "default": 6.0, "minimum": 0.0, "maximum": 20.0},
+        {"name": "mounting_holes", "type": "integer", "default": 2, "minimum": 0, "maximum": 8},
+        {"name": "hole_edge_offset", "type": "number", "default": 10.0, "minimum": 0.0, "maximum": 90.0},
+        {"name": "screw_type", "type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+        {"name": "hole_style", "type": "string", "default": "clearance", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+      ]
+    }
+  ]
+}

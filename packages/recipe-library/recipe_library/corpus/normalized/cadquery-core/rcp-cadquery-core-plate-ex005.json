@@ -1,0 +1,93 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "cadquery_core_example",
+    "planar_mount",
+    "plate",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "cadquery_core_example",
+      "plate"
+    ],
+    "interface_kinds": [
+      "planar_mount"
+    ],
+    "part_family": "plate",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Ex005 Extruded Lines and Arcs",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "e985058281aa028793f24b5fd32bb8f2a4e786e1127ace2a5b1e86e50100ab37",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 1,
+    "marker": "import cadquery as cq",
+    "numeric_literals_seen": 14,
+    "top_level_assignments_seen": 3
+  },
+  "parameters": [
+    {
+      "default": 4.0,
+      "key": "hole_diameter_mm",
+      "kind": "number",
+      "maximum": 20.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 21.12,
+      "key": "hole_spacing_mm",
+      "kind": "number",
+      "maximum": 100.0,
+      "minimum": 4.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 79.2,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 400.0,
+      "minimum": 10.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 4.0,
+      "key": "thickness_mm",
+      "kind": "number",
+      "maximum": 30.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 52.8,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 400.0,
+      "minimum": 10.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/Ex005_Extruded_Lines_and_Arcs.py",
+  "raw_sha256": "c71bb9fa62945e3bbaf8a673c095a388b1aa97bdddf51182ea8215fc1751c43d",
+  "recipe_id": "rcp-cadquery-core-plate-ex005",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cadquery-core",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "3e34909cee8e595b4ff69b5350a0f90f9e6466c4",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

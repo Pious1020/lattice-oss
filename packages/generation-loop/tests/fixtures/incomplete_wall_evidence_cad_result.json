@@ -1,0 +1,428 @@
+{
+  "containment_backend": "darwin-sandbox",
+  "error": null,
+  "error_type": null,
+  "facts": {
+    "bbox_mm": {
+      "max": [
+        7.5,
+        26.0,
+        26.0
+      ],
+      "min": [
+        -7.5,
+        -26.0,
+        -26.0
+      ]
+    },
+    "build_seconds": 0.007431542035192251,
+    "center_of_mass": [
+      0.0,
+      -3.950992194022665e-14,
+      -6.594027515144965e-16
+    ],
+    "exports": {
+      "step": "/Users/piousvir/Developer/work/lattice-universal-engineering-production-closure/gearbox/a-two-stage-spur-gearbox-with-20260803-040703/.work-intermediate-shaft-bearing-b/gen/runs/generated-09cd2bc91afefcc54bc0/20260803T091648.674858Z-b0f6b396/artifacts/part.step",
+      "stl": "/Users/piousvir/Developer/work/lattice-universal-engineering-production-closure/gearbox/a-two-stage-spur-gearbox-with-20260803-040703/.work-intermediate-shaft-bearing-b/gen/runs/generated-09cd2bc91afefcc54bc0/20260803T091648.674858Z-b0f6b396/artifacts/part.stl"
+    },
+    "hole_probes": [],
+    "is_valid": true,
+    "measured_geometry": {
+      "facts": {
+        "bounding_box_mm": {
+          "x_max": 7.5,
+          "x_min": -7.5,
+          "x_size": 15.0,
+          "y_max": 26.0,
+          "y_min": -26.0,
+          "y_size": 52.0,
+          "z_max": 26.0,
+          "z_min": -26.0,
+          "z_size": 52.0
+        },
+        "center_of_mass_mm": [
+          0.0,
+          4.20052854311874e-13,
+          -4.781216734459294e-16
+        ],
+        "coordinate_convention": "right-handed-z-up",
+        "cylindrical_surface_count": 1,
+        "cylindrical_surfaces": [
+          {
+            "artifact_sha256": "1b20ac89c2c57ab1fac0a04b3f528c9f271e2f0cbf0a88fc4fb822ff780aa45c",
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "blind": false,
+            "center_mm": [
+              0.0,
+              1.227186710799e-13,
+              -3.093440491541e-16
+            ],
+            "circumferential_coverage_complete": true,
+            "depth_mm": 15.0,
+            "diameter_mm": 25.0,
+            "face_index": 1,
+            "face_indices": [
+              1
+            ],
+            "feature_kind": "through_hole",
+            "is_internal": true,
+            "length_mm": 15.0,
+            "measurement_method": "BREP cylinder and end material classification",
+            "measurement_method_version": "occ-step-measurement/v2",
+            "openness": {
+              "classification_offset_mm": 9.999999999999999e-06,
+              "end_points_mm": [
+                [
+                  -7.5,
+                  1.227186710799e-13,
+                  -3.093440491541e-16
+                ],
+                [
+                  7.5,
+                  1.227186710799e-13,
+                  -3.093440491541e-16
+                ]
+              ],
+              "negative_axis_end": "open",
+              "positive_axis_end": "open"
+            },
+            "radius_mm": 12.5,
+            "solid_id": "solid-f7d519b097a8cfc5db28",
+            "through": true,
+            "topology_refs": [
+              {
+                "index": 1,
+                "kind": "face",
+                "solid_id": "solid-f7d519b097a8cfc5db28"
+              }
+            ],
+            "uncertainty_mm": 1e-06
+          }
+        ],
+        "hole_count": 1,
+        "hole_probe_results": [],
+        "holes": [
+          {
+            "artifact_sha256": "1b20ac89c2c57ab1fac0a04b3f528c9f271e2f0cbf0a88fc4fb822ff780aa45c",
+            "axis": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "blind": false,
+            "center_mm": [
+              0.0,
+              1.227186710799e-13,
+              -3.093440491541e-16
+            ],
+            "circumferential_coverage_complete": true,
+            "depth_mm": 15.0,
+            "diameter_mm": 25.0,
+            "face_index": 1,
+            "face_indices": [
+              1
+            ],
+            "feature_kind": "through_hole",
+            "is_internal": true,
+            "length_mm": 15.0,
+            "measurement_method": "BREP cylinder and end material classification",
+            "measurement_method_version": "occ-step-measurement/v2",
+            "openness": {
+              "classification_offset_mm": 9.999999999999999e-06,
+              "end_points_mm": [
+                [
+                  -7.5,
+                  1.227186710799e-13,
+                  -3.093440491541e-16
+                ],
+                [
+                  7.5,
+                  1.227186710799e-13,
+                  -3.093440491541e-16
+                ]
+              ],
+              "negative_axis_end": "open",
+              "positive_axis_end": "open"
+            },
+            "radius_mm": 12.5,
+            "solid_id": "solid-f7d519b097a8cfc5db28",
+            "through": true,
+            "topology_refs": [
+              {
+                "index": 1,
+                "kind": "face",
+                "solid_id": "solid-f7d519b097a8cfc5db28"
+              }
+            ],
+            "uncertainty_mm": 1e-06
+          }
+        ],
+        "is_valid": true,
+        "kind": "verified_step_measurements",
+        "length_unit": "mm",
+        "measurement_method_version": "occ-step-measurement/v2",
+        "minimum_wall_solid_id": null,
+        "minimum_wall_thickness_coordinate_mm": null,
+        "minimum_wall_thickness_mm": null,
+        "oriented_bounding_box_mm": {
+          "axes": [
+            [
+              -1.8577972640897413e-19,
+              3.8094114824881406e-05,
+              0.9999999992744192
+            ],
+            [
+              -3.1383708162934217e-18,
+              0.9999999992744192,
+              -3.8094114824881406e-05
+            ],
+            [
+              1.0,
+              3.13837789113051e-18,
+              1.85660172815937e-19
+            ]
+          ],
+          "center_mm": [
+            1.3156684855268842e-30,
+            8.326405175930583e-16,
+            -4.621518504731513e-16
+          ],
+          "method": "OpenCascade.BRepBndLib.AddOBB(optimal=true)",
+          "method_version": "occ-step-measurement/v2",
+          "size_mm": [
+            52.0000002,
+            52.0000002,
+            15.0000002
+          ],
+          "uncertainty_mm": 1e-07
+        },
+        "scalar_measurements": {
+          "bounding_box_fill_ratio": 0.603861962785416,
+          "center_of_mass_x_mm": 0.0,
+          "center_of_mass_y_mm": 4.20052854311874e-13,
+          "center_of_mass_z_mm": -4.781216734459294e-16,
+          "conical_face_count": 0.0,
+          "convex_hull_fill_ratio": 0.7688609467455625,
+          "cylindrical_face_count": 2.0,
+          "deepest_hole_mm": 15.0,
+          "distinct_hole_diameter_count": 1.0,
+          "edge_count": 6.0,
+          "face_count": 4.0,
+          "freeform_face_count": 0.0,
+          "inner_boundary_count": 2.0,
+          "largest_hole_diameter_mm": 25.0,
+          "oriented_size_max_mm": 52.0000002,
+          "oriented_size_mid_mm": 52.0000002,
+          "oriented_size_min_mm": 15.0000002,
+          "planar_face_count": 2.0,
+          "smallest_hole_diameter_mm": 25.0,
+          "spherical_face_count": 0.0,
+          "surface_area_mm2": 6894.2250783030395,
+          "toroidal_face_count": 0.0,
+          "vertex_count": 4.0
+        },
+        "solid_count": 1,
+        "solid_policy": "all_relevant_solids",
+        "solids": [
+          {
+            "aabb_mm": {
+              "x_max": 7.5,
+              "x_min": -7.5,
+              "x_size": 15.0,
+              "y_max": 26.0,
+              "y_min": -26.0,
+              "y_size": 52.0,
+              "z_max": 26.0,
+              "z_min": -26.0,
+              "z_size": 52.0
+            },
+            "artifact_sha256": "1b20ac89c2c57ab1fac0a04b3f528c9f271e2f0cbf0a88fc4fb822ff780aa45c",
+            "center_of_mass_mm": [
+              0.0,
+              4.20052854311874e-13,
+              -4.781216734459294e-16
+            ],
+            "geometry_fingerprint": "86b6a08445e3912fa4874aec25a75e16c26b7d5f437bd507facddd7c8677164a",
+            "is_valid": true,
+            "obb_mm": {
+              "axes": [
+                [
+                  -1.8577972640897413e-19,
+                  3.8094114824881406e-05,
+                  0.9999999992744192
+                ],
+                [
+                  -3.1383708162934217e-18,
+                  0.9999999992744192,
+                  -3.8094114824881406e-05
+                ],
+                [
+                  1.0,
+                  3.13837789113051e-18,
+                  1.85660172815937e-19
+                ]
+              ],
+              "center_mm": [
+                1.3156684855268842e-30,
+                8.326405175930583e-16,
+                -4.621518504731513e-16
+              ],
+              "method": "OpenCascade.BRepBndLib.AddOBB(optimal=true)",
+              "method_version": "occ-step-measurement/v2",
+              "size_mm": [
+                52.0000002,
+                52.0000002,
+                15.0000002
+              ],
+              "uncertainty_mm": 1e-07
+            },
+            "solid_id": "solid-f7d519b097a8cfc5db28",
+            "source_transform": {
+              "coordinate_convention": "right-handed-z-up",
+              "length_unit": "mm",
+              "matrix_3x4": [
+                [
+                  1.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                [
+                  0.0,
+                  0.0,
+                  1.0,
+                  0.0
+                ]
+              ]
+            },
+            "topology_ordinal": 0,
+            "topology_path": "root/0",
+            "volume_mm3": 24492.641725549962
+          }
+        ],
+        "source_sha256": "1b20ac89c2c57ab1fac0a04b3f528c9f271e2f0cbf0a88fc4fb822ff780aa45c",
+        "source_size_bytes": 9620,
+        "topology_duplicate_groups": [],
+        "volume_mm3": 24492.641725549962,
+        "wall_thickness_evidence_complete": false,
+        "wall_thickness_probes": [
+          {
+            "error": "probe point is not on an unambiguous solid boundary",
+            "id": "face-normal-0002",
+            "normal": [
+              -1.0,
+              -0.0,
+              -0.0
+            ],
+            "point_mm": [
+              -7.5,
+              -3.552713678800501e-14,
+              -2.670109511443013e-15
+            ],
+            "solid_id": "solid-f7d519b097a8cfc5db28",
+            "source": "automatic_face_normal",
+            "status": "not_evaluable"
+          },
+          {
+            "error": "probe point is not on an unambiguous solid boundary",
+            "id": "face-normal-0003",
+            "normal": [
+              1.0,
+              0.0,
+              0.0
+            ],
+            "point_mm": [
+              7.5,
+              -3.552713678800501e-14,
+              -2.670109511443013e-15
+            ],
+            "solid_id": "solid-f7d519b097a8cfc5db28",
+            "source": "automatic_face_normal",
+            "status": "not_evaluable"
+          }
+        ],
+        "wall_thickness_scope": "incomplete_automatic_face_centers",
+        "wall_thickness_solid_summaries": [
+          {
+            "coverage": {
+              "adequate": false,
+              "bounded": true,
+              "method": "incomplete_automatic_face_centers",
+              "sample_count": 2
+            },
+            "measurement_method_version": "occ-step-measurement/v2",
+            "minimum_wall_thickness_coordinate_mm": null,
+            "minimum_wall_thickness_mm": null,
+            "solid_id": "solid-f7d519b097a8cfc5db28",
+            "uncertainty_mm": 1e-07,
+            "wall_thickness_coverage": {
+              "adequate": false,
+              "bounded": true,
+              "coverage_fraction": 0.0,
+              "critical_zone_ids": [],
+              "evaluated_sample_count": 0,
+              "maximum_sample_spacing_mm": null,
+              "requested_sample_count": 2,
+              "required_coverage_fraction": 1.0,
+              "scope": "incomplete_automatic_face_centers"
+            },
+            "wall_thickness_evidence_complete": false,
+            "wall_thickness_measurement_method_version": "occ-step-measurement/v2",
+            "wall_thickness_probes": [
+              {
+                "error": "probe point is not on an unambiguous solid boundary",
+                "id": "face-normal-0002",
+                "normal": [
+                  -1.0,
+                  -0.0,
+                  -0.0
+                ],
+                "point_mm": [
+                  -7.5,
+                  -3.552713678800501e-14,
+                  -2.670109511443013e-15
+                ],
+                "source": "automatic_face_normal",
+                "status": "not_evaluable"
+              },
+              {
+                "error": "probe point is not on an unambiguous solid boundary",
+                "id": "face-normal-0003",
+                "normal": [
+                  1.0,
+                  0.0,
+                  0.0
+                ],
+                "point_mm": [
+                  7.5,
+                  -3.552713678800501e-14,
+                  -2.670109511443013e-15
+                ],
+                "source": "automatic_face_normal",
+                "status": "not_evaluable"
+              }
+            ],
+            "wall_thickness_scope": "incomplete_automatic_face_centers",
+            "wall_thickness_uncertainty_mm": 1e-07
+          }
+        ]
+      },
+      "status": "ok"
+    },
+    "min_wall_mm_est": 13.584018601078396,
+    "solid_count": 1,
+    "volume_mm3": 24492.64172554942
+  },
+  "status": "ok",
+  "traceback": null
+}

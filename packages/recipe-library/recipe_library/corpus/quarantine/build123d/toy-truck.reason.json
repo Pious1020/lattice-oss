@@ -1,0 +1,6 @@
+{
+  "raw_path": "examples/toy_truck.py",
+  "reason": "toy_truck is a multi-part colored assembly with joints; flattening it to one build(params) result would discard its assembly semantics",
+  "reason_code": "unsupported_multi_part_assembly",
+  "source_name": "build123d"
+}

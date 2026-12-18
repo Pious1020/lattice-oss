@@ -1,0 +1,1716 @@
+{
+  "briefs": [
+    {
+      "archetype": "plate_with_hole_pattern",
+      "brief": "Create a single rectangular mounting plate 120 mm long, 80 mm wide, and 6 mm thick with 5 mm outside corner radii. Add four 8 mm diameter through-holes. Their centers form a 90 mm by 50 mm rectangular pattern centered on the plate, so the hole centers are at x = +/-45 mm and y = +/-25 mm from the plate center.",
+      "checkable": [
+        "120 x 80 x 6 mm overall envelope",
+        "four 8 mm through-holes",
+        "90 x 50 mm centered hole pattern",
+        "5 mm outside corner radii"
+      ],
+      "checks": [
+        {
+          "check_kind": "overall_envelope",
+          "claim": "Plate overall envelope is 120 x 80 x 6 mm.",
+          "expected": {
+            "size_mm": [
+              120.0,
+              80.0,
+              6.0
+            ]
+          },
+          "id": "plate-overall-envelope",
+          "required_assertion_ids": [
+            "size_mm"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "size_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "hole_pattern_metrology",
+          "claim": "Four 8 mm through-holes form a centered 90 x 50 mm rectangle.",
+          "expected": {
+            "hole_count": 4,
+            "hole_diameter_mm": 8.0,
+            "rectangular_spacing_mm": [
+              90.0,
+              50.0
+            ]
+          },
+          "id": "plate-hole-pattern-check",
+          "required_assertion_ids": [
+            "hole_count",
+            "hole_diameter",
+            "rectangular_spacing"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "diameter_tolerance_mm": 0.1,
+              "spacing_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "hole_count": "count",
+            "hole_diameter_mm": "mm",
+            "rectangular_spacing_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "corner_radius_metrology",
+          "claim": "Four outside corners have 5 mm radii.",
+          "expected": {
+            "corner_count": 4,
+            "corner_radius_mm": 5.0
+          },
+          "id": "plate-corner-radii",
+          "required_assertion_ids": [
+            "corner_radius",
+            "corner_count"
+          ],
+          "scoreability": "unscoreable",
+          "tolerance": {
+            "kind": "unscoreable",
+            "source": "not_applicable",
+            "values": {}
+          },
+          "units": {
+            "corner_count": "count",
+            "corner_radius_mm": "mm"
+          },
+          "unscoreable_reason": "The immutable CAD verification report has no corner-radius metrology assertion."
+        }
+      ],
+      "exercises": [
+        "planar profile extrusion",
+        "through-hole subtraction",
+        "rectangular pattern placement",
+        "outside edge fillets"
+      ],
+      "id": "plate-hole-pattern"
+    },
+    {
+      "archetype": "orthogonal_bracket",
+      "brief": "Create a one-piece right-angle mounting bracket with uniform 6 mm thickness. The horizontal base is 80 mm long by 50 mm wide. The vertical flange rises 60 mm from one 50 mm-wide end of the base and is 50 mm wide. Add two 8 mm diameter through-holes through the base on its centerline, 50 mm apart and symmetric about the base center. Add two 8 mm diameter through-holes through the vertical flange, 30 mm apart horizontally and centered 30 mm above the base top face.",
+      "checkable": [
+        "80 x 50 mm base and 60 mm flange height",
+        "uniform 6 mm thickness",
+        "two base holes at 50 mm spacing",
+        "two flange holes at 30 mm spacing"
+      ],
+      "checks": [
+        {
+          "check_kind": "orthogonal_bracket_metrology",
+          "claim": "Horizontal base is 80 x 50 mm with 6 mm thickness.",
+          "expected": {
+            "length_mm": 80.0,
+            "thickness_mm": 6.0,
+            "width_mm": 50.0
+          },
+          "id": "bracket-base-geometry",
+          "required_assertion_ids": [
+            "base_geometry"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "dimension_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "length_mm": "mm",
+            "thickness_mm": "mm",
+            "width_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "orthogonal_bracket_metrology",
+          "claim": "Vertical flange is 50 mm wide, 60 mm high, and 6 mm thick.",
+          "expected": {
+            "height_mm": 60.0,
+            "thickness_mm": 6.0,
+            "width_mm": 50.0
+          },
+          "id": "bracket-flange-geometry",
+          "required_assertion_ids": [
+            "flange_geometry"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "dimension_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "height_mm": "mm",
+            "thickness_mm": "mm",
+            "width_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "orthogonal_bracket_metrology",
+          "claim": "Two 8 mm base holes are spaced 50 mm apart.",
+          "expected": {
+            "hole_count": 2,
+            "hole_diameter_mm": 8.0,
+            "spacing_mm": 50.0
+          },
+          "id": "bracket-base-hole-pattern",
+          "required_assertion_ids": [
+            "base_hole_pattern"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "dimension_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "hole_count": "count",
+            "hole_diameter_mm": "mm",
+            "spacing_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "orthogonal_bracket_metrology",
+          "claim": "Two 8 mm flange holes are spaced 30 mm apart.",
+          "expected": {
+            "hole_count": 2,
+            "hole_diameter_mm": 8.0,
+            "spacing_mm": 30.0
+          },
+          "id": "bracket-flange-hole-pattern",
+          "required_assertion_ids": [
+            "flange_hole_pattern"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "dimension_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "hole_count": "count",
+            "hole_diameter_mm": "mm",
+            "spacing_mm": "mm"
+          },
+          "unscoreable_reason": null
+        }
+      ],
+      "exercises": [
+        "orthogonal joined solids",
+        "feature placement on two planes",
+        "multi-direction through-holes",
+        "one-piece topology"
+      ],
+      "id": "right-angle-bracket"
+    },
+    {
+      "archetype": "tube_and_flange",
+      "brief": "Create a hollow straight tube with a bolted flange at one end. The tube is 80 mm long, 40 mm outside diameter, and 30 mm inside diameter. The flange is coaxial, 80 mm outside diameter, and 8 mm thick, with its outer face flush with the tube end. Add six 7 mm diameter through-holes equally spaced on a 60 mm pitch-circle diameter. Keep the 30 mm bore open through both the tube and flange.",
+      "checkable": [
+        "40 mm OD and 30 mm ID tube",
+        "80 mm tube length",
+        "80 x 8 mm flange",
+        "six 7 mm holes on 60 mm PCD"
+      ],
+      "checks": [
+        {
+          "check_kind": "tube_profile_metrology",
+          "claim": "Tube is 80 mm long with 40 mm OD and 30 mm ID.",
+          "expected": {
+            "inside_diameter_mm": 30.0,
+            "length_mm": 80.0,
+            "outside_diameter_mm": 40.0
+          },
+          "id": "tube-profile",
+          "required_assertion_ids": [
+            "length",
+            "outside_diameter",
+            "inside_diameter"
+          ],
+          "scoreability": "unscoreable",
+          "tolerance": {
+            "kind": "unscoreable",
+            "source": "not_applicable",
+            "values": {}
+          },
+          "units": {
+            "inside_diameter_mm": "mm",
+            "length_mm": "mm",
+            "outside_diameter_mm": "mm"
+          },
+          "unscoreable_reason": "The report has no tube-profile metrology assertion."
+        },
+        {
+          "check_kind": "flange_profile_metrology",
+          "claim": "Flange is 80 mm OD and 8 mm thick.",
+          "expected": {
+            "outside_diameter_mm": 80.0,
+            "thickness_mm": 8.0
+          },
+          "id": "flange-profile",
+          "required_assertion_ids": [
+            "outside_diameter",
+            "thickness"
+          ],
+          "scoreability": "unscoreable",
+          "tolerance": {
+            "kind": "unscoreable",
+            "source": "not_applicable",
+            "values": {}
+          },
+          "units": {
+            "outside_diameter_mm": "mm",
+            "thickness_mm": "mm"
+          },
+          "unscoreable_reason": "The report has no flange-profile metrology assertion."
+        },
+        {
+          "check_kind": "hole_pattern_metrology",
+          "claim": "Six 7 mm holes are evenly spaced on a 60 mm pitch circle.",
+          "expected": {
+            "bolt_circle_diameter_mm": 60.0,
+            "evenly_spaced": true,
+            "hole_count": 6,
+            "hole_diameter_mm": 7.0
+          },
+          "id": "flange-bolt-pattern",
+          "required_assertion_ids": [
+            "hole_count",
+            "hole_diameter",
+            "bolt_circle_diameter",
+            "pattern_evenness"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "angular_tolerance_deg": 2.0,
+              "diameter_tolerance_mm": 0.1,
+              "pattern_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "bolt_circle_diameter_mm": "mm",
+            "evenly_spaced": "boolean",
+            "hole_count": "count",
+            "hole_diameter_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "axial_bore_metrology",
+          "claim": "The 30 mm axial bore remains open through tube and flange.",
+          "expected": {
+            "bore_diameter_mm": 30.0,
+            "bore_through": true
+          },
+          "id": "tube-continuous-bore",
+          "required_assertion_ids": [
+            "bore_diameter",
+            "bore_throughness"
+          ],
+          "scoreability": "unscoreable",
+          "tolerance": {
+            "kind": "unscoreable",
+            "source": "not_applicable",
+            "values": {}
+          },
+          "units": {
+            "bore_diameter_mm": "mm",
+            "bore_through": "boolean"
+          },
+          "unscoreable_reason": "The report has no continuous-bore assertion for a tube and flange assembly."
+        }
+      ],
+      "exercises": [
+        "coaxial hollow geometry",
+        "annular flange union",
+        "circular bolt-hole pattern",
+        "continuous axial bore"
+      ],
+      "id": "tube-bolted-flange"
+    },
+    {
+      "archetype": "thin_walled_enclosure",
+      "brief": "Create a single-piece open-top rectangular electronics enclosure. The outside dimensions are 100 mm long, 70 mm wide, and 40 mm high. Use 3 mm wall thickness and a 3 mm bottom thickness, with a fully open top. Add four internal cylindrical mounting bosses rising from the inside floor, each 8 mm outside diameter and 8 mm tall above the floor, with a 3 mm diameter blind pilot hole 6 mm deep. Place the boss axes 10 mm from their two nearest inside walls.",
+      "checkable": [
+        "100 x 70 x 40 mm outside envelope",
+        "3 mm side and bottom thickness",
+        "open top",
+        "four 8 x 8 mm bosses with 3 x 6 mm blind holes"
+      ],
+      "checks": [
+        {
+          "check_kind": "overall_envelope",
+          "claim": "Enclosure outside envelope is 100 x 70 x 40 mm.",
+          "expected": {
+            "size_mm": [
+              100.0,
+              70.0,
+              40.0
+            ]
+          },
+          "id": "enclosure-overall-envelope",
+          "required_assertion_ids": [
+            "size_mm"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "size_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "open_top_enclosure_metrology",
+          "claim": "Side walls and bottom are each 3 mm thick.",
+          "expected": {
+            "bottom_thickness_mm": 3.0,
+            "wall_thickness_mm": 3.0
+          },
+          "id": "enclosure-wall-bottom-thickness",
+          "required_assertion_ids": [
+            "wall_thickness",
+            "bottom_thickness"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "bottom_thickness_mm": "mm",
+            "wall_thickness_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "open_top_enclosure_metrology",
+          "claim": "The top is fully open.",
+          "expected": {
+            "open_top": true
+          },
+          "id": "enclosure-open-top",
+          "required_assertion_ids": [
+            "open_top"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "exact",
+            "source": "test_author",
+            "values": {}
+          },
+          "units": {
+            "open_top": "boolean"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "open_top_enclosure_metrology",
+          "claim": "Four 8 x 8 mm bosses contain 3 x 6 mm blind pilot holes.",
+          "expected": {
+            "boss_count": 4,
+            "boss_diameter_mm": 8.0,
+            "boss_height_mm": 8.0,
+            "pilot_blind": true,
+            "pilot_depth_mm": 6.0,
+            "pilot_diameter_mm": 3.0
+          },
+          "id": "enclosure-boss-pilots",
+          "required_assertion_ids": [
+            "boss_count",
+            "boss_diameter",
+            "boss_height",
+            "pilot_diameter",
+            "pilot_depth"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "boss_count": "count",
+            "boss_diameter_mm": "mm",
+            "boss_height_mm": "mm",
+            "pilot_blind": "boolean",
+            "pilot_depth_mm": "mm",
+            "pilot_diameter_mm": "mm"
+          },
+          "unscoreable_reason": null
+        }
+      ],
+      "exercises": [
+        "shell or cavity construction",
+        "uniform thin walls",
+        "internal additive bosses",
+        "blind holes and inside-face references"
+      ],
+      "id": "open-top-enclosure"
+    },
+    {
+      "archetype": "revolved_part",
+      "brief": "Create one coaxial stepped shaft with three consecutive cylindrical sections: 30 mm length at 20 mm diameter, then 40 mm length at 30 mm diameter, then 20 mm length at 16 mm diameter. Add a continuous 8 mm diameter axial through-bore. Add a 1 mm by 45 degree chamfer to both outside end edges. The total shaft length is 90 mm.",
+      "checkable": [
+        "90 mm total length",
+        "20/30/16 mm ordered diameters",
+        "30/40/20 mm ordered section lengths",
+        "8 mm through-bore and two 1 mm chamfers"
+      ],
+      "checks": [
+        {
+          "check_kind": "stepped_profile_metrology",
+          "claim": "Stepped shaft has the requested ordered sections, total length, and through-bore.",
+          "expected": {
+            "allow_reversed_order": true,
+            "bore_diameter_mm": 8.0,
+            "bore_through": true,
+            "step_diameters_mm": [
+              20.0,
+              30.0,
+              16.0
+            ],
+            "step_lengths_mm": [
+              30.0,
+              40.0,
+              20.0
+            ],
+            "total_length_mm": 90.0
+          },
+          "id": "shaft-stepped-profile",
+          "required_assertion_ids": [
+            "step_diameters",
+            "step_lengths",
+            "total_length",
+            "bore_diameter",
+            "bore_throughness"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "diameter_tolerance_mm": 0.1,
+              "length_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "allow_reversed_order": "boolean",
+            "bore_diameter_mm": "mm",
+            "bore_through": "boolean",
+            "step_diameters_mm": "mm",
+            "step_lengths_mm": "mm",
+            "total_length_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "chamfer_metrology",
+          "claim": "Both outside end edges have 1 mm by 45 degree chamfers.",
+          "expected": {
+            "chamfer_angle_deg": 45.0,
+            "chamfer_count": 2,
+            "chamfer_size_mm": 1.0
+          },
+          "id": "shaft-end-chamfers",
+          "required_assertion_ids": [
+            "chamfer_count",
+            "chamfer_size",
+            "chamfer_angle"
+          ],
+          "scoreability": "unscoreable",
+          "tolerance": {
+            "kind": "unscoreable",
+            "source": "not_applicable",
+            "values": {}
+          },
+          "units": {
+            "chamfer_angle_deg": "degree",
+            "chamfer_count": "count",
+            "chamfer_size_mm": "mm"
+          },
+          "unscoreable_reason": "The report has no chamfer count, size, and angle assertion."
+        }
+      ],
+      "exercises": [
+        "revolved or coaxial stepped profile",
+        "axial section sequencing",
+        "continuous bore",
+        "end chamfers"
+      ],
+      "id": "stepped-hollow-shaft"
+    },
+    {
+      "archetype": "patterned_radial_part",
+      "brief": "Create a single 12-blade radial impeller. Use a 60 mm outside-diameter by 6 mm thick back plate, a central hub 20 mm outside diameter and 18 mm tall measured from the back plate rear face, and an 8 mm diameter through-bore on the axis. Add exactly 12 straight radial blades on the front face, equally spaced by 30 degrees. Each blade is 2 mm thick, extends radially from 12 mm to 28 mm radius, and rises 10 mm above the front face of the back plate.",
+      "checkable": [
+        "60 x 6 mm back plate",
+        "20 mm OD hub and 8 mm bore",
+        "exactly 12 blades at 30 degree spacing",
+        "blade 12-to-28 mm radial span and 10 mm height"
+      ],
+      "checks": [
+        {
+          "check_kind": "radial_impeller_metrology",
+          "claim": "Back plate is 60 mm OD and 6 mm thick.",
+          "expected": {
+            "back_plate_thickness_mm": 6.0,
+            "outside_diameter_mm": 60.0
+          },
+          "id": "impeller-back-plate",
+          "required_assertion_ids": [
+            "outside_diameter",
+            "thickness"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "back_plate_thickness_mm": "mm",
+            "outside_diameter_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "radial_impeller_metrology",
+          "claim": "Hub is 20 mm OD and 18 mm tall with an 8 mm through-bore.",
+          "expected": {
+            "bore_diameter_mm": 8.0,
+            "bore_through": true,
+            "hub_diameter_mm": 20.0,
+            "hub_height_mm": 18.0
+          },
+          "id": "impeller-hub-bore",
+          "required_assertion_ids": [
+            "hub_diameter",
+            "hub_height",
+            "bore_diameter"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "bore_diameter_mm": "mm",
+            "bore_through": "boolean",
+            "hub_diameter_mm": "mm",
+            "hub_height_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "radial_blade_pattern",
+          "claim": "The impeller has exactly 12 radial blades.",
+          "expected": {
+            "blade_count": 12
+          },
+          "id": "impeller-blade-count",
+          "required_assertion_ids": [
+            "blade_count"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "exact",
+            "source": "test_author",
+            "values": {}
+          },
+          "units": {
+            "blade_count": "count"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "radial_impeller_metrology",
+          "claim": "Twelve blades are equally spaced by 30 degrees.",
+          "expected": {
+            "angular_spacing_deg": 30.0,
+            "blade_count": 12
+          },
+          "id": "impeller-blade-spacing",
+          "required_assertion_ids": [
+            "blade_count",
+            "angular_spacing"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "angular_tolerance_deg": 2.0
+            }
+          },
+          "units": {
+            "angular_spacing_deg": "degree",
+            "blade_count": "count"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "radial_impeller_metrology",
+          "claim": "Blades are 2 mm thick, span radii 12 to 28 mm, and rise 10 mm.",
+          "expected": {
+            "blade_height_mm": 10.0,
+            "blade_thickness_mm": 2.0,
+            "inner_radius_mm": 12.0,
+            "outer_radius_mm": 28.0
+          },
+          "id": "impeller-blade-geometry",
+          "required_assertion_ids": [
+            "blade_thickness",
+            "radial_span",
+            "blade_height"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "blade_height_mm": "mm",
+            "blade_thickness_mm": "mm",
+            "inner_radius_mm": "mm",
+            "outer_radius_mm": "mm"
+          },
+          "unscoreable_reason": null
+        }
+      ],
+      "exercises": [
+        "radial feature construction",
+        "twelve-instance polar pattern",
+        "hub, plate, and blade union",
+        "axis-aligned bore"
+      ],
+      "id": "radial-impeller-12-blade"
+    },
+    {
+      "archetype": "turbomachinery_blisk",
+      "brief": "Create a turbocharger compressor wheel with a contoured hub, a 54 mm exducer outside diameter, and a 9 mm diameter axial through-bore. Add exactly 11 full-length main blades and 11 shorter splitter blades in strict alternation around the hub, for 22 blades total. Space all adjacent blades evenly at the exducer. Give each blade tip 30 degrees of backsweep measured from the local radial direction in the plane normal to the wheel axis.",
+      "checkable": [
+        "22 blades comprising 11 main and 11 splitter blades in strict alternation",
+        "54 mm exducer outside diameter",
+        "30 degree blade-tip backsweep from the local radial direction",
+        "even angular spacing of all 22 blade tips",
+        "9 mm axial through-bore"
+      ],
+      "checks": [
+        {
+          "check_kind": "compressor_blade_pattern",
+          "claim": "The wheel has 11 main and 11 splitter blades in strict alternation, 22 total.",
+          "expected": {
+            "alternating_main_splitter": true,
+            "main_blade_count": 11,
+            "splitter_blade_count": 11,
+            "total_blade_count": 22
+          },
+          "id": "compressor-blade-population",
+          "required_assertion_ids": [
+            "total_blade_count",
+            "main_blade_count",
+            "splitter_blade_count",
+            "main_splitter_alternation"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "exact",
+            "source": "test_author",
+            "values": {}
+          },
+          "units": {
+            "alternating_main_splitter": "boolean",
+            "main_blade_count": "count",
+            "splitter_blade_count": "count",
+            "total_blade_count": "count"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "compressor_wheel_metrology",
+          "claim": "The exducer outside diameter is 54 mm.",
+          "expected": {
+            "exducer_diameter_mm": 54.0
+          },
+          "id": "compressor-exducer-diameter",
+          "required_assertion_ids": [
+            "exducer_diameter"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "diameter_tolerance_mm": 0.2
+            }
+          },
+          "units": {
+            "exducer_diameter_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "compressor_blade_metrology",
+          "claim": "Blade-tip backsweep is 30 degrees from the local radial direction.",
+          "expected": {
+            "tip_backsweep_angle_deg": 30.0
+          },
+          "id": "compressor-tip-backsweep",
+          "required_assertion_ids": [
+            "tip_backsweep_angle"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "angular_tolerance_deg": 1.0
+            }
+          },
+          "units": {
+            "tip_backsweep_angle_deg": "degree"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "compressor_blade_pattern",
+          "claim": "All 22 blade tips are evenly spaced by 16.363636 degrees.",
+          "expected": {
+            "angular_spacing_deg": 16.363636,
+            "total_blade_count": 22
+          },
+          "id": "compressor-blade-spacing",
+          "required_assertion_ids": [
+            "total_blade_count",
+            "angular_spacing_evenness"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "angular_tolerance_deg": 0.5
+            }
+          },
+          "units": {
+            "angular_spacing_deg": "degree",
+            "total_blade_count": "count"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "axial_bore_metrology",
+          "claim": "The wheel has a 9 mm axial through-bore.",
+          "expected": {
+            "bore_diameter_mm": 9.0,
+            "bore_through": true
+          },
+          "id": "compressor-axial-bore",
+          "required_assertion_ids": [
+            "bore_diameter",
+            "bore_throughness"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "diameter_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "bore_diameter_mm": "mm",
+            "bore_through": "boolean"
+          },
+          "unscoreable_reason": null
+        }
+      ],
+      "exercises": [
+        "freeform contoured hub surfacing",
+        "backswept thin-blade lofts",
+        "alternating full and splitter blade pattern",
+        "turbomachinery angular metrology"
+      ],
+      "id": "turbocharger-compressor-wheel",
+      "specification_decisions": [
+        {
+          "parameter": "tip_backsweep_reference",
+          "rationale": "The owner specified 30 degrees of backsweep but not the angular reference; a local radial reference makes blade-tip metrology coordinate-invariant.",
+          "source": "test_author",
+          "value": "local radial direction in the plane normal to the wheel axis"
+        },
+        {
+          "parameter": "blade_angular_spacing",
+          "rationale": "The owner required 11 main and 11 splitter blades in strict alternation with even angular spacing.",
+          "source": "derived_from_owner_brief",
+          "value": "360 / 22 = 16.363636 degrees between adjacent blade tips"
+        }
+      ]
+    },
+    {
+      "archetype": "helical_internal_external_gear_assembly",
+      "brief": "Create a meshing helical planetary gearset at module 1.5 with a 20 degree normal pressure angle and a 15 degree helix angle. Use one 24-tooth sun gear, three identical 18-tooth planet gears, and one 60-tooth internal ring gear. Place the planet axes 31.5 mm from the sun axis and equally space the three planets by 120 degrees. Use compatible helix hands for each external and internal mesh. The tooth relation must satisfy sun teeth + 2 times planet teeth = ring teeth.",
+      "checkable": [
+        "24-tooth sun, three 18-tooth planets, and 60-tooth internal ring",
+        "module 1.5 derived independently from measured pitch diameters",
+        "20 degree pressure angle and 15 degree helix angle",
+        "31.5 mm sun-to-planet center distance",
+        "sun + 2 x planet = ring meshing constraint"
+      ],
+      "checks": [
+        {
+          "check_kind": "helical_gear_metrology",
+          "claim": "The set has a 24-tooth sun, three 18-tooth planets, and a 60-tooth ring.",
+          "expected": {
+            "planet_count": 3,
+            "planet_teeth": 18,
+            "ring_teeth": 60,
+            "sun_teeth": 24
+          },
+          "id": "planetary-member-tooth-counts",
+          "required_assertion_ids": [
+            "sun_tooth_count",
+            "planet_count",
+            "planet_tooth_count",
+            "ring_tooth_count"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "exact",
+            "source": "test_author",
+            "values": {}
+          },
+          "units": {
+            "planet_count": "count",
+            "planet_teeth": "count",
+            "ring_teeth": "count",
+            "sun_teeth": "count"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "helical_gear_metrology",
+          "claim": "Measured pitch diameters independently imply module 1.5 for every member.",
+          "expected": {
+            "module_mm": 1.5,
+            "planet_pitch_diameter_mm": 27.0,
+            "ring_pitch_diameter_mm": 90.0,
+            "sun_pitch_diameter_mm": 36.0
+          },
+          "id": "planetary-derived-module",
+          "required_assertion_ids": [
+            "pitch_diameters",
+            "module_from_pitch_diameters"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "diameter_tolerance_mm": 0.1,
+              "module_tolerance_mm": 0.02
+            }
+          },
+          "units": {
+            "module_mm": "mm/tooth",
+            "planet_pitch_diameter_mm": "mm",
+            "ring_pitch_diameter_mm": "mm",
+            "sun_pitch_diameter_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "helical_gear_metrology",
+          "claim": "The normal pressure angle is 20 degrees.",
+          "expected": {
+            "normal_pressure_angle_deg": 20.0
+          },
+          "id": "planetary-pressure-angle",
+          "required_assertion_ids": [
+            "normal_pressure_angle"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "angular_tolerance_deg": 0.5
+            }
+          },
+          "units": {
+            "normal_pressure_angle_deg": "degree"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "helical_gear_metrology",
+          "claim": "The absolute helix angle is 15 degrees and mesh hands are compatible.",
+          "expected": {
+            "compatible_mesh_hands": true,
+            "helix_angle_deg": 15.0
+          },
+          "id": "planetary-helix-angle",
+          "required_assertion_ids": [
+            "helix_angle",
+            "mesh_helix_hands"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "angular_tolerance_deg": 0.5
+            }
+          },
+          "units": {
+            "compatible_mesh_hands": "boolean",
+            "helix_angle_deg": "degree"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "planetary_mesh_metrology",
+          "claim": "Every sun-to-planet center distance is 31.5 mm.",
+          "expected": {
+            "planet_count": 3,
+            "sun_planet_center_distance_mm": 31.5
+          },
+          "id": "planetary-center-distance",
+          "required_assertion_ids": [
+            "planet_count",
+            "sun_planet_center_distances"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "distance_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "planet_count": "count",
+            "sun_planet_center_distance_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "planetary_mesh_metrology",
+          "claim": "Sun teeth plus twice planet teeth equals ring teeth: 24 + 2 x 18 = 60.",
+          "expected": {
+            "constraint_satisfied": true,
+            "ring_teeth": 60,
+            "sun_plus_twice_planet_teeth": 60
+          },
+          "id": "planetary-tooth-mesh-constraint",
+          "required_assertion_ids": [
+            "tooth_count_mesh_constraint"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "exact",
+            "source": "test_author",
+            "values": {}
+          },
+          "units": {
+            "constraint_satisfied": "boolean",
+            "ring_teeth": "count",
+            "sun_plus_twice_planet_teeth": "count"
+          },
+          "unscoreable_reason": null
+        }
+      ],
+      "exercises": [
+        "involute external and internal tooth generation",
+        "helical sweep with controlled handedness",
+        "multi-body kinematic placement",
+        "pitch geometry and mesh compatibility"
+      ],
+      "id": "helical-planetary-gearset",
+      "specification_decisions": [
+        {
+          "parameter": "module_and_pressure_angle_system",
+          "rationale": "Helical gears require the module and pressure-angle reference plane to be stated; the normal system is the standard manufacturing convention.",
+          "source": "test_author",
+          "value": "1.5 mm normal module and 20 degree normal pressure angle"
+        },
+        {
+          "parameter": "sun_planet_center_distance",
+          "rationale": "For external gears, center distance is module times the sum of sun and planet teeth divided by two: 1.5 x (24 + 18) / 2.",
+          "source": "derived_from_owner_brief",
+          "value": "31.5 mm"
+        },
+        {
+          "parameter": "helix_handedness",
+          "rationale": "A helix angle without handedness does not define a meshable assembly; the hands must be compatible while preserving the requested absolute 15 degree angle.",
+          "source": "test_author",
+          "value": "compatible hands at every external and internal mesh"
+        }
+      ]
+    },
+    {
+      "archetype": "equal_length_swept_tube_manifold",
+      "brief": "Create a four-into-one exhaust manifold with four distinct hollow primary runners, each with a 42 mm internal bore diameter. Route the runner centerlines from four separate inlet ports into a smooth merge and make their centerline lengths equal to within 15 mm. Merge them into one collector with a 63 mm internal outlet diameter. Keep the four runner solids free of self-intersection before the intended merge region.",
+      "checkable": [
+        "four topologically distinct primary runners before the merge",
+        "42 mm primary-runner bore diameter",
+        "maximum centerline-length spread of 15 mm",
+        "63 mm collector outlet bore diameter",
+        "no runner self-intersection before the intended merge"
+      ],
+      "checks": [
+        {
+          "check_kind": "exhaust_manifold_metrology",
+          "claim": "There are four distinct primary runners before the merge.",
+          "expected": {
+            "distinct_runner_count": 4
+          },
+          "id": "manifold-runner-count",
+          "required_assertion_ids": [
+            "distinct_runner_count"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "exact",
+            "source": "test_author",
+            "values": {}
+          },
+          "units": {
+            "distinct_runner_count": "count"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "exhaust_manifold_metrology",
+          "claim": "Every primary runner has a 42 mm internal bore diameter.",
+          "expected": {
+            "primary_bore_diameter_mm": 42.0,
+            "runner_count": 4
+          },
+          "id": "manifold-primary-bore",
+          "required_assertion_ids": [
+            "runner_count",
+            "primary_bore_diameters"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "diameter_tolerance_mm": 0.2
+            }
+          },
+          "units": {
+            "primary_bore_diameter_mm": "mm",
+            "runner_count": "count"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "exhaust_manifold_metrology",
+          "claim": "The maximum spread among four runner centerline lengths is no more than 15 mm.",
+          "expected": {
+            "maximum_runner_length_delta_mm": 15.0,
+            "runner_count": 4
+          },
+          "id": "manifold-runner-length-equality",
+          "required_assertion_ids": [
+            "runner_count",
+            "runner_centerline_lengths",
+            "runner_length_equality"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "length_measurement_tolerance_mm": 0.5
+            }
+          },
+          "units": {
+            "maximum_runner_length_delta_mm": "mm maximum",
+            "runner_count": "count"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "exhaust_manifold_metrology",
+          "claim": "The collector outlet has a 63 mm internal bore diameter.",
+          "expected": {
+            "collector_outlet_diameter_mm": 63.0
+          },
+          "id": "manifold-collector-outlet",
+          "required_assertion_ids": [
+            "collector_outlet_diameter"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "diameter_tolerance_mm": 0.2
+            }
+          },
+          "units": {
+            "collector_outlet_diameter_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "runner_topology_metrology",
+          "claim": "No primary runner self-intersects or intersects another runner before the intended merge.",
+          "expected": {
+            "premerge_self_intersection_free": true,
+            "runner_count": 4
+          },
+          "id": "manifold-runner-nonintersection",
+          "required_assertion_ids": [
+            "runner_count",
+            "premerge_runner_intersections"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "exact",
+            "source": "test_author",
+            "values": {}
+          },
+          "units": {
+            "premerge_self_intersection_free": "boolean",
+            "runner_count": "count"
+          },
+          "unscoreable_reason": null
+        }
+      ],
+      "exercises": [
+        "three-dimensional swept hollow passages",
+        "equal-length route optimization",
+        "multi-passage collector blending",
+        "sweep self-intersection detection"
+      ],
+      "id": "four-into-one-exhaust-manifold",
+      "specification_decisions": [
+        {
+          "parameter": "runner_and_collector_diameter_reference",
+          "rationale": "The dimensional nouns in the brief were ambiguous between inside and outside diameter, while the owner's requested checks explicitly name primary and collector bore diameters.",
+          "source": "owner_check",
+          "value": "42 mm primary bores and 63 mm collector outlet bore"
+        }
+      ]
+    },
+    {
+      "archetype": "forged_link_with_ibeam_section",
+      "brief": "Create a one-piece connecting rod with 145 mm center-to-center distance between a 52 mm diameter big-end bore and a 22 mm diameter small-end bore. Join the ends with a symmetric I-beam shank whose web is at least 6 mm thick everywhere between the end transitions. Keep the rod geometry mirror-symmetric about the longitudinal plane through both bore axes.",
+      "checkable": [
+        "145 mm bore center distance",
+        "52 mm big-end and 22 mm small-end bores",
+        "I-beam shank with 6 mm minimum web thickness",
+        "mirror symmetry about the longitudinal rod plane"
+      ],
+      "checks": [
+        {
+          "check_kind": "connecting_rod_metrology",
+          "claim": "The big-end and small-end bore axes are 145 mm apart.",
+          "expected": {
+            "bore_center_distance_mm": 145.0
+          },
+          "id": "connecting-rod-center-distance",
+          "required_assertion_ids": [
+            "bore_center_distance"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "distance_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "bore_center_distance_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "connecting_rod_metrology",
+          "claim": "The big-end bore is 52 mm and the small-end bore is 22 mm in diameter.",
+          "expected": {
+            "big_end_bore_diameter_mm": 52.0,
+            "small_end_bore_diameter_mm": 22.0
+          },
+          "id": "connecting-rod-bores",
+          "required_assertion_ids": [
+            "big_end_bore_diameter",
+            "small_end_bore_diameter"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "diameter_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "big_end_bore_diameter_mm": "mm",
+            "small_end_bore_diameter_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "connecting_rod_metrology",
+          "claim": "The shank has an I-beam cross-section.",
+          "expected": {
+            "section_type": "i_beam"
+          },
+          "id": "connecting-rod-ibeam-section",
+          "required_assertion_ids": [
+            "shank_section_profile"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "exact",
+            "source": "test_author",
+            "values": {}
+          },
+          "units": {
+            "section_type": "classification"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "connecting_rod_metrology",
+          "claim": "The I-beam web is at least 6 mm thick between the end transitions.",
+          "expected": {
+            "minimum_web_thickness_mm": 6.0
+          },
+          "id": "connecting-rod-web-thickness",
+          "required_assertion_ids": [
+            "minimum_web_thickness"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "thickness_measurement_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "minimum_web_thickness_mm": "mm minimum"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "section_symmetry_metrology",
+          "claim": "The rod is mirror-symmetric about the longitudinal plane through both bore axes.",
+          "expected": {
+            "longitudinal_mirror_symmetric": true,
+            "maximum_asymmetry_mm": 0.1
+          },
+          "id": "connecting-rod-section-symmetry",
+          "required_assertion_ids": [
+            "longitudinal_mirror_symmetry"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "symmetry_measurement_tolerance_mm": 0.05
+            }
+          },
+          "units": {
+            "longitudinal_mirror_symmetric": "boolean",
+            "maximum_asymmetry_mm": "mm maximum"
+          },
+          "unscoreable_reason": null
+        }
+      ],
+      "exercises": [
+        "variable-section forged-form lofting",
+        "I-beam section construction",
+        "dual-axis bore placement",
+        "sectional symmetry metrology"
+      ],
+      "id": "connecting-rod",
+      "specification_decisions": [
+        {
+          "parameter": "minimum_web_thickness",
+          "rationale": "The owner required minimum-web metrology without specifying a threshold; 6 mm is an appropriate order-of-magnitude requirement for a 145 mm center-distance connecting rod.",
+          "source": "test_author",
+          "value": "6 mm minimum"
+        }
+      ]
+    },
+    {
+      "archetype": "spiral_flow_passage",
+      "brief": "Create a radial-pump volute casing around a 120 mm diameter impeller envelope. Form a continuous spiral flow passage whose measured centerline radius grows monotonically with wrap angle toward the outlet. Terminate it in an outlet throat with 600 mm2 flow area. Add a distinct cutwater and hold 3 mm radial clearance between its tip and the 120 mm impeller envelope.",
+      "checkable": [
+        "casing surrounds a 120 mm impeller envelope",
+        "600 mm2 outlet throat flow area",
+        "spiral radius grows monotonically with wrap angle",
+        "distinct cutwater with 3 mm impeller-envelope clearance"
+      ],
+      "checks": [
+        {
+          "check_kind": "pump_volute_metrology",
+          "claim": "The volute surrounds a 120 mm diameter impeller envelope.",
+          "expected": {
+            "impeller_envelope_diameter_mm": 120.0
+          },
+          "id": "volute-impeller-envelope",
+          "required_assertion_ids": [
+            "impeller_envelope_diameter"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "diameter_tolerance_mm": 0.2
+            }
+          },
+          "units": {
+            "impeller_envelope_diameter_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "pump_volute_metrology",
+          "claim": "The outlet throat has 600 mm2 flow area.",
+          "expected": {
+            "outlet_throat_area_mm2": 600.0
+          },
+          "id": "volute-outlet-throat-area",
+          "required_assertion_ids": [
+            "outlet_throat_area"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "area_tolerance_mm2": 5.0
+            }
+          },
+          "units": {
+            "outlet_throat_area_mm2": "mm2"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "pump_volute_metrology",
+          "claim": "The spiral centerline radius grows monotonically with increasing wrap angle.",
+          "expected": {
+            "radius_monotonically_growing": true
+          },
+          "id": "volute-monotonic-radius-growth",
+          "required_assertion_ids": [
+            "radius_by_wrap_angle",
+            "monotonic_radius_growth"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "exact",
+            "source": "test_author",
+            "values": {}
+          },
+          "units": {
+            "radius_monotonically_growing": "boolean"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "pump_volute_metrology",
+          "claim": "A distinct cutwater has 3 mm radial clearance from the impeller envelope.",
+          "expected": {
+            "cutwater_clearance_mm": 3.0,
+            "cutwater_present": true
+          },
+          "id": "volute-cutwater-clearance",
+          "required_assertion_ids": [
+            "cutwater_presence",
+            "cutwater_clearance"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "clearance_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "cutwater_clearance_mm": "mm",
+            "cutwater_present": "boolean"
+          },
+          "unscoreable_reason": null
+        }
+      ],
+      "exercises": [
+        "spiral passage construction",
+        "monotonic polar growth control",
+        "flow-area metrology",
+        "cutwater geometry and clearance"
+      ],
+      "id": "radial-pump-volute",
+      "specification_decisions": [
+        {
+          "parameter": "outlet_throat_area",
+          "rationale": "The owner required outlet-throat-area metrology without a target; 600 mm2 is proportionate to a 120 mm impeller and is equivalent to a round passage about 27.6 mm in diameter.",
+          "source": "test_author",
+          "value": "600 mm2"
+        },
+        {
+          "parameter": "cutwater_clearance",
+          "rationale": "The owner required cutwater-clearance metrology without a target; 3.0 mm is 5 percent of the 60 mm impeller radius, the literature-relevant ratio for pulsation and blade-pass noise.",
+          "source": "test_author",
+          "value": "3.0 mm radial clearance"
+        }
+      ]
+    },
+    {
+      "archetype": "multi_axis_crankshaft",
+      "brief": "Create a one-piece inline-four crankshaft with five coaxial main journals of 48 mm diameter and four rod journals of 44 mm diameter. Use a 43 mm crank throw measured as the offset from the main-journal axis to each rod-journal axis. In axial order, phase the four rod journals at 0, 180, 180, and 0 degrees so journals 1 and 4 share a phase and journals 2 and 3 share the opposite phase. Add integral counterweights adjacent to the rod-journal throws.",
+      "checkable": [
+        "five main journals and four rod journals",
+        "48 mm main-journal and 44 mm rod-journal diameters",
+        "43 mm rod-journal axis offset",
+        "rod-journal phases of 0/180/180/0 degrees in axial order",
+        "integral counterweights adjacent to the throws"
+      ],
+      "checks": [
+        {
+          "check_kind": "crankshaft_metrology",
+          "claim": "The shaft has five main journals and four rod journals.",
+          "expected": {
+            "main_journal_count": 5,
+            "rod_journal_count": 4
+          },
+          "id": "crankshaft-journal-counts",
+          "required_assertion_ids": [
+            "main_journal_count",
+            "rod_journal_count"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "exact",
+            "source": "test_author",
+            "values": {}
+          },
+          "units": {
+            "main_journal_count": "count",
+            "rod_journal_count": "count"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "crankshaft_metrology",
+          "claim": "All five main journals are 48 mm in diameter.",
+          "expected": {
+            "main_journal_count": 5,
+            "main_journal_diameter_mm": 48.0
+          },
+          "id": "crankshaft-main-diameter",
+          "required_assertion_ids": [
+            "main_journal_count",
+            "main_journal_diameters"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "diameter_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "main_journal_count": "count",
+            "main_journal_diameter_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "crankshaft_metrology",
+          "claim": "All four rod journals are 44 mm in diameter.",
+          "expected": {
+            "rod_journal_count": 4,
+            "rod_journal_diameter_mm": 44.0
+          },
+          "id": "crankshaft-rod-diameter",
+          "required_assertion_ids": [
+            "rod_journal_count",
+            "rod_journal_diameters"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "diameter_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "rod_journal_count": "count",
+            "rod_journal_diameter_mm": "mm"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "crankshaft_metrology",
+          "claim": "Every rod-journal axis is offset 43 mm from the main-journal axis.",
+          "expected": {
+            "crank_throw_mm": 43.0,
+            "rod_journal_count": 4
+          },
+          "id": "crankshaft-throw",
+          "required_assertion_ids": [
+            "rod_journal_count",
+            "crank_throw_offsets"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "throw_tolerance_mm": 0.1
+            }
+          },
+          "units": {
+            "crank_throw_mm": "mm",
+            "rod_journal_count": "count"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "crankshaft_metrology",
+          "claim": "Rod-journal phases are 0, 180, 180, and 0 degrees in axial order.",
+          "expected": {
+            "allow_global_rotation": true,
+            "rod_journal_phase_angles_deg": [
+              0.0,
+              180.0,
+              180.0,
+              0.0
+            ]
+          },
+          "id": "crankshaft-rod-phases",
+          "required_assertion_ids": [
+            "rod_journal_phase_angles"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "absolute",
+            "source": "test_author",
+            "values": {
+              "angular_tolerance_deg": 1.0
+            }
+          },
+          "units": {
+            "allow_global_rotation": "boolean",
+            "rod_journal_phase_angles_deg": "degree"
+          },
+          "unscoreable_reason": null
+        },
+        {
+          "check_kind": "crankshaft_metrology",
+          "claim": "Integral counterweights are present adjacent to the rod-journal throws.",
+          "expected": {
+            "counterweights_present": true
+          },
+          "id": "crankshaft-counterweights",
+          "required_assertion_ids": [
+            "counterweight_presence"
+          ],
+          "scoreability": "scoreable",
+          "tolerance": {
+            "kind": "exact",
+            "source": "test_author",
+            "values": {}
+          },
+          "units": {
+            "counterweights_present": "boolean"
+          },
+          "unscoreable_reason": null
+        }
+      ],
+      "exercises": [
+        "multi-axis journal construction",
+        "ordered crank phasing",
+        "web and journal blending",
+        "asymmetric counterweight geometry"
+      ],
+      "id": "inline-four-crankshaft",
+      "specification_decisions": [
+        {
+          "parameter": "main_journal_count",
+          "rationale": "The owner specified four rod journals but not the main-journal count; five mains is the conventional fully supported inline-four arrangement.",
+          "source": "test_author",
+          "value": "5"
+        },
+        {
+          "parameter": "rod_journal_phase_order",
+          "rationale": "The owner specified 180 degree phasing without an axial sequence; this is the conventional inline-four pairing of cylinders 1/4 and 2/3.",
+          "source": "test_author",
+          "value": "0, 180, 180, 0 degrees in axial order, allowing global rotation"
+        },
+        {
+          "parameter": "crank_throw_reference",
+          "rationale": "Crank throw is interpreted as the radial offset from the main-journal axis to a rod-journal axis, not the full 86 mm stroke.",
+          "source": "test_author",
+          "value": "43 mm axis offset"
+        }
+      ]
+    }
+  ],
+  "schema_version": 2
+}

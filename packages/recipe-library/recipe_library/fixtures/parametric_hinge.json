@@ -1,0 +1,26 @@
+{
+  "recipe_id": "fixture.parametric_hinge",
+  "name": "Parametric Interleaved Hinge",
+  "description": "Two-leaf enclosure hinge with odd interleaved knuckles, alternating collision-free leaf attachments, collision-safe mounting-hole counts, stock thickened to preserve canonical recesses or tapers plus a 0.4 mm throat, configurable preview angle, and an optional captured pin.",
+  "category": "fixtures/enclosure_accessories",
+  "module": "parametric_hinge",
+  "function": "build_parametric_hinge",
+  "parameters": {
+    "leaf_length": {"type": "number", "default": 50.0, "minimum": 12.0, "maximum": 500.0, "unit": "mm"},
+    "leaf_width": {"type": "number", "default": 18.0, "minimum": 8.0, "maximum": 250.0, "unit": "mm"},
+    "leaf_thickness": {"type": "number", "default": 2.5, "minimum": 1.0, "maximum": 30.0, "unit": "mm"},
+    "barrel_outer_diameter": {"type": "number", "default": 7.0, "minimum": 2.6, "maximum": 60.0, "unit": "mm", "normalization": "Grows when needed to retain 0.8 mm around the pin bore and keep the hinge axis at or above the leaf top faces."},
+    "pin_diameter": {"type": "number", "default": 3.0, "minimum": 1.0, "maximum": 30.0, "unit": "mm"},
+    "pin_clearance": {"type": "number", "default": 0.25, "minimum": 0.1, "maximum": 2.0, "unit": "mm"},
+    "knuckle_count": {"type": "integer", "default": 5, "minimum": 3, "maximum": 15, "normalization": "Clamp to 3-15, advance even inputs to the next odd count, then reduce by pairs when necessary to retain 0.8 mm axial knuckle and attachment segments."},
+    "knuckle_gap": {"type": "number", "default": 0.4, "minimum": 0.1, "maximum": 20.0, "unit": "mm"},
+    "mounting_holes_per_leaf": {"type": "integer", "default": 2, "minimum": 1, "maximum": 6},
+    "mounting_edge_margin": {"type": "number", "default": 5.0, "minimum": 2.0, "maximum": 250.0, "unit": "mm"},
+    "open_angle": {"type": "number", "default": 0.0, "minimum": 0.0, "maximum": 180.0, "unit": "degree"},
+    "include_pin": {"type": "boolean", "default": true},
+    "screw_type": {"type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+    "hole_style": {"type": "string", "default": "clearance", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+  },
+  "feature_tags": ["hinge_assembly", "mounting_faces", "hinge_barrels"],
+  "tags": ["hinge", "enclosure", "knuckle", "segmented-leaf", "print-in-place", "parametric"]
+}

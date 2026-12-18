@@ -1,0 +1,152 @@
+{
+  "contract_id": "lattice.universal-mechanical-engineering-project",
+  "contract_version": "1.0.0",
+  "spec": {
+    "original_user_request": "Develop and verify a load-transmitting mechanism"
+  },
+  "graph": {
+    "nodes": []
+  },
+  "engineering_program": {
+    "schema_version": "1.0.0",
+    "contract_id": "lattice.engineering-program",
+    "contract_version": "1.0.0",
+    "program_id": "program-fixture",
+    "project_id": "project-fixture",
+    "revision_id": "revision-two",
+    "parent_revision_id": "revision-one",
+    "created_at": "2026-07-26T00:00:00Z",
+    "updated_at": "2026-07-26T01:00:00Z",
+    "need": {
+      "id": "need-fixture",
+      "problem_or_opportunity": "Transmit load safely",
+      "desired_outcomes": ["Verified load path"],
+      "constraints": [],
+      "source_requirement_ids": []
+    },
+    "stakeholders": [],
+    "concept_of_operations": {
+      "id": "conops-fixture",
+      "summary": "Operate within the declared envelope"
+    },
+    "system_boundary": {
+      "id": "boundary-fixture",
+      "description": "Two controlled interfaces"
+    },
+    "operating_environments": [],
+    "lifecycle_checkpoints": [
+      {"id":"checkpoint-need","stage":"need","sequence":1,"status":"completed","entry_criteria":[],"exit_criteria":["Need accepted"],"required_evidence_ids":["evidence-need"],"authority_record_ids":[]},
+      {"id":"checkpoint-stakeholder","stage":"stakeholder_requirements","sequence":2,"status":"not_applicable","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]},
+      {"id":"checkpoint-conops","stage":"concept_of_operations","sequence":3,"status":"pending","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]},
+      {"id":"checkpoint-system","stage":"system_requirements","sequence":4,"status":"pending","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]},
+      {"id":"checkpoint-architecture","stage":"architecture_definition","sequence":5,"status":"pending","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]},
+      {"id":"checkpoint-concept","stage":"concept_design","sequence":6,"status":"pending","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]},
+      {"id":"checkpoint-preliminary","stage":"preliminary_design","sequence":7,"status":"pending","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]},
+      {"id":"checkpoint-detailed","stage":"detailed_design","sequence":8,"status":"pending","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]},
+      {"id":"checkpoint-analysis","stage":"analysis_and_simulation","sequence":9,"status":"pending","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]},
+      {"id":"checkpoint-prototype","stage":"prototype_realization","sequence":10,"status":"pending","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]},
+      {"id":"checkpoint-verification","stage":"verification","sequence":11,"status":"pending","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]},
+      {"id":"checkpoint-validation","stage":"validation","sequence":12,"status":"pending","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]},
+      {"id":"checkpoint-release","stage":"production_release","sequence":13,"status":"pending","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":["authority-release"]},
+      {"id":"checkpoint-sustainment","stage":"operation_and_sustainment","sequence":14,"status":"pending","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]},
+      {"id":"checkpoint-retirement","stage":"retirement_and_disposal","sequence":15,"status":"blocked","entry_criteria":[],"exit_criteria":[],"required_evidence_ids":[],"authority_record_ids":[]}
+    ],
+    "configurations": [
+      {"id":"configuration-main","name":"Main baseline","baseline":"design","parent_configuration_id":null,"node_ids":["node-a"],"parameter_ids":["parameter-a"],"fingerprint":"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa","status":"current"}
+    ],
+    "budgets": [],
+    "risks": [
+      {"id":"risk-load","description":"Load may exceed the verified envelope","cause":"Input uncertainty","consequence":"Loss of function","likelihood":"possible","severity":"high","mitigation_ids":["mitigation-test"],"owner":"Lead engineer","dependency_ids":["claim-load"],"status":"open"}
+    ],
+    "decisions": [],
+    "work_packages": [
+      {"id":"work-analysis","title":"Load-path analysis","stage":"analysis_and_simulation","task_ids":["task-analysis"],"dependency_work_package_ids":[],"required_competency_ids":["competency-analysis"],"risk_ids":["risk-load"],"status":"pending"}
+    ],
+    "release_boundaries": [
+      {"id":"release-final","kind":"final_release","status":"draft","configuration_ids":["configuration-main"],"mandatory_requirement_ids":["requirement-load"],"claim_ids":["claim-load"],"authority_record_ids":["authority-release"],"limitations":[]}
+    ],
+    "authority_records": [
+      {"id":"authority-release","actor_id":"engineer-one","actor_name":"Engineer One","human":true,"scope":"final_release","decision":"approved","signed_at":"2026-07-26T01:00:00Z","evidence_ids":["evidence-load"],"limitations":[]}
+    ],
+    "dependency_links": [],
+    "stale_record_ids": ["claim-old"],
+    "invalidations": [
+      {"id":"invalidation-load","changed_ids":["parameter-load"],"stale_descendant_ids":["claim-old"],"reason":"Load changed","prior_revision_id":"revision-one","new_revision_id":"revision-two","created_at":"2026-07-26T00:45:00Z","carried_forward_evidence_binding_ids":["binding-load"]}
+    ],
+    "competency_graph": {
+      "id": "competency-graph",
+      "taxonomy_id": "lattice.mechanical-engineering-competencies",
+      "taxonomy_version": "1.0.0",
+      "requirements": [
+        {"id":"competency-requirement-analysis","task_id":"task-analysis","competency_id":"competency-analysis","required_level":3,"rationale":"High-consequence analysis","risk_drivers":["risk-load"],"matched_signals":["combined load"],"gap":1}
+      ],
+      "assessments": [
+        {"id":"competency-assessment-analysis","subject_id":"agent","competency_id":"competency-analysis","level":2,"evidence_ids":["evidence-competency"],"independent_evidence_ids":[],"assessed_at":"2026-07-26T00:30:00Z","assessor":"fixture","limitations":[]}
+      ],
+      "dependency_link_ids": []
+    },
+    "requirement_graph": {
+      "id": "requirement-graph",
+      "requirement_ids": ["requirement-load"],
+      "requirement_node_ids": ["node-requirement"],
+      "dependency_link_ids": []
+    },
+    "analysis_graph": {
+      "id": "analysis-graph",
+      "task_ids": ["task-analysis"],
+      "task_node_ids": ["node-analysis"],
+      "claim_ids": ["claim-load"],
+      "dependency_link_ids": []
+    },
+    "product_definition_graph": {
+      "id": "product-graph",
+      "node_ids": ["node-a","node-b"],
+      "edge_ids": ["edge-a-b"],
+      "interface_ids": ["interface-a","interface-b"],
+      "parameter_ids": ["parameter-a"],
+      "artifact_ids": ["artifact-a"],
+      "configuration_ids": ["configuration-main"],
+      "dependency_link_ids": []
+    },
+    "claim_evidence_graph": {
+      "id": "claim-evidence-graph",
+      "claims": [
+        {"id":"claim-load","statement":"Load path satisfies the requirement","status":"passed","truth_state":"solver","requirement_ids":["requirement-load"],"task_ids":["task-analysis"],"dependency_ids":[],"evidence_binding_ids":["binding-load"],"mandatory":true,"stale":false,"limitations":[]}
+      ],
+      "evidence_bindings": [
+        {"id":"binding-load","evidence_id":"evidence-load","claim_id":"claim-load","evidence_class":"solver","revision_id":"revision-two","dependency_fingerprint":"bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb","configuration_fingerprint":"cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc","applicability_fingerprint":"dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd","validity":"current","carried_forward_from_revision_id":null,"invalidated_by":[]}
+      ],
+      "dependency_link_ids": []
+    },
+    "capability_registry": {
+      "id": "capability-registry",
+      "registry_version": "registry-7",
+      "captured_at": "2026-07-26T00:15:00Z",
+      "source_registry_hash": "eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "records": [
+        {
+          "id": "capability-nonlinear",
+          "capability_key": "analysis.nonlinear",
+          "version": "2.1.0",
+          "availability": "installed",
+          "applicability": {"stages":["analysis_and_simulation"],"methods":["nonlinear"],"inputs":["mesh"],"outputs":["results"],"exclusions":[]},
+          "provenance": {"provider":"fixture","source_identity":"registry","captured_at":"2026-07-26T00:15:00Z","content_hash":"ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff"},
+          "tests": [{"id":"capability-test","test_name":"smoke","result":"pass","executed_at":"2026-07-26T00:10:00Z","artifact_hash":"1111111111111111111111111111111111111111111111111111111111111111"}],
+          "security": {"trust_class":"contained","containment":"strong","network_access":"none","filesystem_access":"staged","data_classifications":["project"],"known_risks":[]},
+          "limits": ["No contact model","No plasticity","Mesh size capped","No thermal coupling","No fatigue coupling","No optimization","No remote execution","No physical validation","Specialist review required","License approval pending"],
+          "acquisition": {"mode":"requested","source":"approved registry","acquired_at":"pending","approval_required":true,"license_or_terms":"commercial approval required"},
+          "future_capability_extension": {"value": 42}
+        }
+      ]
+    },
+    "notebook": {
+      "id": "notebook-main",
+      "entries": [
+        {"id":"notebook-entry-one","sequence":1,"created_at":"2026-07-26T00:20:00Z","author":"Lead","entry_type":"decision","text":"Selected the governing load case","dependency_ids":["task-analysis"],"record_references":["claim-load"],"evidence_ids":[],"limitations":[]},
+        {"id":"notebook-entry-two","sequence":2,"created_at":"2026-07-26T00:40:00Z","author":"Lead","entry_type":"verification","text":"Reviewed solver evidence and remaining limitations","dependency_ids":["claim-load"],"record_references":["binding-load"],"evidence_ids":["evidence-load"],"limitations":["Physical validation remains pending"]}
+      ]
+    },
+    "future_program_extension": {"solver_queue_depth": 3}
+  },
+  "future_solver_state": {"kind": "extension", "value": 42}
+}

@@ -1,0 +1,43 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "bolt",
+    "screw",
+    "fastener",
+    "thread",
+    "threaded",
+    "hex",
+    "head",
+    "flats",
+    "shank",
+    "washer",
+    "face",
+    "helix",
+    "sweep",
+    "polygon"
+  ],
+  "compatibility": {
+    "features": [],
+    "interface_kinds": [],
+    "part_family": "threaded_fastener",
+    "processes": [
+      "subtractive"
+    ]
+  },
+  "display_name": "Threaded Hex Head Fastener",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "e022f72dbd60e353d16475018ff955ade9957b5a1858c5b9d20783c2d30ab3a4",
+  "parameter_extraction": "authored",
+  "parameters": [],
+  "raw_path": "lattice-authored/rcp-lattice-threaded-hex-fastener.py",
+  "raw_sha256": "e022f72dbd60e353d16475018ff955ade9957b5a1858c5b9d20783c2d30ab3a4",
+  "recipe_id": "rcp-lattice-threaded-hex-fastener",
+  "retrieval_date": "2026-08-06",
+  "source_name": "lattice-rich",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "n/a",
+  "upstream_url": "https://github.com/Pious1020/lattice"
+}

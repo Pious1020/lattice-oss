@@ -1,0 +1,17 @@
+references:
+  - file: NASA-STD-5020B-sections-4.7.3-4.7.5.pdf
+    title: "NASA-STD-5020B - Requirements for Threaded Fastening Systems in Spaceflight Hardware"
+    locator: "PDF pages 41-42; sections 4.7.3 through 4.7.5"
+    source_url: "https://standards.nasa.gov/sites/default/files/standards/NASA/B/0/2021-08-06-nasa-std-5020b_final.pdf"
+    landing_page: "https://standards.nasa.gov/standard/nasa/nasa-std-5020"
+    retrieved_utc: "2026-07-14"
+    sha256: "273e8001edcf528b6bc6f78905d5ce3192b16dfa846bd35947b89972f2f1e495"
+    rights_note: "US-government work; source marks the document approved for public release with unlimited distribution."
+  - file: MIL-STD-1472H-ergonomic-clearance-sections.pdf
+    title: "MIL-STD-1472H - Human Engineering"
+    locator: "PDF pages 269-270, 283, and 449; printed pages 252-253, 266, and 432"
+    source_url: "https://quicksearch.dla.mil/WMX/Default.aspx?token=5768114"
+    landing_page: "https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=36903"
+    retrieved_utc: "2026-07-14"
+    sha256: "51bd5d9bf79323160597e02660409161d50340a1b2ed3528e063ce540afae4da"
+    rights_note: "US-government standard distributed by DLA ASSIST/Quick Search for public access."

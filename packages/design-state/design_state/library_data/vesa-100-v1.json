@@ -1,0 +1,26 @@
+{
+  "key": "vesa-100-v1",
+  "name": "VESA 100 Mount",
+  "kind": "reference",
+  "bbox_mm": [120.0, 120.0, 10.0],
+  "mass_g": 200.0,
+  "datasheet_url": "",
+  "interfaces": [
+    {
+      "name": "mount-holes",
+      "kind": "hole_pattern",
+      "spec": {
+        "pattern": "rect",
+        "nx": 2,
+        "ny": 2,
+        "dx_mm": 100.0,
+        "dy_mm": 100.0,
+        "hole_dia_mm": 4.5,
+        "depth_mm": "thru",
+        "origin_in_frame": [0.0, 0.0, 0.0],
+        "normal": [0.0, 0.0, -1.0]
+      },
+      "mates_with_kinds": ["hole_pattern", "boss_pattern"]
+    }
+  ]
+}

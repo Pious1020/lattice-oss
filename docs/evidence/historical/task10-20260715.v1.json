@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0.0",
+  "evidence_id": "task10-live-model-20260715",
+  "evidence_kind": "historical_live_model_evaluation",
+  "observed_at_utc": "2026-07-15T04:23:28.208079Z",
+  "source_commit": "ebdb6f893299d53c9065abd0e6783366929a76ba",
+  "model": "glm-5.2",
+  "availability": "not_tracked",
+  "source_record": {
+    "record_commit": "de24e2428a46ee6ea952748db2b02cc3adc87d14",
+    "path": "PROOF_REPORT.md",
+    "sha256": "520b27757e5c10252a87163e81d9446ca222e0c109156a747708e3b3d7d2d83d",
+    "artifact_root": "runs/task10-20260715T030053Z",
+    "artifact_root_tracked": false
+  },
+  "scopes": [
+    {
+      "scope_id": "single-part-50",
+      "classification": "historical_only",
+      "request_count": 50,
+      "outcomes": {
+        "measured_geometry_pass": 22,
+        "repairable": 22,
+        "failed": 6
+      },
+      "pass_fraction": {
+        "numerator": 22,
+        "denominator": 50,
+        "percent": 44.0
+      },
+      "families": {
+        "adapter_plate": {"pass": 7, "repairable": 2, "failed": 0, "total": 9},
+        "bracket": {"pass": 2, "repairable": 7, "failed": 0, "total": 9},
+        "clamp": {"pass": 0, "repairable": 2, "failed": 6, "total": 8},
+        "enclosure": {"pass": 5, "repairable": 3, "failed": 0, "total": 8},
+        "gear_mount": {"pass": 6, "repairable": 2, "failed": 0, "total": 8},
+        "standoff": {"pass": 2, "repairable": 6, "failed": 0, "total": 8}
+      }
+    },
+    {
+      "scope_id": "anything-demo-10",
+      "classification": "historical_advisory_mockup",
+      "request_count": 10,
+      "request_accepted": 10,
+      "terminal_finished": 10,
+      "mechanical_success": 1,
+      "partial": 9,
+      "refusal": 9,
+      "successful_brief": "Hinged small-parts box",
+      "successful_tier": "mockup",
+      "assembly_interference_result": "warn",
+      "assembly_interference_mm3": 460.379
+    }
+  ],
+  "limitations": [
+    "The retained artifact root is ignored and is not available as tracked repository evidence.",
+    "These observations apply only to the original commit, model, inputs, environment, and reasoning override.",
+    "The anything-demo result was an advisory mockup with an interference warning, not a released design.",
+    "No physical, manufacturing, supplier, CMM, load-test, or human-release evidence was recorded."
+  ]
+}

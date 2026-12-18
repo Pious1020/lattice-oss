@@ -1,0 +1,28 @@
+[package]
+name = "contextfish"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license-file = "../../LICENSE"
+description = "Clean-room deterministic context selection and verification engine"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[[bench]]
+name = "incremental_identity"
+harness = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+unwrap_used = "deny"

@@ -1,0 +1,26 @@
+{
+  "recipe_id": "fixture.axial_fan_shroud_adapter",
+  "name": "Axial Fan Shroud Adapter",
+  "description": "Rounded fan plate with fixed standard 40, 80, or 120 mm mounting pitch, a hole-safe airflow opening, ligament-capped corner fillets, final-solid plate recesses plus full-height widest-envelope access keepouts, and a non-inverting loft whose effective depth grows within 500 mm to cap radial slope at 4.0 while its compensated wall preserves the requested physical thickness elsewhere.",
+  "category": "fixtures/cooling",
+  "module": "axial_fan_shroud_adapter",
+  "function": "build_axial_fan_shroud_adapter",
+  "parameters": {
+    "fan_size": {"type": ["integer", "string"], "default": 40, "enum": [40, 80, 120, "40", "80", "120"]},
+    "outlet_diameter": {"type": ["number", "null"], "default": null, "minimum": 8.0, "maximum": 500.0, "unit": "mm"},
+    "plate_thickness": {"type": "number", "default": 3.0, "minimum": 1.0, "maximum": 20.0, "unit": "mm"},
+    "shroud_depth": {"type": "number", "default": 18.0, "minimum": 1.0, "maximum": 500.0, "unit": "mm"},
+    "wall_thickness": {"type": "number", "default": 2.0, "minimum": 0.8, "maximum": 20.0, "unit": "mm"},
+    "plate_border": {"type": "number", "default": 7.0, "minimum": 3.0, "maximum": 50.0, "unit": "mm"},
+    "corner_radius": {"type": "number", "default": 4.0, "minimum": 0.0, "maximum": 100.0, "unit": "mm"},
+    "screw_type": {"type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+    "hole_style": {"type": "string", "default": "clearance", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+  },
+  "standard_patterns": {
+    "40": {"mounting_pitch": 32.0, "inlet_diameter": 36.0, "unit": "mm"},
+    "80": {"mounting_pitch": 71.5, "inlet_diameter": 74.0, "unit": "mm"},
+    "120": {"mounting_pitch": 105.0, "inlet_diameter": 112.0, "unit": "mm"}
+  },
+  "feature_tags": ["mounting_face", "airflow_outlet"],
+  "tags": ["fan", "shroud", "duct", "adapter", "40mm", "80mm", "120mm"]
+}

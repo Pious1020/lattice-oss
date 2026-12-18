@@ -1,0 +1,90 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "build123d_example",
+    "lego",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "build123d_example",
+      "lego"
+    ],
+    "interface_kinds": [],
+    "part_family": "lego",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "build123d lego translation",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "de2af0e426a7ea18daa7ab97ade70457d11c42e778bbd61d72e700a042308054",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 9,
+    "marker": "build123d",
+    "numeric_literals_seen": 57,
+    "top_level_assignments_seen": 14
+  },
+  "parameters": [
+    {
+      "default": 9.6,
+      "key": "height_mm",
+      "kind": "number",
+      "maximum": 30.0,
+      "minimum": 3.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 31.8,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 100.0,
+      "minimum": 8.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 4.8,
+      "key": "stud_diameter_mm",
+      "kind": "number",
+      "maximum": 8.0,
+      "minimum": 2.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 1.8,
+      "key": "stud_height_mm",
+      "kind": "number",
+      "maximum": 4.0,
+      "minimum": 0.5,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 15.8,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 100.0,
+      "minimum": 8.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/lego.py",
+  "raw_sha256": "c031d60e2088c434ccf9f2a550f9402345985e425e08883f679624a35fc09b26",
+  "recipe_id": "rcp-build123d-lego-lego",
+  "retrieval_date": "2026-07-14",
+  "source_name": "build123d",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "72cecc0f8950507e6cf4d150b0413ca4c7561d6d",
+  "upstream_url": "https://github.com/gumyr/build123d"
+}

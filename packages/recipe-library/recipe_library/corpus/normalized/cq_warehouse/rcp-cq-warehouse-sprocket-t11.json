@@ -1,0 +1,85 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "chain_pitch",
+    "cylindrical_bore",
+    "roller_chain",
+    "sprocket",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "roller_chain",
+      "sprocket"
+    ],
+    "interface_kinds": [
+      "chain_pitch",
+      "cylindrical_bore"
+    ],
+    "part_family": "sprocket",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Roller-chain sprocket 11 tooth",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "2007bc6533df1a88da816f7ba250cf4d77418dac2c1c744a079e7f789a09104e",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 0,
+    "marker": "class Sprocket",
+    "numeric_literals_seen": 126,
+    "top_level_assignments_seen": 4
+  },
+  "parameters": [
+    {
+      "default": 6.0,
+      "key": "bore_diameter_mm",
+      "kind": "number",
+      "maximum": 30.0,
+      "minimum": 2.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 12.7,
+      "key": "chain_pitch_mm",
+      "kind": "number",
+      "maximum": 30.0,
+      "minimum": 4.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 5.0,
+      "key": "thickness_mm",
+      "kind": "number",
+      "maximum": 20.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 11,
+      "key": "tooth_count",
+      "kind": "integer",
+      "maximum": 80,
+      "minimum": 8,
+      "required": false
+    }
+  ],
+  "raw_path": "src/cq_warehouse/sprocket.py",
+  "raw_sha256": "f48cc2b4926c59763af1dd9ea74499c33b768c660684887d4286e09b468567f7",
+  "recipe_id": "rcp-cq-warehouse-sprocket-t11",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cq_warehouse",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "daa46507ecc429c0e2dce11d9d5ffd09b12a42af",
+  "upstream_url": "https://github.com/gumyr/cq_warehouse"
+}

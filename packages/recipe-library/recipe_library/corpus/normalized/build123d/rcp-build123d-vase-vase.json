@@ -1,0 +1,72 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "build123d_example",
+    "subtractive",
+    "vase"
+  ],
+  "compatibility": {
+    "features": [
+      "build123d_example",
+      "vase"
+    ],
+    "interface_kinds": [],
+    "part_family": "vase",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "build123d vase translation",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "af01ebe6c996afd03ce132e938e2e0b0eeb4c6b05ecca630ee68cc533c500c58",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 1,
+    "marker": "build123d",
+    "numeric_literals_seen": 49,
+    "top_level_assignments_seen": 0
+  },
+  "parameters": [
+    {
+      "default": 54.0,
+      "key": "height_mm",
+      "kind": "number",
+      "maximum": 300.0,
+      "minimum": 5.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 21.6,
+      "key": "inner_diameter_mm",
+      "kind": "number",
+      "maximum": 200.0,
+      "minimum": 2.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 2.0,
+      "key": "wall_mm",
+      "kind": "number",
+      "maximum": 12.0,
+      "minimum": 0.8,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/vase.py",
+  "raw_sha256": "5d7b59db01f4e6edd76fe9d823e670864549b1be2c3c279a0324fac91eccced5",
+  "recipe_id": "rcp-build123d-vase-vase",
+  "retrieval_date": "2026-07-14",
+  "source_name": "build123d",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "72cecc0f8950507e6cf4d150b0413ca4c7561d6d",
+  "upstream_url": "https://github.com/gumyr/build123d"
+}

@@ -1,0 +1,148 @@
+{
+  "recipe_id": "fixture.universal_adapter_plate",
+  "name": "Universal Adapter Plate",
+  "description": "A rounded plate bridging two independently configured rectangular bolt patterns with hardware-standard hole styles and an optional centered clearance opening.",
+  "category": "fixtures/adapters",
+  "module": "universal_adapter_plate",
+  "function": "build_universal_adapter_plate",
+  "units": "mm",
+  "tags": [
+    "adapter",
+    "mounting",
+    "parametric",
+    "bolt-pattern"
+  ],
+  "feature_tags": [
+    "mounting_face",
+    "pattern_a_interfaces",
+    "pattern_b_interfaces",
+    "adapter_outline"
+  ],
+  "parameters": {
+    "plate_width": {
+      "type": "number",
+      "default": 80.0,
+      "minimum": 8.0,
+      "maximum": 1000.0,
+      "description": "Overall X dimension; raised when necessary to contain the selected hardware profiles."
+    },
+    "plate_height": {
+      "type": "number",
+      "default": 60.0,
+      "minimum": 8.0,
+      "maximum": 1000.0,
+      "description": "Overall Y dimension; raised when necessary to contain the selected hardware profiles."
+    },
+    "plate_thickness": {
+      "type": "number",
+      "default": 4.0,
+      "minimum": 0.8,
+      "maximum": 100.0,
+      "description": "Overall Z thickness; raised when needed to retain a pilot throat below a selected recess or heat-set entry taper."
+    },
+    "corner_radius": {
+      "type": "number",
+      "default": 4.0,
+      "minimum": 0.0,
+      "description": "Outer vertical-edge fillet, clamped below half the shorter plate dimension."
+    },
+    "pattern_a_spacing_x": {
+      "type": "number",
+      "default": 50.0,
+      "minimum": 0.0
+    },
+    "pattern_a_spacing_y": {
+      "type": "number",
+      "default": 40.0,
+      "minimum": 0.0
+    },
+    "pattern_a_count_x": {
+      "type": "integer",
+      "default": 2,
+      "minimum": 1,
+      "maximum": 12
+    },
+    "pattern_a_count_y": {
+      "type": "integer",
+      "default": 2,
+      "minimum": 1,
+      "maximum": 12
+    },
+    "screw_type_a": {
+      "type": "string",
+      "default": "M3",
+      "enum": ["M2", "M2.5", "M3", "M4", "M5"]
+    },
+    "hole_style_a": {
+      "type": "string",
+      "default": "clearance",
+      "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]
+    },
+    "pattern_b_spacing_x": {
+      "type": "number",
+      "default": 30.0,
+      "minimum": 0.0
+    },
+    "pattern_b_spacing_y": {
+      "type": "number",
+      "default": 20.0,
+      "minimum": 0.0
+    },
+    "pattern_b_count_x": {
+      "type": "integer",
+      "default": 2,
+      "minimum": 1,
+      "maximum": 12
+    },
+    "pattern_b_count_y": {
+      "type": "integer",
+      "default": 2,
+      "minimum": 1,
+      "maximum": 12
+    },
+    "screw_type_b": {
+      "type": "string",
+      "default": "M3",
+      "enum": ["M2", "M2.5", "M3", "M4", "M5"]
+    },
+    "hole_style_b": {
+      "type": "string",
+      "default": "clearance",
+      "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]
+    },
+    "pattern_offset_x": {
+      "type": "number",
+      "default": 0.0,
+      "description": "Requested X offset of pattern B relative to centered pattern A; edge- and overlap-safe clamping applies."
+    },
+    "pattern_offset_y": {
+      "type": "number",
+      "default": 0.0,
+      "description": "Requested Y offset of pattern B relative to centered pattern A; edge- and overlap-safe clamping applies."
+    },
+    "center_opening_diameter": {
+      "type": "number",
+      "default": 0.0,
+      "minimum": 0.0,
+      "description": "Optional centered through-opening; zero disables it and unsafe diameters shrink automatically."
+    },
+    "edge_margin": {
+      "type": "number",
+      "default": 2.0,
+      "minimum": 0.5,
+      "maximum": 100.0
+    },
+    "minimum_web": {
+      "type": "number",
+      "default": 1.2,
+      "minimum": 0.2,
+      "maximum": 100.0,
+      "description": "Minimum material requested between independent cutter envelopes and the center opening."
+    }
+  },
+  "behavior": {
+    "pattern_defaults": "Counts of 2 by 2 create four-corner patterns.",
+    "normalization": "Hardware values normalize through hardware.py; dimensions, counts, spacing, corner radius, offset, opening diameter, style-dependent minimum thickness, and irreconcilable cross-pattern counts clamp to build-safe ranges.",
+    "overlap_policy": "Pattern B is shifted within its safe offset range to avoid partial cutter overlap. Exactly coincident interfaces are shared only when the combined cutter envelope preserves every retained neighboring interface; crowded fallbacks reduce conflicting points before cutting."
+  }
+}

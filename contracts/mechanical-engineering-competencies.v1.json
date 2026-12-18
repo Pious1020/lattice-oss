@@ -1,0 +1,1586 @@
+{
+  "basis": "Process-, physics-, and topic-based competencies; product and object families never determine eligibility.",
+  "competencies": [
+    {
+      "description": "Plan lifecycle work, technical reviews, ownership, schedule, and release.",
+      "domain": "engineering_process",
+      "evidence_classes": [
+        "deterministic",
+        "specialist_authority"
+      ],
+      "id": "competency-program-planning",
+      "method_signals": [
+        "program plan",
+        "review",
+        "release"
+      ],
+      "name": "Engineering program planning",
+      "normative_areas": [
+        "engineering_management",
+        "release_and_production_readiness"
+      ],
+      "output_signals": [
+        "work package",
+        "checkpoint",
+        "release package"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "schedule",
+        "coordination",
+        "release"
+      ],
+      "stage_signals": [
+        "planning",
+        "release",
+        "production"
+      ]
+    },
+    {
+      "description": "Elicit needs, stakeholders, use scenarios, modes, boundaries, and outcomes.",
+      "domain": "systems_engineering",
+      "evidence_classes": [
+        "deterministic",
+        "physical",
+        "specialist_authority"
+      ],
+      "id": "competency-stakeholder-conops",
+      "method_signals": [
+        "interview",
+        "conops",
+        "scenario",
+        "boundary"
+      ],
+      "name": "Stakeholder needs and concept of operations",
+      "normative_areas": [
+        "stakeholder_needs_and_conops"
+      ],
+      "output_signals": [
+        "need statement",
+        "conops",
+        "stakeholder map"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "misuse",
+        "missing stakeholder"
+      ],
+      "stage_signals": [
+        "need",
+        "stakeholder_requirements",
+        "concept_of_operations"
+      ]
+    },
+    {
+      "description": "Write, normalize, allocate, trace, and verify measurable requirements.",
+      "domain": "systems_engineering",
+      "evidence_classes": [
+        "deterministic",
+        "physical"
+      ],
+      "id": "competency-requirements",
+      "method_signals": [
+        "requirement",
+        "allocation",
+        "traceability"
+      ],
+      "name": "Requirements engineering",
+      "normative_areas": [
+        "requirements_engineering"
+      ],
+      "output_signals": [
+        "requirement",
+        "verification matrix"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "ambiguous",
+        "unverified"
+      ],
+      "stage_signals": [
+        "requirements",
+        "verification"
+      ]
+    },
+    {
+      "description": "Define decomposition, boundaries, interfaces, dependencies, and configurations.",
+      "domain": "systems_engineering",
+      "evidence_classes": [
+        "deterministic",
+        "physical"
+      ],
+      "id": "competency-architecture-interfaces",
+      "method_signals": [
+        "architecture",
+        "interface",
+        "decomposition"
+      ],
+      "name": "System architecture and interfaces",
+      "normative_areas": [
+        "system_architecture_and_interfaces"
+      ],
+      "output_signals": [
+        "architecture",
+        "interface control"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "integration",
+        "interface"
+      ],
+      "stage_signals": [
+        "architecture",
+        "concept_design"
+      ]
+    },
+    {
+      "description": "Establish baselines, fingerprints, revisions, change impact, and release identity.",
+      "domain": "engineering_process",
+      "evidence_classes": [
+        "deterministic"
+      ],
+      "id": "competency-configuration-control",
+      "method_signals": [
+        "configuration",
+        "baseline",
+        "change control",
+        "invalidation"
+      ],
+      "name": "Configuration and change control",
+      "normative_areas": [
+        "configuration_and_change_control"
+      ],
+      "output_signals": [
+        "baseline",
+        "change record",
+        "configuration"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "stale",
+        "revision",
+        "traceability"
+      ],
+      "stage_signals": [
+        "detailed_design",
+        "release",
+        "sustainment"
+      ]
+    },
+    {
+      "description": "Identify hazards and failure modes; assess, mitigate, and verify residual risk.",
+      "domain": "engineering_process",
+      "evidence_classes": [
+        "deterministic",
+        "solver",
+        "physical",
+        "specialist_authority"
+      ],
+      "id": "competency-risk-safety-reliability",
+      "method_signals": [
+        "risk",
+        "hazard",
+        "fmea",
+        "reliability",
+        "fault"
+      ],
+      "name": "Risk, safety, and reliability engineering",
+      "normative_areas": [
+        "risk_safety_and_reliability"
+      ],
+      "output_signals": [
+        "risk register",
+        "hazard analysis",
+        "failure mode"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "safety",
+        "hazard",
+        "failure",
+        "reliability"
+      ],
+      "stage_signals": [
+        "concept_design",
+        "analysis",
+        "verification",
+        "validation"
+      ]
+    },
+    {
+      "description": "Compare alternatives using explicit criteria, uncertainty, rationale, and authority.",
+      "domain": "engineering_process",
+      "evidence_classes": [
+        "deterministic",
+        "estimated"
+      ],
+      "id": "competency-trade-decisions",
+      "method_signals": [
+        "trade study",
+        "decision",
+        "optimization"
+      ],
+      "name": "Trade studies and decision analysis",
+      "normative_areas": [
+        "trade_studies_and_decision_analysis"
+      ],
+      "output_signals": [
+        "decision matrix",
+        "trade report"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "tradeoff",
+        "selection"
+      ],
+      "stage_signals": [
+        "concept_design",
+        "preliminary_design"
+      ]
+    },
+    {
+      "description": "Locate authoritative sources and preserve identity, provenance, limits, and citations.",
+      "domain": "engineering_process",
+      "evidence_classes": [
+        "deterministic",
+        "specialist_authority"
+      ],
+      "id": "competency-technical-research",
+      "method_signals": [
+        "source review",
+        "research",
+        "datasheet",
+        "standard"
+      ],
+      "name": "Technical research and source authority",
+      "normative_areas": [
+        "technical_research_and_source_authority"
+      ],
+      "output_signals": [
+        "source record",
+        "citation",
+        "fact record"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "source",
+        "obsolete",
+        "unsupported"
+      ],
+      "stage_signals": [
+        "research",
+        "requirements",
+        "analysis"
+      ]
+    },
+    {
+      "description": "Maintain dimensional consistency, tolerances, significant figures, and uncertainty.",
+      "domain": "engineering_analysis",
+      "evidence_classes": [
+        "deterministic"
+      ],
+      "id": "competency-units-uncertainty",
+      "method_signals": [
+        "unit-safe",
+        "dimensional",
+        "uncertainty",
+        "calculation"
+      ],
+      "name": "Units, dimensions, and uncertainty",
+      "normative_areas": [
+        "units_dimensions_and_uncertainty"
+      ],
+      "output_signals": [
+        "calculation",
+        "uncertainty budget"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "unit",
+        "uncertainty",
+        "tolerance"
+      ],
+      "stage_signals": [
+        "calculation",
+        "analysis",
+        "verification"
+      ]
+    },
+    {
+      "description": "Resolve loads, reactions, free-body diagrams, equilibrium, and load paths.",
+      "domain": "mechanical_sciences",
+      "evidence_classes": [
+        "deterministic",
+        "solver",
+        "physical"
+      ],
+      "id": "competency-statics-load-paths",
+      "method_signals": [
+        "static",
+        "free-body",
+        "load path",
+        "equilibrium"
+      ],
+      "name": "Statics and load paths",
+      "normative_areas": [
+        "statics_and_load_paths"
+      ],
+      "output_signals": [
+        "load case",
+        "reaction",
+        "margin"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "load",
+        "overload",
+        "stability"
+      ],
+      "stage_signals": [
+        "analysis",
+        "preliminary_design"
+      ]
+    },
+    {
+      "description": "Analyze motion, inertia, constraints, degrees of freedom, and transient response.",
+      "domain": "mechanical_sciences",
+      "evidence_classes": [
+        "deterministic",
+        "solver",
+        "physical"
+      ],
+      "id": "competency-dynamics-kinematics",
+      "method_signals": [
+        "dynamic",
+        "kinematic",
+        "motion",
+        "mechanism"
+      ],
+      "name": "Dynamics, kinematics, and mechanisms",
+      "normative_areas": [
+        "dynamics_kinematics_and_mechanisms"
+      ],
+      "output_signals": [
+        "motion study",
+        "joint model",
+        "trajectory"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "impact",
+        "speed",
+        "acceleration",
+        "motion"
+      ],
+      "stage_signals": [
+        "analysis",
+        "preliminary_design"
+      ]
+    },
+    {
+      "description": "Evaluate stress, deflection, yield, buckling, margins, and stability.",
+      "domain": "mechanical_sciences",
+      "evidence_classes": [
+        "deterministic",
+        "solver",
+        "physical"
+      ],
+      "id": "competency-stress-strength-stability",
+      "method_signals": [
+        "stress",
+        "strength",
+        "buckling",
+        "deflection"
+      ],
+      "name": "Stress, strength, and stability",
+      "normative_areas": [
+        "stress_strength_and_stability"
+      ],
+      "output_signals": [
+        "stress report",
+        "margin of safety"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "yield",
+        "buckling",
+        "strength",
+        "collapse"
+      ],
+      "stage_signals": [
+        "analysis",
+        "detailed_design"
+      ]
+    },
+    {
+      "description": "Assess cyclic life, cracks, fracture mechanics, damage, and inspection intervals.",
+      "domain": "mechanical_sciences",
+      "evidence_classes": [
+        "deterministic",
+        "solver",
+        "physical",
+        "specialist_authority"
+      ],
+      "id": "competency-fatigue-fracture",
+      "method_signals": [
+        "fatigue",
+        "fracture",
+        "damage tolerance",
+        "crack"
+      ],
+      "name": "Fatigue, fracture, and damage tolerance",
+      "normative_areas": [
+        "fatigue_fracture_and_damage_tolerance"
+      ],
+      "output_signals": [
+        "life estimate",
+        "damage assessment"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "fatigue",
+        "fracture",
+        "cycle",
+        "crack"
+      ],
+      "stage_signals": [
+        "analysis",
+        "validation",
+        "sustainment"
+      ]
+    },
+    {
+      "description": "Analyze modal, forced, random, shock, isolation, and acoustic response.",
+      "domain": "mechanical_sciences",
+      "evidence_classes": [
+        "solver",
+        "physical"
+      ],
+      "id": "competency-vibration-acoustics",
+      "method_signals": [
+        "modal",
+        "vibration",
+        "acoustic",
+        "shock"
+      ],
+      "name": "Vibration and acoustics",
+      "normative_areas": [
+        "vibration_and_acoustics"
+      ],
+      "output_signals": [
+        "spectrum",
+        "modal result",
+        "noise result"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "resonance",
+        "vibration",
+        "noise",
+        "shock"
+      ],
+      "stage_signals": [
+        "analysis",
+        "verification"
+      ]
+    },
+    {
+      "description": "Analyze conduction, convection, radiation, thermal expansion, and transients.",
+      "domain": "mechanical_sciences",
+      "evidence_classes": [
+        "deterministic",
+        "solver",
+        "physical"
+      ],
+      "id": "competency-thermal-sciences",
+      "method_signals": [
+        "thermal",
+        "heat transfer",
+        "temperature"
+      ],
+      "name": "Thermal sciences",
+      "normative_areas": [
+        "thermal_sciences"
+      ],
+      "output_signals": [
+        "thermal budget",
+        "temperature field"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "temperature",
+        "overheat",
+        "thermal"
+      ],
+      "stage_signals": [
+        "analysis",
+        "verification"
+      ]
+    },
+    {
+      "description": "Analyze internal and external flow, pressure loss, forces, leakage, and sealing.",
+      "domain": "mechanical_sciences",
+      "evidence_classes": [
+        "deterministic",
+        "solver",
+        "physical"
+      ],
+      "id": "competency-fluid-mechanics",
+      "method_signals": [
+        "fluid",
+        "flow",
+        "pressure",
+        "cfd"
+      ],
+      "name": "Fluid mechanics",
+      "normative_areas": [
+        "fluid_mechanics"
+      ],
+      "output_signals": [
+        "flow result",
+        "pressure result"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "pressure",
+        "leak",
+        "flow",
+        "cavitation"
+      ],
+      "stage_signals": [
+        "analysis",
+        "verification"
+      ]
+    },
+    {
+      "description": "Assess friction, contact, lubrication regime, wear, life, and surface interactions.",
+      "domain": "mechanical_sciences",
+      "evidence_classes": [
+        "deterministic",
+        "solver",
+        "physical"
+      ],
+      "id": "competency-tribology",
+      "method_signals": [
+        "tribology",
+        "friction",
+        "wear",
+        "lubrication",
+        "contact"
+      ],
+      "name": "Tribology, lubrication, and wear",
+      "normative_areas": [
+        "tribology_lubrication_and_wear"
+      ],
+      "output_signals": [
+        "wear estimate",
+        "lubrication specification"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "wear",
+        "friction",
+        "seizure"
+      ],
+      "stage_signals": [
+        "analysis",
+        "detailed_design",
+        "sustainment"
+      ]
+    },
+    {
+      "description": "Select and substantiate material properties, condition, compatibility, and degradation.",
+      "domain": "materials_and_manufacturing",
+      "evidence_classes": [
+        "deterministic",
+        "physical",
+        "specialist_authority"
+      ],
+      "id": "competency-materials",
+      "method_signals": [
+        "material",
+        "property",
+        "compatibility",
+        "corrosion"
+      ],
+      "name": "Materials selection and characterization",
+      "normative_areas": [
+        "materials_selection_and_characterization"
+      ],
+      "output_signals": [
+        "material specification",
+        "property record"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "corrosion",
+        "creep",
+        "degradation",
+        "material"
+      ],
+      "stage_signals": [
+        "concept_design",
+        "detailed_design",
+        "analysis"
+      ]
+    },
+    {
+      "description": "Select and constrain subtractive, additive, forming, molding, casting, and finishing.",
+      "domain": "materials_and_manufacturing",
+      "evidence_classes": [
+        "deterministic",
+        "physical",
+        "specialist_authority"
+      ],
+      "id": "competency-manufacturing-process",
+      "method_signals": [
+        "manufacturing",
+        "machining",
+        "additive",
+        "forming",
+        "molding",
+        "casting"
+      ],
+      "name": "Manufacturing process engineering",
+      "normative_areas": [
+        "manufacturing_processes"
+      ],
+      "output_signals": [
+        "process plan",
+        "manufacturing specification"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "manufacturability",
+        "process capability"
+      ],
+      "stage_signals": [
+        "detailed_design",
+        "production"
+      ]
+    },
+    {
+      "description": "Design joining, fastening, bonding, welding, assembly sequence, and access.",
+      "domain": "materials_and_manufacturing",
+      "evidence_classes": [
+        "deterministic",
+        "physical",
+        "specialist_authority"
+      ],
+      "id": "competency-joining-assembly",
+      "method_signals": [
+        "joining",
+        "fastening",
+        "bonding",
+        "welding",
+        "assembly"
+      ],
+      "name": "Joining and assembly engineering",
+      "normative_areas": [
+        "joining_and_assembly"
+      ],
+      "output_signals": [
+        "joint specification",
+        "assembly plan"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "joint",
+        "assembly",
+        "preload"
+      ],
+      "stage_signals": [
+        "detailed_design",
+        "production"
+      ]
+    },
+    {
+      "description": "Define datums, dimensions, geometric tolerances, fits, and tolerance stacks.",
+      "domain": "design_definition",
+      "evidence_classes": [
+        "deterministic",
+        "physical"
+      ],
+      "id": "competency-dimensional-engineering",
+      "method_signals": [
+        "gdt",
+        "gd&t",
+        "tolerance",
+        "datum",
+        "fit"
+      ],
+      "name": "Dimensional engineering, GD&T, and tolerancing",
+      "normative_areas": [
+        "dimensional_engineering_gdt_and_tolerancing"
+      ],
+      "output_signals": [
+        "tolerance stack",
+        "datum scheme",
+        "dimension"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "fit",
+        "clearance",
+        "tolerance"
+      ],
+      "stage_signals": [
+        "detailed_design",
+        "verification"
+      ]
+    },
+    {
+      "description": "Plan calibrated measurement, sampling, inspection, test fixtures, and acceptance.",
+      "domain": "verification",
+      "evidence_classes": [
+        "physical"
+      ],
+      "id": "competency-metrology-test",
+      "method_signals": [
+        "measure",
+        "inspection",
+        "metrology",
+        "test"
+      ],
+      "name": "Metrology, inspection, and test",
+      "normative_areas": [
+        "metrology_inspection_and_test"
+      ],
+      "output_signals": [
+        "inspection plan",
+        "test report",
+        "measurement"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "measurement",
+        "detectability",
+        "acceptance"
+      ],
+      "stage_signals": [
+        "prototype",
+        "verification",
+        "production"
+      ]
+    },
+    {
+      "description": "Author stable parametric features, references, constraints, and editable design intent.",
+      "domain": "cad",
+      "evidence_classes": [
+        "deterministic",
+        "visual"
+      ],
+      "id": "competency-parametric-cad",
+      "method_signals": [
+        "parametric",
+        "feature",
+        "constraint",
+        "cad"
+      ],
+      "name": "Parametric CAD and design intent",
+      "normative_areas": [
+        "parametric_cad_and_design_intent"
+      ],
+      "output_signals": [
+        "solid model",
+        "parameter set",
+        "geometry"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "rebuild",
+        "design intent",
+        "geometry"
+      ],
+      "stage_signals": [
+        "preliminary_design",
+        "detailed_design",
+        "geometry_generation"
+      ]
+    },
+    {
+      "description": "Manage assembly structure, frames, mates, interfaces, motion, and configurations.",
+      "domain": "cad",
+      "evidence_classes": [
+        "deterministic",
+        "visual",
+        "physical"
+      ],
+      "id": "competency-assembly-cad",
+      "method_signals": [
+        "assembly cad",
+        "mate",
+        "interface",
+        "configuration"
+      ],
+      "name": "Assembly CAD and interface management",
+      "normative_areas": [
+        "assembly_cad_and_interface_management"
+      ],
+      "output_signals": [
+        "assembly model",
+        "interface definition"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "interference",
+        "alignment",
+        "interface"
+      ],
+      "stage_signals": [
+        "preliminary_design",
+        "detailed_design",
+        "geometry_generation"
+      ]
+    },
+    {
+      "description": "Create, inspect, repair, and translate boundary, surface, solid, and mesh models.",
+      "domain": "cad",
+      "evidence_classes": [
+        "deterministic",
+        "visual"
+      ],
+      "id": "competency-geometry-representation",
+      "method_signals": [
+        "surface",
+        "solid",
+        "mesh",
+        "topology",
+        "geometry repair"
+      ],
+      "name": "Surface, solid, and mesh geometry",
+      "normative_areas": [
+        "surface_solid_and_mesh_geometry"
+      ],
+      "output_signals": [
+        "surface model",
+        "solid model",
+        "mesh"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "non-manifold",
+        "topology",
+        "translation"
+      ],
+      "stage_signals": [
+        "geometry_generation",
+        "geometry_inspection"
+      ]
+    },
+    {
+      "description": "Use deterministic APIs, geometry kernels, source generation, and bounded automation.",
+      "domain": "cad",
+      "evidence_classes": [
+        "deterministic",
+        "visual"
+      ],
+      "id": "competency-cad-automation-kernels",
+      "method_signals": [
+        "geometry kernel",
+        "cad api",
+        "automation",
+        "executable parametric cad"
+      ],
+      "name": "CAD automation and geometry kernels",
+      "normative_areas": [
+        "cad_automation_and_geometry_kernels"
+      ],
+      "output_signals": [
+        "cad source",
+        "generated artifact",
+        "inspection manifest"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "kernel",
+        "execution",
+        "unsupported operation"
+      ],
+      "stage_signals": [
+        "geometry_generation",
+        "geometry_inspection"
+      ]
+    },
+    {
+      "description": "Create released definition with views, annotations, product metadata, and item structure.",
+      "domain": "design_definition",
+      "evidence_classes": [
+        "deterministic",
+        "visual",
+        "specialist_authority"
+      ],
+      "id": "competency-drawings-mbd-bom",
+      "method_signals": [
+        "drawing",
+        "mbd",
+        "bom",
+        "annotation"
+      ],
+      "name": "Technical drawings, MBD, and BOM",
+      "normative_areas": [
+        "technical_drawings_mbd_and_bom"
+      ],
+      "output_signals": [
+        "drawing",
+        "model-based definition",
+        "bill of materials"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "definition",
+        "procurement",
+        "release"
+      ],
+      "stage_signals": [
+        "detailed_design",
+        "release"
+      ]
+    },
+    {
+      "description": "Plan and execute structural finite-element models with appropriate fidelity.",
+      "domain": "simulation",
+      "evidence_classes": [
+        "solver"
+      ],
+      "id": "competency-structural-simulation",
+      "method_signals": [
+        "fea",
+        "finite element",
+        "structural simulation"
+      ],
+      "name": "Structural simulation",
+      "normative_areas": [
+        "structural_simulation"
+      ],
+      "output_signals": [
+        "stress field",
+        "displacement field",
+        "modal result"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "mesh",
+        "boundary condition",
+        "nonlinearity"
+      ],
+      "stage_signals": [
+        "analysis"
+      ]
+    },
+    {
+      "description": "Plan and execute heat-transfer and computational-fluid-dynamics models.",
+      "domain": "simulation",
+      "evidence_classes": [
+        "solver"
+      ],
+      "id": "competency-thermal-fluid-simulation",
+      "method_signals": [
+        "cfd",
+        "thermal simulation",
+        "conjugate heat transfer"
+      ],
+      "name": "Thermal and fluid simulation",
+      "normative_areas": [
+        "thermal_and_fluid_simulation"
+      ],
+      "output_signals": [
+        "flow field",
+        "temperature field",
+        "pressure field"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "turbulence",
+        "convergence",
+        "boundary condition"
+      ],
+      "stage_signals": [
+        "analysis"
+      ]
+    },
+    {
+      "description": "Couple interacting physical domains with explicit transfer and convergence controls.",
+      "domain": "simulation",
+      "evidence_classes": [
+        "solver",
+        "physical"
+      ],
+      "id": "competency-multiphysics",
+      "method_signals": [
+        "multiphysics",
+        "coupled",
+        "co-simulation"
+      ],
+      "name": "Multiphysics modeling",
+      "normative_areas": [
+        "multiphysics_modeling"
+      ],
+      "output_signals": [
+        "coupled model",
+        "transfer result"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "coupling",
+        "instability",
+        "convergence"
+      ],
+      "stage_signals": [
+        "analysis"
+      ]
+    },
+    {
+      "description": "Verify numerics, validate models, assess sensitivity, convergence, and uncertainty.",
+      "domain": "simulation",
+      "evidence_classes": [
+        "deterministic",
+        "solver",
+        "physical"
+      ],
+      "id": "competency-simulation-vvuq",
+      "method_signals": [
+        "mesh convergence",
+        "verification",
+        "validation",
+        "sensitivity",
+        "uncertainty"
+      ],
+      "name": "Simulation V&V and uncertainty quantification",
+      "normative_areas": [
+        "simulation_verification_validation_and_uncertainty"
+      ],
+      "output_signals": [
+        "convergence study",
+        "validation report",
+        "uncertainty result"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "model form",
+        "convergence",
+        "uncertainty"
+      ],
+      "stage_signals": [
+        "analysis",
+        "verification",
+        "validation"
+      ]
+    },
+    {
+      "description": "Design prototypes and controlled experiments with instrumentation and repeatability.",
+      "domain": "verification",
+      "evidence_classes": [
+        "physical"
+      ],
+      "id": "competency-prototype-experiment",
+      "method_signals": [
+        "prototype",
+        "experiment",
+        "doe",
+        "instrumentation"
+      ],
+      "name": "Prototype and experiment design",
+      "normative_areas": [
+        "prototype_and_experiment_design"
+      ],
+      "output_signals": [
+        "prototype plan",
+        "experiment plan",
+        "test article"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "repeatability",
+        "instrumentation",
+        "sample"
+      ],
+      "stage_signals": [
+        "prototype",
+        "validation"
+      ]
+    },
+    {
+      "description": "Bind claims to applicable, current evidence and enforce acceptance and authority.",
+      "domain": "verification",
+      "evidence_classes": [
+        "deterministic",
+        "solver",
+        "physical",
+        "visual",
+        "specialist_authority"
+      ],
+      "id": "competency-verification-claims",
+      "method_signals": [
+        "criterion-to-evidence",
+        "verification",
+        "validation",
+        "claim"
+      ],
+      "name": "Verification, validation, and claim evidence",
+      "normative_areas": [
+        "verification_validation_and_claim_evidence"
+      ],
+      "output_signals": [
+        "evidence record",
+        "verification matrix",
+        "validation report"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "evidence",
+        "stale",
+        "acceptance"
+      ],
+      "stage_signals": [
+        "verification",
+        "validation",
+        "release"
+      ]
+    },
+    {
+      "description": "Address human capability, access, ergonomics, misuse, service, and maintainability.",
+      "domain": "lifecycle",
+      "evidence_classes": [
+        "physical",
+        "visual",
+        "specialist_authority"
+      ],
+      "id": "competency-human-maintainability",
+      "method_signals": [
+        "human factors",
+        "ergonomic",
+        "maintainability",
+        "service"
+      ],
+      "name": "Human factors and maintainability",
+      "normative_areas": [
+        "human_factors_and_maintainability"
+      ],
+      "output_signals": [
+        "task analysis",
+        "maintenance plan"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "ergonomic",
+        "misuse",
+        "maintenance"
+      ],
+      "stage_signals": [
+        "concept_of_operations",
+        "validation",
+        "sustainment"
+      ]
+    },
+    {
+      "description": "Plan cost, schedule, sourcing, obsolescence, production volume, and support.",
+      "domain": "lifecycle",
+      "evidence_classes": [
+        "deterministic",
+        "estimated",
+        "specialist_authority"
+      ],
+      "id": "competency-cost-schedule-supply",
+      "method_signals": [
+        "cost",
+        "schedule",
+        "supply",
+        "make buy",
+        "lifecycle"
+      ],
+      "name": "Cost, schedule, supply, and lifecycle planning",
+      "normative_areas": [
+        "cost_schedule_supply_and_lifecycle"
+      ],
+      "output_signals": [
+        "cost estimate",
+        "schedule",
+        "sourcing plan"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "cost",
+        "lead time",
+        "supply",
+        "obsolescence"
+      ],
+      "stage_signals": [
+        "planning",
+        "production",
+        "sustainment"
+      ]
+    },
+    {
+      "description": "Assess resource impacts, repair, reuse, recycling, disposal, and retirement.",
+      "domain": "lifecycle",
+      "evidence_classes": [
+        "deterministic",
+        "estimated",
+        "specialist_authority"
+      ],
+      "id": "competency-sustainability-end-life",
+      "method_signals": [
+        "sustainability",
+        "life cycle assessment",
+        "recycling",
+        "retirement"
+      ],
+      "name": "Sustainability and end of life",
+      "normative_areas": [
+        "sustainability_and_end_of_life"
+      ],
+      "output_signals": [
+        "lifecycle assessment",
+        "retirement plan"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "environmental",
+        "waste",
+        "disposal"
+      ],
+      "stage_signals": [
+        "concept_design",
+        "sustainment",
+        "retirement"
+      ]
+    },
+    {
+      "description": "Identify applicable law, code, standard, certification, and reserved specialist scope.",
+      "domain": "assurance",
+      "evidence_classes": [
+        "specialist_authority"
+      ],
+      "id": "competency-codes-specialist-authority",
+      "method_signals": [
+        "code",
+        "standard",
+        "regulatory",
+        "certification",
+        "specialist"
+      ],
+      "name": "Regulatory, codes, and specialist authority",
+      "normative_areas": [
+        "regulatory_codes_and_specialist_authority"
+      ],
+      "output_signals": [
+        "compliance matrix",
+        "authority approval"
+      ],
+      "prerequisite_competency_ids": [],
+      "proficiency_scale": {
+        "0": "No demonstrated proficiency.",
+        "1": "Can perform bounded work with detailed supervision.",
+        "2": "Can perform routine work and explain assumptions and limits.",
+        "3": "Can independently plan, execute, verify, and review consequential work.",
+        "4": "Can set method, adjudicate novel cases, and provide independent authority."
+      },
+      "risk_signals": [
+        "regulatory",
+        "compliance",
+        "specialist"
+      ],
+      "stage_signals": [
+        "requirements",
+        "verification",
+        "release"
+      ]
+    }
+  ],
+  "normative_areas": [
+    "engineering_management",
+    "stakeholder_needs_and_conops",
+    "requirements_engineering",
+    "system_architecture_and_interfaces",
+    "configuration_and_change_control",
+    "risk_safety_and_reliability",
+    "trade_studies_and_decision_analysis",
+    "technical_research_and_source_authority",
+    "units_dimensions_and_uncertainty",
+    "statics_and_load_paths",
+    "dynamics_kinematics_and_mechanisms",
+    "stress_strength_and_stability",
+    "fatigue_fracture_and_damage_tolerance",
+    "vibration_and_acoustics",
+    "thermal_sciences",
+    "fluid_mechanics",
+    "tribology_lubrication_and_wear",
+    "materials_selection_and_characterization",
+    "manufacturing_processes",
+    "joining_and_assembly",
+    "dimensional_engineering_gdt_and_tolerancing",
+    "metrology_inspection_and_test",
+    "parametric_cad_and_design_intent",
+    "assembly_cad_and_interface_management",
+    "surface_solid_and_mesh_geometry",
+    "cad_automation_and_geometry_kernels",
+    "technical_drawings_mbd_and_bom",
+    "structural_simulation",
+    "thermal_and_fluid_simulation",
+    "multiphysics_modeling",
+    "simulation_verification_validation_and_uncertainty",
+    "prototype_and_experiment_design",
+    "verification_validation_and_claim_evidence",
+    "human_factors_and_maintainability",
+    "cost_schedule_supply_and_lifecycle",
+    "sustainability_and_end_of_life",
+    "regulatory_codes_and_specialist_authority",
+    "release_and_production_readiness"
+  ],
+  "taxonomy_id": "lattice.mechanical-engineering-competencies",
+  "title": "Mechanical Engineering and CAD Competency Taxonomy",
+  "version": "1.0.0"
+}

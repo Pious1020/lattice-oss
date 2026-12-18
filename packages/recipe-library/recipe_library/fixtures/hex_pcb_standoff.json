@@ -1,0 +1,22 @@
+{
+  "recipe_id": "fixture.hex_pcb_standoff",
+  "name": "Hex PCB Standoff",
+  "description": "Wrenchable hex PCB standoff with independently configurable bottom and top male/female fastener interfaces.",
+  "category": "fixtures/hardware_standoffs",
+  "module": "hex_pcb_standoff",
+  "function": "build",
+  "parameters": {
+    "height": {"type": "number", "default": 10.0, "minimum": 2.0, "maximum": 100.0, "unit": "mm"},
+    "across_flats": {"type": "number", "default": 7.0, "minimum": 2.0, "maximum": 50.0, "unit": "mm"},
+    "configuration": {"type": "string", "default": "female_female", "enum": ["female_female", "male_female", "female_male", "male_male"]},
+    "male_length": {"type": "number", "default": 6.0, "minimum": 2.0, "maximum": 30.0, "unit": "mm"},
+    "female_depth": {"type": "number", "default": 5.0, "minimum": 2.5, "maximum": 50.0, "unit": "mm"},
+    "wall_thickness": {"type": "number", "default": 1.2, "minimum": 0.8, "maximum": 6.0, "unit": "mm"},
+    "male_diameter_allowance": {"type": "number", "default": -0.1, "minimum": -0.4, "maximum": 0.4, "unit": "mm"},
+    "screw_type": {"type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+    "hole_style": {"type": "string", "default": "tapped", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+  },
+  "validation": {"policy": "coerce_and_clamp", "configuration_order": "bottom_top", "preserves_centre_web": true},
+  "feature_tags": ["bottom_interface_face", "top_interface_face", "hex_body"],
+  "tags": ["pcb", "standoff", "hex", "male-female", "wrenchable", "parametric"]
+}

@@ -1,0 +1,51 @@
+rules:
+  - id: design-intent-fdm-min-wall
+    principle: "FDM walls meet the conservative Lattice baseline for durable multi-perimeter features."
+    operator: minimum
+    fact: minimum_wall_mm
+    threshold: 1.6
+    unit: mm
+    process: FDM
+    severity: hard
+    suggested_fix: "Thicken the wall, change orientation/profile, or document a validated printer-specific exception."
+    citation: "Stratasys FDM Design Guide, wall thickness recommendations: https://www.stratasys.com/siteassets/sdm/content---website-storage/design-guides/dg_sdm_fdm_0725a.pdf"
+  - id: design-intent-fdm-min-ligament
+    principle: "Material ligaments retain enough width to resolve as robust FDM features."
+    operator: minimum
+    fact: minimum_ligament_mm
+    threshold: 1.6
+    unit: mm
+    process: FDM
+    severity: hard
+    suggested_fix: "Increase hole-to-edge or feature-to-feature material, or validate a narrower calibrated profile."
+    citation: "Stratasys FDM Design Guide, recommended walls scale with layer thickness: https://www.stratasys.com/siteassets/sdm/content---website-storage/design-guides/dg_sdm_fdm_0725a.pdf"
+  - id: design-intent-fdm-overhang
+    principle: "Unsupported FDM overhangs remain within the conservative 45-degree self-supporting envelope."
+    operator: maximum
+    fact: maximum_unsupported_overhang_deg_from_vertical
+    threshold: 45
+    unit: deg_from_vertical
+    process: FDM
+    severity: hard
+    suggested_fix: "Reorient the part, replace the overhang with a chamfer, or add explicit support."
+    citation: "UltiMaker, Design for FDM 3D printing - overhang support: https://ultimaker.com/learn/design-for-fff-3d-printing-maximize-your-success/"
+  - id: design-intent-fdm-min-hole
+    principle: "As-printed FDM holes are large enough to remain open under a baseline desktop process."
+    operator: minimum
+    fact: minimum_hole_diameter_mm
+    threshold: 2.0
+    unit: mm
+    process: FDM
+    severity: hard
+    suggested_fix: "Enlarge the hole or print undersize and drill/ream it as a documented secondary operation."
+    citation: "UltiMaker, Design for FDM 3D printing - hole diameters: https://ultimaker.com/learn/design-for-fff-3d-printing-maximize-your-success/"
+  - id: design-intent-fdm-hole-accuracy
+    principle: "Measured FDM hole diameter error stays within the calibrated baseline."
+    operator: maximum
+    fact: maximum_absolute_hole_diameter_error_mm
+    threshold: 0.2
+    unit: mm
+    process: FDM
+    severity: soft
+    suggested_fix: "Calibrate hole compensation or specify drilling/reaming for the critical diameter."
+    citation: "Prusa Knowledge Base, Modeling with 3D printing in mind - tolerances and process dependence: https://help.prusa3d.com/article/modeling-with-3d-printing-in-mind_164135"

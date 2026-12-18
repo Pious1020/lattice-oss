@@ -1,0 +1,36 @@
+# The Vercel project's Root Directory is marketing-site/, but the CLI still
+# uploads the whole repo as deploy context. That was two separate failures:
+#
+#   1. "`files` should NOT have more than 15000 items, received 31381"
+#   2. ENOENT on apps/macos/dist/.lattice-package.<rand>/... — a transient
+#      packaging directory that a concurrent package-app.sh run deleted while
+#      the upload was walking it. A race, so it recurs unpredictably.
+#
+# None of this belongs in a static-site deploy. Excluding it fixes both.
+
+# macOS app: build products, packaging temp dirs, signed bundles.
+apps/macos/dist/
+apps/macos/build/
+apps/macos/.build/
+
+# Rust/Swift/Python build output and caches.
+target/
+.build/
+**/__pycache__/
+**/*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Test artifacts and generated CAD output — large, and never served.
+**/.lattice-package.*
+artifacts/
+scratchpad/
+
+# Everything outside the site that the site does not need.
+packages/
+apps/api/
+apps/web/
+docs/
+scripts/

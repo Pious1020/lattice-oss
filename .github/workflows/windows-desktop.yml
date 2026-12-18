@@ -1,0 +1,134 @@
+name: Windows desktop
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: windows-desktop-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows-desktop-x64:
+    # GitHub's hosted x64 image is Windows Server 2025. Physical Windows 11 GPU,
+    # dialog, accessibility, and shutdown proof is recorded with apps/windows/TESTING.md.
+    runs-on: windows-2025
+    timeout-minutes: 60
+    permissions:
+      contents: read
+    env:
+      CARGO_INCREMENTAL: '0'
+      CARGO_TERM_COLOR: always
+      RUSTUP_TOOLCHAIN: 1.88.0-x86_64-pc-windows-msvc
+      ZAI_API_KEY: ''
+      ANTHROPIC_API_KEY: ''
+      OPENAI_API_KEY: ''
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+
+      - name: Configure runner-local Cargo target
+        shell: pwsh
+        run: |
+          $target = Join-Path $env:RUNNER_TEMP 'lattice-windows-cargo'
+          "CARGO_TARGET_DIR=$target" | Out-File -FilePath $env:GITHUB_ENV -Encoding utf8 -Append
+
+      - name: Install exact Rust MSVC toolchain
+        shell: pwsh
+        run: |
+          foreach ($name in @('ZAI_API_KEY', 'ANTHROPIC_API_KEY', 'OPENAI_API_KEY')) {
+            if (-not [string]::IsNullOrEmpty([Environment]::GetEnvironmentVariable($name))) {
+              throw "model provider credential unexpectedly present: $name"
+            }
+          }
+          rustup toolchain install $env:RUSTUP_TOOLCHAIN --profile minimal --component clippy,rustfmt
+          if ((rustc --version) -ne 'rustc 1.88.0 (6b00bc388 2025-06-23)') {
+            throw "unexpected rustc: $(rustc --version)"
+          }
+          if ((cargo --version) -ne 'cargo 1.88.0 (873a06493 2025-05-10)') {
+            throw "unexpected cargo: $(cargo --version)"
+          }
+          if (-not (rustc -vV | Select-String '^host: x86_64-pc-windows-msvc$')) {
+            throw "Rust host is not x86_64-pc-windows-msvc"
+          }
+
+      - name: Check Rust formatting
+        shell: pwsh
+        run: cargo fmt --manifest-path apps/windows/Cargo.toml --all -- --check
+
+      - name: Run warnings-denied Clippy for all Windows targets
+        shell: pwsh
+        run: >-
+          cargo clippy --manifest-path apps/windows/Cargo.toml --workspace
+          --all-targets --all-features --locked -- -D warnings
+
+      - name: Run warnings-denied Clippy for the native viewport crate
+        shell: pwsh
+        run: >-
+          cargo clippy --manifest-path apps/macos/Cargo.toml -p lattice-viewport
+          --all-targets --all-features --locked -- -D warnings
+
+      - name: Run the complete native viewport test suite
+        shell: pwsh
+        run: >-
+          cargo test --manifest-path apps/macos/Cargo.toml --locked
+          -p lattice-viewport --all-targets --all-features
+
+      - name: Run native egui callback contract
+        shell: pwsh
+        run: >-
+          cargo test --manifest-path apps/macos/Cargo.toml --locked
+          -p lattice-viewport --all-features --test egui_callback_contract
+
+      - name: Run native wgpu viewport smoke
+        shell: pwsh
+        run: >-
+          cargo test --manifest-path apps/macos/Cargo.toml -p lattice-viewport
+          --test wgpu_offscreen --all-features --locked -- --nocapture
+
+      - name: Run all Windows desktop tests
+        shell: pwsh
+        run: >-
+          cargo test --manifest-path apps/windows/Cargo.toml --workspace
+          --all-targets --all-features --locked
+
+      - name: Exercise Windows Job Object descendant-tree teardown
+        shell: pwsh
+        run: >-
+          cargo test --manifest-path apps/macos/Cargo.toml --locked -p lattice-core
+          backend::tests::windows_job_is_kill_on_close_and_reaps_fast_descendant_tree
+          -- --exact --nocapture --test-threads=1
+
+      - name: Build release executable
+        shell: pwsh
+        run: |
+          cargo build --manifest-path apps/windows/Cargo.toml --workspace --all-features --release --locked
+          $executable = Join-Path $env:CARGO_TARGET_DIR 'release\lattice-windows.exe'
+          if (-not (Test-Path -LiteralPath $executable -PathType Leaf)) {
+            throw "release executable is missing: $executable"
+          }
+
+      - name: Assemble and validate internal developer package
+        shell: pwsh
+        run: |
+          $executable = Join-Path $env:CARGO_TARGET_DIR 'release\lattice-windows.exe'
+          $package = Join-Path $env:RUNNER_TEMP 'lattice-windows-dev-x64'
+          & apps/windows/scripts/package.ps1 `
+            -Executable $executable `
+            -OutputDirectory $package `
+            -CommitSha '${{ github.sha }}'
+          & apps/windows/scripts/validate-package.ps1 -PackageDirectory $package
+
+      - name: Upload versioned Windows developer package
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: lattice-windows-dev-x64
+          path: ${{ runner.temp }}/lattice-windows-dev-x64
+          if-no-files-found: error
+          retention-days: 14

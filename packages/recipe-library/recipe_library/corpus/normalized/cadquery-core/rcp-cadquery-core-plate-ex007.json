@@ -1,0 +1,93 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "cadquery_core_example",
+    "planar_mount",
+    "plate",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "cadquery_core_example",
+      "plate"
+    ],
+    "interface_kinds": [
+      "planar_mount"
+    ],
+    "part_family": "plate",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Ex007 Using Point Lists",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "72d27b50ec4e79542e617d5176150beeebeb97daf3d085e5f658febc22dc14f2",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 1,
+    "marker": "import cadquery as cq",
+    "numeric_literals_seen": 11,
+    "top_level_assignments_seen": 7
+  },
+  "parameters": [
+    {
+      "default": 4.0,
+      "key": "hole_diameter_mm",
+      "kind": "number",
+      "maximum": 20.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 23.68,
+      "key": "hole_spacing_mm",
+      "kind": "number",
+      "maximum": 100.0,
+      "minimum": 4.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 88.8,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 400.0,
+      "minimum": 10.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 4.0,
+      "key": "thickness_mm",
+      "kind": "number",
+      "maximum": 30.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 59.2,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 400.0,
+      "minimum": 10.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/Ex007_Using_Point_Lists.py",
+  "raw_sha256": "cb0f6fe75fdf81a7697b7d8964a9e3b9576a8f32acb2a00b5b0207665d517dde",
+  "recipe_id": "rcp-cadquery-core-plate-ex007",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cadquery-core",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "3e34909cee8e595b4ff69b5350a0f90f9e6466c4",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

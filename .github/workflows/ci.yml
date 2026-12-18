@@ -1,0 +1,355 @@
+name: Python and schema CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: python-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  UV_PYTHON: '3.12.12'
+
+jobs:
+  fast-python-schema:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install \
+            --disable-pip-version-check \
+            --no-deps \
+            --only-binary=:all: \
+            'uv==0.10.2'
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install Python 3.12
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked workspace
+        run: uv sync --locked --all-packages
+      - name: Validate disjoint Python test lanes
+        run: uv run python scripts/ci/python_test_lanes.py validate
+      - name: Run Ruff
+        run: uv run ruff check .
+      - name: Run fast Python and schema tests
+        run: uv run python scripts/ci/python_test_lanes.py run fast
+      - name: Install exact Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24.5.0
+      - name: Verify exact Node.js and npm
+        run: |
+          test "$(node --version)" = 'v24.5.0'
+          test "$(npm --version)" = '11.5.1'
+      - name: Check tracked web and signup JavaScript syntax
+        shell: bash
+        run: |
+          while IFS= read -r -d '' script; do
+            node --check "$script"
+          done < <(git ls-files -z 'apps/web/*.js' 'apps/signup/*.js' 'apps/signup/*.cjs')
+      - name: Run tracked web and signup tests
+        shell: bash
+        run: |
+          mapfile -d '' tests < <(git ls-files -z 'apps/web/*.test.cjs' 'apps/signup/*.test.cjs')
+          if (( ${#tests[@]} )); then
+            node --test "${tests[@]}"
+          fi
+
+  api-recovery-security-api-a:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install \
+            --disable-pip-version-check \
+            --no-deps \
+            --only-binary=:all: \
+            'uv==0.10.2'
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install Python 3.12
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked workspace with CAD integration
+        run: uv sync --locked --extra cad --all-packages
+      - name: Run API and recovery tests, shard A
+        run: uv run python scripts/ci/python_test_lanes.py run api-security-api-a
+
+  api-recovery-security-api-b:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install \
+            --disable-pip-version-check \
+            --no-deps \
+            --only-binary=:all: \
+            'uv==0.10.2'
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install Python 3.12
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked workspace with CAD integration
+        run: uv sync --locked --extra cad --all-packages
+      - name: Run API and recovery tests, shard B
+        run: uv run python scripts/ci/python_test_lanes.py run api-security-api-b
+
+  api-recovery-security-orchestration-a:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install \
+            --disable-pip-version-check \
+            --no-deps \
+            --only-binary=:all: \
+            'uv==0.10.2'
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install Python 3.12
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked workspace with CAD integration
+        run: uv sync --locked --extra cad --all-packages
+      - name: Run orchestration, planning, and model-security tests
+        run: uv run python scripts/ci/python_test_lanes.py run api-security-orchestration-a
+
+  api-recovery-security-orchestration-b:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install \
+            --disable-pip-version-check \
+            --no-deps \
+            --only-binary=:all: \
+            'uv==0.10.2'
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install Python 3.12
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked workspace with CAD integration
+        run: uv sync --locked --extra cad --all-packages
+      - name: Run orchestration integration tests, shard B
+        run: uv run python scripts/ci/python_test_lanes.py run api-security-orchestration-b
+
+  api-recovery-security-orchestration-c:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install \
+            --disable-pip-version-check \
+            --no-deps \
+            --only-binary=:all: \
+            'uv==0.10.2'
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install Python 3.12
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked workspace with CAD integration
+        run: uv sync --locked --extra cad --all-packages
+      - name: Run orchestration integration tests, shard C
+        run: uv run python scripts/ci/python_test_lanes.py run api-security-orchestration-c
+
+  deterministic-release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install \
+            --disable-pip-version-check \
+            --no-deps \
+            --only-binary=:all: \
+            'uv==0.10.2'
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install Python 3.12
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked workspace with CAD integration
+        run: uv sync --locked --extra cad --all-packages
+      - name: Run deterministic release evaluation
+        env:
+          LATTICE_EVAL_FAILURE_DIR: ${{ runner.temp }}/deterministic-release-eval-failures
+        run: uv run python -m evals.run --suite release
+      - name: Run release, package, replay, and provenance contracts
+        env:
+          LATTICE_EVAL_FAILURE_DIR: ${{ runner.temp }}/deterministic-release-eval-failures
+        run: uv run python scripts/ci/python_test_lanes.py run deterministic-release
+      - name: Upload failed deterministic release eval runs
+        if: ${{ failure() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: deterministic-release-eval-failures-${{ github.sha }}
+          path: ${{ runner.temp }}/deterministic-release-eval-failures
+          if-no-files-found: warn
+          retention-days: 7
+
+  cadquery-opencascade:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install \
+            --disable-pip-version-check \
+            --no-deps \
+            --only-binary=:all: \
+            'uv==0.10.2'
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install Python 3.12
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked CadQuery and OpenCascade workspace
+        run: uv sync --locked --extra cad --all-packages
+      - name: Run CadQuery and OpenCascade integration tests
+        run: uv run python scripts/ci/python_test_lanes.py run cad-integration
+
+  linux-containment:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install \
+            --disable-pip-version-check \
+            --no-deps \
+            --only-binary=:all: \
+            'uv==0.10.2'
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install Python 3.12
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked containment dependencies
+        run: uv sync --locked --extra cad --all-packages
+      - name: Report honest Linux containment capabilities
+        run: |
+          uv run python - <<'PY'
+          import json
+          from dataclasses import asdict
+          from cad_runner.containment import detect_capabilities
+
+          print(json.dumps(asdict(detect_capabilities()), sort_keys=True))
+          PY
+      - name: Run Linux containment, compiler-isolation, and source-policy tests
+        run: uv run python scripts/ci/python_test_lanes.py run containment --platform linux
+
+  darwin-containment:
+    runs-on: macos-26
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install \
+            --disable-pip-version-check \
+            --no-deps \
+            --only-binary=:all: \
+            'uv==0.10.2'
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version | cut -d' ' -f1-2)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install Python 3.12
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked Darwin containment dependencies
+        run: uv sync --locked --extra cad --all-packages
+      - name: Report honest Darwin containment capabilities
+        run: |
+          uv run python - <<'PY'
+          import json
+          from dataclasses import asdict
+          from cad_runner.containment import detect_capabilities
+
+          print(json.dumps(asdict(detect_capabilities()), sort_keys=True))
+          PY
+      - name: Run Darwin sandbox contracts
+        run: uv run python scripts/ci/python_test_lanes.py run containment --platform darwin

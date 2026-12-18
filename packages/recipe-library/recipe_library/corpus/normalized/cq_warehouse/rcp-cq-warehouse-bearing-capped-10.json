@@ -1,0 +1,86 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "bearing",
+    "capped",
+    "cylindrical_bore",
+    "outer_race",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "bearing",
+      "capped"
+    ],
+    "interface_kinds": [
+      "cylindrical_bore",
+      "outer_race"
+    ],
+    "part_family": "bearing",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Capped bearing 10",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "d6eff4d1487735b4abbc8816d519f910934150a2c98f279d0607dfcc77b5206a",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 0,
+    "marker": "class SingleRowDeepGrooveBallBearing",
+    "numeric_literals_seen": 122,
+    "top_level_assignments_seen": 1
+  },
+  "parameters": [
+    {
+      "default": 20.0,
+      "key": "bore_diameter_mm",
+      "kind": "number",
+      "maximum": 25.0,
+      "minimum": 15.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 52.0,
+      "key": "outer_diameter_mm",
+      "kind": "number",
+      "maximum": 67.6,
+      "minimum": 41.6,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 3.6,
+      "key": "race_gap_mm",
+      "kind": "number",
+      "maximum": 7.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 16.0,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 32.0,
+      "minimum": 8.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "src/cq_warehouse/bearing.py",
+  "raw_sha256": "3dea1a5d835a927dff61cedb5e3a4df16602b0d461765ad3abc82fec6d6be64b",
+  "recipe_id": "rcp-cq-warehouse-bearing-capped-10",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cq_warehouse",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "daa46507ecc429c0e2dce11d9d5ffd09b12a42af",
+  "upstream_url": "https://github.com/gumyr/cq_warehouse"
+}

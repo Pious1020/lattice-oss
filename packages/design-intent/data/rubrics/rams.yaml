@@ -1,0 +1,41 @@
+entries:
+  - id: rams-innovative
+    principle: "Good design is innovative."
+    scoring_question: "Does the design use available technology to improve the product rather than treating novelty as an end in itself?"
+    citation: "Dieter Rams, 'Ten principles for good design,' Vitsœ: https://www.vitsoe.com/eu/about/good-design"
+  - id: rams-useful
+    principle: "Good design makes a product useful."
+    scoring_question: "Does every important choice strengthen functional, psychological, or aesthetic usefulness without adding distraction?"
+    citation: "Dieter Rams, 'Ten principles for good design,' Vitsœ: https://www.vitsoe.com/eu/about/good-design"
+  - id: rams-aesthetic
+    principle: "Good design is aesthetic."
+    scoring_question: "Are form, proportion, materials, and finish executed coherently enough to support daily use and well-being?"
+    citation: "Dieter Rams, 'Ten principles for good design,' Vitsœ: https://www.vitsoe.com/eu/about/good-design"
+  - id: rams-understandable
+    principle: "Good design makes a product understandable."
+    scoring_question: "Can a person infer the product's structure, controls, and intended use without unnecessary instruction?"
+    citation: "Dieter Rams, 'Ten principles for good design,' Vitsœ: https://www.vitsoe.com/eu/about/good-design"
+  - id: rams-unobtrusive
+    principle: "Good design is unobtrusive."
+    scoring_question: "Does the product serve as a restrained tool that leaves room for the user's goals and expression?"
+    citation: "Dieter Rams, 'Ten principles for good design,' Vitsœ: https://www.vitsoe.com/eu/about/good-design"
+  - id: rams-honest
+    principle: "Good design is honest."
+    scoring_question: "Do appearance and claims accurately represent capability, value, material, and construction?"
+    citation: "Dieter Rams, 'Ten principles for good design,' Vitsœ: https://www.vitsoe.com/eu/about/good-design"
+  - id: rams-long-lasting
+    principle: "Good design is long-lasting."
+    scoring_question: "Will the product remain useful, repairable, and visually coherent beyond a short-lived fashion cycle?"
+    citation: "Dieter Rams, 'Ten principles for good design,' Vitsœ: https://www.vitsoe.com/eu/about/good-design"
+  - id: rams-thorough
+    principle: "Good design is thorough down to the last detail."
+    scoring_question: "Are interfaces, transitions, tolerances, service details, and edge cases resolved deliberately rather than arbitrarily?"
+    citation: "Dieter Rams, 'Ten principles for good design,' Vitsœ: https://www.vitsoe.com/eu/about/good-design"
+  - id: rams-environment
+    principle: "Good design is environmentally-friendly."
+    scoring_question: "Does the full lifecycle conserve material and energy while limiting physical and visual waste?"
+    citation: "Dieter Rams, 'Ten principles for good design,' Vitsœ: https://www.vitsoe.com/eu/about/good-design"
+  - id: rams-less
+    principle: "Good design is as little design as possible."
+    scoring_question: "Has the design removed nonessential parts and gestures while preserving everything necessary for clarity and use?"
+    citation: "Dieter Rams, 'Ten principles for good design,' Vitsœ: https://www.vitsoe.com/eu/about/good-design"

@@ -1,0 +1,84 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "block",
+    "cadquery_core_example",
+    "planar_mount",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "block",
+      "cadquery_core_example"
+    ],
+    "interface_kinds": [
+      "planar_mount"
+    ],
+    "part_family": "block",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Ex020 Rounding Corners with Fillets",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "fb8ceba0597cc29e34117f744929f088ba3a189d4c6843df69fb6b0f2e7ff08a",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 1,
+    "marker": "import cadquery as cq",
+    "numeric_literals_seen": 4,
+    "top_level_assignments_seen": 1
+  },
+  "parameters": [
+    {
+      "default": 8.0,
+      "key": "bore_diameter_mm",
+      "kind": "number",
+      "maximum": 40.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 16.8,
+      "key": "height_mm",
+      "kind": "number",
+      "maximum": 100.0,
+      "minimum": 2.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 70.0,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 300.0,
+      "minimum": 5.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 42.0,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 300.0,
+      "minimum": 5.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/Ex020_Rounding_Corners_with_Fillets.py",
+  "raw_sha256": "5e81c34b35302ecd29d9edefd614a50fa864552afdbf35552c4ae88adbdd7f38",
+  "recipe_id": "rcp-cadquery-core-block-ex020",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cadquery-core",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "3e34909cee8e595b4ff69b5350a0f90f9e6466c4",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

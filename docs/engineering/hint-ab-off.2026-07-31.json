@@ -1,0 +1,80 @@
+{
+  "schema_version": "lattice.assembly-bench/1",
+  "requests_measured": 2,
+  "requests_not_attempted": 0,
+  "parts_total": 10,
+  "parts_published": 3,
+  "parts_geometry_verified": 10,
+  "assemblies_interference_verified": 1,
+  "published_rate": 0.3,
+  "geometry_rate": 1.0,
+  "by_domain": {
+    "enclosure": {
+      "parts": 5,
+      "published": 1,
+      "geometry": 5
+    },
+    "turbomachinery": {
+      "parts": 5,
+      "published": 2,
+      "geometry": 5
+    }
+  },
+  "total_cost_usd": 0.0673,
+  "results": [
+    {
+      "name": "enclosure",
+      "domain": "enclosure",
+      "status": "measured",
+      "part_nodes": 5,
+      "parts_published": 1,
+      "parts_geometry_verified": 5,
+      "assembly_verification": "not_attempted",
+      "total_cost_usd": 0.0261,
+      "seconds": 384.3,
+      "refusals": [
+        {
+          "part": "Front panel",
+          "detail": "generated CAD did not pass visual verification: feature:whole_artifact:fail"
+        },
+        {
+          "part": "Lid fastener screw",
+          "detail": "generated CAD did not pass visual verification: feature:requested-01-hexagonal:fail"
+        },
+        {
+          "part": "Front panel screw",
+          "detail": "generated CAD did not pass visual verification: feature:requested-01-hexagonal:fail"
+        },
+        {
+          "part": "Removable lid",
+          "detail": "generated CAD did not pass visual verification: feature:whole_artifact:fail; feature:requested-01-flanged:fail"
+        }
+      ]
+    },
+    {
+      "name": "turbine",
+      "domain": "turbomachinery",
+      "status": "measured",
+      "part_nodes": 5,
+      "parts_published": 2,
+      "parts_geometry_verified": 5,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.0412,
+      "seconds": 388.2,
+      "refusals": [
+        {
+          "part": "Rotor Blade 02",
+          "detail": "generated CAD did not pass visual verification: feature:requested-01-profile:fail"
+        },
+        {
+          "part": "Rotor Shaft",
+          "detail": "generated CAD did not pass visual verification: feature:whole_artifact:fail; feature:requested-01-shaft:fail"
+        },
+        {
+          "part": "Rotor Blade 01",
+          "detail": "generated CAD did not pass visual verification: feature:requested-01-profile:fail"
+        }
+      ]
+    }
+  ]
+}

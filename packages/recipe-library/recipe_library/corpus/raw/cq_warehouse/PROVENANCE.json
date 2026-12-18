@@ -1,0 +1,14 @@
+{
+  "commit": "daa46507ecc429c0e2dce11d9d5ffd09b12a42af",
+  "files": {
+    "src/cq_warehouse/bearing.py": "3dea1a5d835a927dff61cedb5e3a4df16602b0d461765ad3abc82fec6d6be64b",
+    "src/cq_warehouse/fastener.py": "250fcfc0ddc9d8d626abd2647c6fc40e2ac269557539ca104c502bc82cb29274",
+    "src/cq_warehouse/sprocket.py": "f48cc2b4926c59763af1dd9ea74499c33b768c660684887d4286e09b468567f7",
+    "src/cq_warehouse/thread.py": "7e3ccf76c3c397d34a6aeffbefd80f2261ce76edc626cf0409d7cba936abaf75"
+  },
+  "license_file": "LICENSE",
+  "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "license_spdx": "Apache-2.0",
+  "retrieval_date": "2026-07-14",
+  "upstream_url": "https://github.com/gumyr/cq_warehouse"
+}

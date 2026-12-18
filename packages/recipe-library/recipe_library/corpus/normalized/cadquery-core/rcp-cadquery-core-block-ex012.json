@@ -1,0 +1,84 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "block",
+    "cadquery_core_example",
+    "planar_mount",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "block",
+      "cadquery_core_example"
+    ],
+    "interface_kinds": [
+      "planar_mount"
+    ],
+    "part_family": "block",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Ex012 Creating Workplanes on Faces",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "c83ebea9f3b87f27459529cf160820add7ed62ebe01d7ff5dc2d4841609e86a1",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 1,
+    "marker": "import cadquery as cq",
+    "numeric_literals_seen": 4,
+    "top_level_assignments_seen": 2
+  },
+  "parameters": [
+    {
+      "default": 8.0,
+      "key": "bore_diameter_mm",
+      "kind": "number",
+      "maximum": 40.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 15.84,
+      "key": "height_mm",
+      "kind": "number",
+      "maximum": 100.0,
+      "minimum": 2.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 66.0,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 300.0,
+      "minimum": 5.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 39.6,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 300.0,
+      "minimum": 5.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/Ex012_Creating_Workplanes_on_Faces.py",
+  "raw_sha256": "457cfe3fdffa1552f72de3140e8789787232d6181f25ace435cba9e4cdf7407a",
+  "recipe_id": "rcp-cadquery-core-block-ex012",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cadquery-core",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "3e34909cee8e595b4ff69b5350a0f90f9e6466c4",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

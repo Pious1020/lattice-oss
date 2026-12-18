@@ -1,0 +1,33 @@
+entries:
+  - id: apple-purpose
+    principle: "Start from the value people need, then prioritize the few capabilities that deliver it."
+    scoring_question: "Is the product's primary purpose evident, and do its strongest design decisions serve that purpose?"
+    citation: "Distilled from Apple Human Interface Guidelines, Design principles - Purpose: https://developer.apple.com/design/human-interface-guidelines/design-principles"
+  - id: apple-agency
+    principle: "Keep people informed, preserve freedom of action, and make mistakes recoverable."
+    scoring_question: "Can a person understand state, choose their path, and recover from a mistaken action without losing work?"
+    citation: "Distilled from Apple Human Interface Guidelines, Design principles - Agency: https://developer.apple.com/design/human-interface-guidelines/design-principles"
+  - id: apple-responsibility
+    principle: "Earn trust through safety, privacy, and transparent behavior."
+    scoring_question: "Does the product expose consequences and safeguards clearly enough for informed, safe use?"
+    citation: "Distilled from Apple Human Interface Guidelines, Design principles - Responsibility: https://developer.apple.com/design/human-interface-guidelines/design-principles"
+  - id: apple-familiarity
+    principle: "Build on established concepts and apply behavior consistently so learning transfers."
+    scoring_question: "Do controls, affordances, and feedback follow stable patterns that a person can predict?"
+    citation: "Distilled from Apple Human Interface Guidelines, Design principles - Familiarity: https://developer.apple.com/design/human-interface-guidelines/design-principles"
+  - id: apple-flexibility
+    principle: "Support varied people, contexts, devices, and input methods from the start."
+    scoring_question: "Can people with different capabilities and usage contexts operate the design without a single fragile mode of interaction?"
+    citation: "Distilled from Apple Human Interface Guidelines, Design principles - Flexibility: https://developer.apple.com/design/human-interface-guidelines/design-principles"
+  - id: apple-simplicity
+    principle: "Remove what is unnecessary and use clear hierarchy to keep the next action apparent."
+    scoring_question: "Is the information and control hierarchy direct, concise, and free of elements that do not earn their place?"
+    citation: "Distilled from Apple Human Interface Guidelines, Design principles - Simplicity: https://developer.apple.com/design/human-interface-guidelines/design-principles"
+  - id: apple-craft
+    principle: "Treat quality as an iterative commitment across every visible and invisible detail."
+    scoring_question: "Has the design been prototyped and refined for precise behavior, durability, wording, fit, and finish?"
+    citation: "Distilled from Apple Human Interface Guidelines, Design principles - Craft: https://developer.apple.com/design/human-interface-guidelines/design-principles"
+  - id: apple-delight
+    principle: "Create an appropriate emotional character without letting decoration obstruct the task."
+    scoring_question: "Does the product's character reinforce its purpose and make use satisfying without competing for attention?"
+    citation: "Distilled from Apple Human Interface Guidelines, Design principles - Delight: https://developer.apple.com/design/human-interface-guidelines/design-principles"

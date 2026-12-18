@@ -1,0 +1,6235 @@
+{
+  "$defs": {
+    "AlternativeRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "calculated_metrics": {
+          "additionalProperties": true,
+          "title": "Calculated Metrics",
+          "type": "object"
+        },
+        "criteria": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Criteria",
+          "type": "array"
+        },
+        "graph_revision_id": {
+          "title": "Graph Revision Id",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "qualitative_judgments": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Qualitative Judgments",
+          "type": "array"
+        },
+        "risks": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Risks",
+          "type": "array"
+        },
+        "status": {
+          "default": "candidate",
+          "title": "Status",
+          "type": "string"
+        },
+        "weightings": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Weightings",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "graph_revision_id",
+        "provenance"
+      ],
+      "title": "AlternativeRecord",
+      "type": "object"
+    },
+    "AnalysisGraph": {
+      "additionalProperties": true,
+      "properties": {
+        "claim_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "dependency_link_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Link Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "task_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Task Ids",
+          "type": "array"
+        },
+        "task_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Task Node Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "task_ids",
+        "task_node_ids"
+      ],
+      "title": "AnalysisGraph",
+      "type": "object"
+    },
+    "ArtifactRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "artifact_type": {
+          "title": "Artifact Type",
+          "type": "string"
+        },
+        "content_hash": {
+          "title": "Content Hash",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "graph_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Graph Node Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "media_type": {
+          "title": "Media Type",
+          "type": "string"
+        },
+        "path_or_identity": {
+          "title": "Path Or Identity",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "release_state": {
+          "$ref": "#/$defs/ReleaseState",
+          "default": "proposed"
+        },
+        "revision_id": {
+          "title": "Revision Id",
+          "type": "string"
+        },
+        "size_bytes": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Size Bytes"
+        },
+        "source_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Hashes",
+          "type": "array"
+        },
+        "stale": {
+          "default": false,
+          "title": "Stale",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "artifact_type",
+        "graph_node_ids",
+        "revision_id",
+        "path_or_identity",
+        "media_type",
+        "content_hash",
+        "provenance"
+      ],
+      "title": "ArtifactRecord",
+      "type": "object"
+    },
+    "AssumptionRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "affected_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Affected Node Ids",
+          "type": "array"
+        },
+        "condition": {
+          "title": "Condition"
+        },
+        "confidence": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "engineering_impact": {
+          "title": "Engineering Impact",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "replacement_fact_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Replacement Fact Id"
+        },
+        "requires_user_confirmation": {
+          "default": false,
+          "title": "Requires User Confirmation",
+          "type": "boolean"
+        },
+        "reversible": {
+          "title": "Reversible",
+          "type": "boolean"
+        },
+        "status": {
+          "default": "provisional",
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "condition",
+        "reason",
+        "reversible",
+        "confidence",
+        "engineering_impact",
+        "provenance"
+      ],
+      "title": "AssumptionRecord",
+      "type": "object"
+    },
+    "AuthorityRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "actor_id": {
+          "title": "Actor Id",
+          "type": "string"
+        },
+        "actor_name": {
+          "title": "Actor Name",
+          "type": "string"
+        },
+        "decision": {
+          "title": "Decision",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "human": {
+          "title": "Human",
+          "type": "boolean"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "limitations": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Limitations",
+          "type": "array"
+        },
+        "scope": {
+          "title": "Scope",
+          "type": "string"
+        },
+        "signed_at": {
+          "title": "Signed At",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "actor_id",
+        "actor_name",
+        "human",
+        "scope",
+        "decision",
+        "signed_at"
+      ],
+      "title": "AuthorityRecord",
+      "type": "object"
+    },
+    "BudgetRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "allocations": {
+          "additionalProperties": {
+            "type": "number"
+          },
+          "title": "Allocations",
+          "type": "object"
+        },
+        "category": {
+          "title": "Category",
+          "type": "string"
+        },
+        "dependency_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "limit": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Limit"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "owner": {
+          "title": "Owner",
+          "type": "string"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "units": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Units"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "category",
+        "owner",
+        "status"
+      ],
+      "title": "BudgetRecord",
+      "type": "object"
+    },
+    "CapabilityAcquisition": {
+      "additionalProperties": true,
+      "properties": {
+        "acquired_at": {
+          "title": "Acquired At",
+          "type": "string"
+        },
+        "approval_required": {
+          "title": "Approval Required",
+          "type": "boolean"
+        },
+        "license_or_terms": {
+          "title": "License Or Terms",
+          "type": "string"
+        },
+        "mode": {
+          "title": "Mode",
+          "type": "string"
+        },
+        "source": {
+          "title": "Source",
+          "type": "string"
+        }
+      },
+      "required": [
+        "mode",
+        "source",
+        "acquired_at",
+        "approval_required",
+        "license_or_terms"
+      ],
+      "title": "CapabilityAcquisition",
+      "type": "object"
+    },
+    "CapabilityApplicability": {
+      "additionalProperties": true,
+      "properties": {
+        "exclusions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Exclusions",
+          "type": "array"
+        },
+        "inputs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Inputs",
+          "type": "array"
+        },
+        "methods": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Methods",
+          "type": "array"
+        },
+        "outputs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Outputs",
+          "type": "array"
+        },
+        "stages": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Stages",
+          "type": "array"
+        }
+      },
+      "required": [
+        "stages",
+        "methods",
+        "inputs",
+        "outputs",
+        "exclusions"
+      ],
+      "title": "CapabilityApplicability",
+      "type": "object"
+    },
+    "CapabilityProvenance": {
+      "additionalProperties": true,
+      "properties": {
+        "captured_at": {
+          "title": "Captured At",
+          "type": "string"
+        },
+        "content_hash": {
+          "title": "Content Hash",
+          "type": "string"
+        },
+        "provider": {
+          "title": "Provider",
+          "type": "string"
+        },
+        "source_identity": {
+          "title": "Source Identity",
+          "type": "string"
+        }
+      },
+      "required": [
+        "provider",
+        "source_identity",
+        "captured_at",
+        "content_hash"
+      ],
+      "title": "CapabilityProvenance",
+      "type": "object"
+    },
+    "CapabilityRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "acquisition": {
+          "$ref": "#/$defs/CapabilityAcquisition"
+        },
+        "applicability": {
+          "$ref": "#/$defs/CapabilityApplicability"
+        },
+        "availability": {
+          "title": "Availability",
+          "type": "string"
+        },
+        "capability_key": {
+          "title": "Capability Key",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "limits": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Limits",
+          "type": "array"
+        },
+        "provenance": {
+          "$ref": "#/$defs/CapabilityProvenance"
+        },
+        "security": {
+          "$ref": "#/$defs/CapabilitySecurity"
+        },
+        "tests": {
+          "items": {
+            "$ref": "#/$defs/CapabilityTestRecord"
+          },
+          "minItems": 1,
+          "title": "Tests",
+          "type": "array"
+        },
+        "version": {
+          "title": "Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "capability_key",
+        "version",
+        "availability",
+        "applicability",
+        "provenance",
+        "tests",
+        "security",
+        "limits",
+        "acquisition"
+      ],
+      "title": "CapabilityRecord",
+      "type": "object"
+    },
+    "CapabilityRegistry": {
+      "additionalProperties": true,
+      "description": "Durable snapshot; deliberately distinct from any runtime registry object.",
+      "properties": {
+        "captured_at": {
+          "title": "Captured At",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "records": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/CapabilityRecord"
+          },
+          "title": "Records",
+          "type": "array"
+        },
+        "registry_version": {
+          "title": "Registry Version",
+          "type": "string"
+        },
+        "source_registry_hash": {
+          "title": "Source Registry Hash",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "registry_version",
+        "captured_at",
+        "source_registry_hash"
+      ],
+      "title": "CapabilityRegistry",
+      "type": "object"
+    },
+    "CapabilitySecurity": {
+      "additionalProperties": true,
+      "properties": {
+        "containment": {
+          "title": "Containment",
+          "type": "string"
+        },
+        "data_classifications": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Data Classifications",
+          "type": "array"
+        },
+        "filesystem_access": {
+          "title": "Filesystem Access",
+          "type": "string"
+        },
+        "known_risks": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Known Risks",
+          "type": "array"
+        },
+        "network_access": {
+          "title": "Network Access",
+          "type": "string"
+        },
+        "trust_class": {
+          "title": "Trust Class",
+          "type": "string"
+        }
+      },
+      "required": [
+        "trust_class",
+        "containment",
+        "network_access",
+        "filesystem_access",
+        "data_classifications",
+        "known_risks"
+      ],
+      "title": "CapabilitySecurity",
+      "type": "object"
+    },
+    "CapabilityTestRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "artifact_hash": {
+          "title": "Artifact Hash",
+          "type": "string"
+        },
+        "executed_at": {
+          "title": "Executed At",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "result": {
+          "title": "Result",
+          "type": "string"
+        },
+        "test_name": {
+          "title": "Test Name",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "test_name",
+        "result",
+        "executed_at",
+        "artifact_hash"
+      ],
+      "title": "CapabilityTestRecord",
+      "type": "object"
+    },
+    "ClaimEvidenceGraph": {
+      "additionalProperties": true,
+      "properties": {
+        "claims": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/EngineeringClaim"
+          },
+          "title": "Claims",
+          "type": "array"
+        },
+        "dependency_link_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Link Ids",
+          "type": "array"
+        },
+        "evidence_bindings": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/EvidenceBinding"
+          },
+          "title": "Evidence Bindings",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "title": "ClaimEvidenceGraph",
+      "type": "object"
+    },
+    "CompetencyAssessment": {
+      "additionalProperties": true,
+      "description": "Advisory assessment; never an authenticated level-3/4 award.",
+      "properties": {
+        "assessed_at": {
+          "title": "Assessed At",
+          "type": "string"
+        },
+        "assessor": {
+          "title": "Assessor",
+          "type": "string"
+        },
+        "authority": {
+          "const": "advisory",
+          "default": "advisory",
+          "title": "Authority",
+          "type": "string"
+        },
+        "candidate_award_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Candidate Award Ids",
+          "type": "array"
+        },
+        "competency_id": {
+          "title": "Competency Id",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "independent_evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Independent Evidence Ids",
+          "type": "array"
+        },
+        "level": {
+          "maximum": 4,
+          "minimum": 0,
+          "title": "Level",
+          "type": "integer"
+        },
+        "limitations": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Limitations",
+          "type": "array"
+        },
+        "subject_id": {
+          "title": "Subject Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "subject_id",
+        "competency_id",
+        "level",
+        "assessed_at",
+        "assessor"
+      ],
+      "title": "CompetencyAssessment",
+      "type": "object"
+    },
+    "CompetencyGraph": {
+      "additionalProperties": true,
+      "properties": {
+        "assessments": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/CompetencyAssessment"
+          },
+          "title": "Assessments",
+          "type": "array"
+        },
+        "dependency_link_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Link Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "requirements": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/CompetencyRequirement"
+          },
+          "title": "Requirements",
+          "type": "array"
+        },
+        "taxonomy_id": {
+          "default": "lattice.mechanical-engineering-competencies",
+          "title": "Taxonomy Id",
+          "type": "string"
+        },
+        "taxonomy_version": {
+          "default": "1.0.0",
+          "title": "Taxonomy Version",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "title": "CompetencyGraph",
+      "type": "object"
+    },
+    "CompetencyRequirement": {
+      "additionalProperties": true,
+      "properties": {
+        "competency_id": {
+          "title": "Competency Id",
+          "type": "string"
+        },
+        "gap": {
+          "maximum": 4,
+          "minimum": 0,
+          "title": "Gap",
+          "type": "integer"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "matched_signals": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Matched Signals",
+          "type": "array"
+        },
+        "rationale": {
+          "title": "Rationale",
+          "type": "string"
+        },
+        "required_level": {
+          "maximum": 4,
+          "minimum": 1,
+          "title": "Required Level",
+          "type": "integer"
+        },
+        "risk_drivers": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Risk Drivers",
+          "type": "array"
+        },
+        "task_id": {
+          "title": "Task Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "task_id",
+        "competency_id",
+        "required_level",
+        "rationale",
+        "gap"
+      ],
+      "title": "CompetencyRequirement",
+      "type": "object"
+    },
+    "ConceptOfOperations": {
+      "additionalProperties": true,
+      "properties": {
+        "actors": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Actors",
+          "type": "array"
+        },
+        "assumption_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Assumption Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "operating_modes": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Operating Modes",
+          "type": "array"
+        },
+        "scenarios": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Scenarios",
+          "type": "array"
+        },
+        "success_outcomes": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Success Outcomes",
+          "type": "array"
+        },
+        "summary": {
+          "title": "Summary",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "summary"
+      ],
+      "title": "ConceptOfOperations",
+      "type": "object"
+    },
+    "ConfigurationRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "baseline": {
+          "title": "Baseline",
+          "type": "string"
+        },
+        "fingerprint": {
+          "title": "Fingerprint",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "node_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Node Ids",
+          "type": "array"
+        },
+        "parameter_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Parameter Ids",
+          "type": "array"
+        },
+        "parent_configuration_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Configuration Id"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "baseline",
+        "fingerprint",
+        "status"
+      ],
+      "title": "ConfigurationRecord",
+      "type": "object"
+    },
+    "ConflictRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "alternatives": {
+          "items": {},
+          "title": "Alternatives",
+          "type": "array"
+        },
+        "blocked_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Blocked Node Ids",
+          "type": "array"
+        },
+        "blocking": {
+          "default": true,
+          "title": "Blocking",
+          "type": "boolean"
+        },
+        "conflict_type": {
+          "title": "Conflict Type",
+          "type": "string"
+        },
+        "fact_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Fact Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "resolution": {
+          "default": null,
+          "title": "Resolution"
+        },
+        "reversible_default": {
+          "default": null,
+          "title": "Reversible Default"
+        },
+        "reversible_default_available": {
+          "default": false,
+          "title": "Reversible Default Available",
+          "type": "boolean"
+        },
+        "smallest_useful_question": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Smallest Useful Question"
+        },
+        "status": {
+          "default": "open",
+          "title": "Status",
+          "type": "string"
+        },
+        "summary": {
+          "title": "Summary",
+          "type": "string"
+        },
+        "why_it_matters": {
+          "title": "Why It Matters",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "conflict_type",
+        "summary",
+        "why_it_matters",
+        "provenance"
+      ],
+      "title": "ConflictRecord",
+      "type": "object"
+    },
+    "CoordinateFrameRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "confidence": {
+          "default": 1.0,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "datum_feature_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Datum Feature Ids",
+          "type": "array"
+        },
+        "frame_type": {
+          "title": "Frame Type",
+          "type": "string"
+        },
+        "handedness": {
+          "default": "right",
+          "title": "Handedness",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "orientation_convention": {
+          "default": "quaternion_wxyz",
+          "title": "Orientation Convention",
+          "type": "string"
+        },
+        "parent_frame_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Frame Id"
+        },
+        "revision_id": {
+          "title": "Revision Id",
+          "type": "string"
+        },
+        "rotation_quaternion_wxyz": {
+          "default": [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "maxItems": 4,
+          "minItems": 4,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Rotation Quaternion Wxyz",
+          "type": "array"
+        },
+        "source_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Reference"
+        },
+        "translation": {
+          "default": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "maxItems": 3,
+          "minItems": 3,
+          "prefixItems": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            },
+            {
+              "type": "number"
+            }
+          ],
+          "title": "Translation",
+          "type": "array"
+        },
+        "units": {
+          "default": "mm",
+          "title": "Units",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "frame_type",
+        "revision_id"
+      ],
+      "title": "CoordinateFrameRecord",
+      "type": "object"
+    },
+    "DecisionRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "owner": {
+          "title": "Owner",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "rationale": {
+          "title": "Rationale",
+          "type": "string"
+        },
+        "rejected_alternative_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Rejected Alternative Ids",
+          "type": "array"
+        },
+        "revision_id": {
+          "title": "Revision Id",
+          "type": "string"
+        },
+        "selected_alternative_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Selected Alternative Id"
+        }
+      },
+      "required": [
+        "id",
+        "rationale",
+        "owner",
+        "revision_id",
+        "provenance"
+      ],
+      "title": "DecisionRecord",
+      "type": "object"
+    },
+    "DependencyLink": {
+      "additionalProperties": true,
+      "properties": {
+        "applicability": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Applicability",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "propagates_staleness": {
+          "default": true,
+          "title": "Propagates Staleness",
+          "type": "boolean"
+        },
+        "rationale": {
+          "default": "",
+          "title": "Rationale",
+          "type": "string"
+        },
+        "relationship": {
+          "title": "Relationship",
+          "type": "string"
+        },
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        },
+        "target_id": {
+          "title": "Target Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "source_id",
+        "target_id",
+        "relationship"
+      ],
+      "title": "DependencyLink",
+      "type": "object"
+    },
+    "DesignEdge": {
+      "additionalProperties": true,
+      "properties": {
+        "attributes": {
+          "additionalProperties": true,
+          "title": "Attributes",
+          "type": "object"
+        },
+        "edge_type": {
+          "title": "Edge Type",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "propagates_change": {
+          "default": false,
+          "title": "Propagates Change",
+          "type": "boolean"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "revision_id": {
+          "title": "Revision Id",
+          "type": "string"
+        },
+        "source_node_id": {
+          "title": "Source Node Id",
+          "type": "string"
+        },
+        "target_node_id": {
+          "title": "Target Node Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "edge_type",
+        "source_node_id",
+        "target_node_id",
+        "revision_id",
+        "provenance"
+      ],
+      "title": "DesignEdge",
+      "type": "object"
+    },
+    "DesignGraph": {
+      "additionalProperties": true,
+      "properties": {
+        "branch_id": {
+          "default": "main",
+          "title": "Branch Id",
+          "type": "string"
+        },
+        "edges": {
+          "items": {
+            "$ref": "#/$defs/DesignEdge"
+          },
+          "title": "Edges",
+          "type": "array"
+        },
+        "graph_id": {
+          "title": "Graph Id",
+          "type": "string"
+        },
+        "invalidations": {
+          "items": {
+            "$ref": "#/$defs/InvalidationRecord"
+          },
+          "title": "Invalidations",
+          "type": "array"
+        },
+        "nodes": {
+          "items": {
+            "$ref": "#/$defs/DesignNode"
+          },
+          "title": "Nodes",
+          "type": "array"
+        },
+        "parent_revision_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Revision Id"
+        },
+        "project_id": {
+          "title": "Project Id",
+          "type": "string"
+        },
+        "revision_id": {
+          "title": "Revision Id",
+          "type": "string"
+        },
+        "schema_version": {
+          "default": "1.0.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "workflow": {
+          "items": {
+            "$ref": "#/$defs/WorkflowStageRecord"
+          },
+          "title": "Workflow",
+          "type": "array"
+        }
+      },
+      "required": [
+        "graph_id",
+        "project_id",
+        "revision_id",
+        "nodes"
+      ],
+      "title": "DesignGraph",
+      "type": "object"
+    },
+    "DesignNode": {
+      "additionalProperties": true,
+      "properties": {
+        "attributes": {
+          "additionalProperties": true,
+          "title": "Attributes",
+          "type": "object"
+        },
+        "dependency_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Ids",
+          "type": "array"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "invalidated_by": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Invalidated By",
+          "type": "array"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "node_type": {
+          "title": "Node Type",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "record_references": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Record References",
+          "type": "array"
+        },
+        "release_state": {
+          "$ref": "#/$defs/ReleaseState",
+          "default": "draft"
+        },
+        "revision_id": {
+          "title": "Revision Id",
+          "type": "string"
+        },
+        "stale": {
+          "default": false,
+          "title": "Stale",
+          "type": "boolean"
+        },
+        "state": {
+          "$ref": "#/$defs/WorkState",
+          "default": "pending"
+        }
+      },
+      "required": [
+        "id",
+        "node_type",
+        "name",
+        "revision_id",
+        "provenance"
+      ],
+      "title": "DesignNode",
+      "type": "object"
+    },
+    "EngineeringClaim": {
+      "additionalProperties": true,
+      "properties": {
+        "dependency_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Ids",
+          "type": "array"
+        },
+        "evidence_binding_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Binding Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "limitations": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Limitations",
+          "type": "array"
+        },
+        "mandatory": {
+          "default": false,
+          "title": "Mandatory",
+          "type": "boolean"
+        },
+        "requirement_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Requirement Ids",
+          "type": "array"
+        },
+        "stale": {
+          "default": false,
+          "title": "Stale",
+          "type": "boolean"
+        },
+        "statement": {
+          "title": "Statement",
+          "type": "string"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "task_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Task Ids",
+          "type": "array"
+        },
+        "truth_state": {
+          "$ref": "#/$defs/EngineeringTruthState"
+        }
+      },
+      "required": [
+        "id",
+        "statement",
+        "status",
+        "truth_state"
+      ],
+      "title": "EngineeringClaim",
+      "type": "object"
+    },
+    "EngineeringNotebook": {
+      "additionalProperties": true,
+      "properties": {
+        "entries": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/NotebookEntry"
+          },
+          "title": "Entries",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id"
+      ],
+      "title": "EngineeringNotebook",
+      "type": "object"
+    },
+    "EngineeringProgram": {
+      "additionalProperties": true,
+      "description": "Canonical v1 engineering program embedded in universal project state.",
+      "properties": {
+        "analysis_graph": {
+          "$ref": "#/$defs/AnalysisGraph"
+        },
+        "authority_records": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/AuthorityRecord"
+          },
+          "title": "Authority Records",
+          "type": "array"
+        },
+        "budgets": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/BudgetRecord"
+          },
+          "title": "Budgets",
+          "type": "array"
+        },
+        "capability_registry": {
+          "$ref": "#/$defs/CapabilityRegistry"
+        },
+        "claim_evidence_graph": {
+          "$ref": "#/$defs/ClaimEvidenceGraph"
+        },
+        "competency_graph": {
+          "$ref": "#/$defs/CompetencyGraph"
+        },
+        "concept_of_operations": {
+          "$ref": "#/$defs/ConceptOfOperations"
+        },
+        "configurations": {
+          "items": {
+            "$ref": "#/$defs/ConfigurationRecord"
+          },
+          "title": "Configurations",
+          "type": "array"
+        },
+        "contract_id": {
+          "default": "lattice.engineering-program",
+          "title": "Contract Id",
+          "type": "string"
+        },
+        "contract_version": {
+          "default": "1.0.0",
+          "title": "Contract Version",
+          "type": "string"
+        },
+        "created_at": {
+          "title": "Created At",
+          "type": "string"
+        },
+        "decisions": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ProgramDecision"
+          },
+          "title": "Decisions",
+          "type": "array"
+        },
+        "dependency_links": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/DependencyLink"
+          },
+          "title": "Dependency Links",
+          "type": "array"
+        },
+        "invalidations": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/ProgramInvalidation"
+          },
+          "title": "Invalidations",
+          "type": "array"
+        },
+        "lifecycle_checkpoints": {
+          "items": {
+            "$ref": "#/$defs/LifecycleCheckpoint"
+          },
+          "title": "Lifecycle Checkpoints",
+          "type": "array"
+        },
+        "need": {
+          "$ref": "#/$defs/NeedStatement"
+        },
+        "notebook": {
+          "$ref": "#/$defs/EngineeringNotebook"
+        },
+        "operating_environments": {
+          "items": {
+            "$ref": "#/$defs/OperatingEnvironment"
+          },
+          "title": "Operating Environments",
+          "type": "array"
+        },
+        "parent_revision_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Revision Id"
+        },
+        "product_definition_graph": {
+          "$ref": "#/$defs/ProductDefinitionGraph"
+        },
+        "program_id": {
+          "title": "Program Id",
+          "type": "string"
+        },
+        "project_id": {
+          "title": "Project Id",
+          "type": "string"
+        },
+        "release_boundaries": {
+          "items": {
+            "$ref": "#/$defs/ReleaseBoundary"
+          },
+          "title": "Release Boundaries",
+          "type": "array"
+        },
+        "requirement_graph": {
+          "$ref": "#/$defs/RequirementGraph"
+        },
+        "revision_id": {
+          "title": "Revision Id",
+          "type": "string"
+        },
+        "risks": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/RiskRecord"
+          },
+          "title": "Risks",
+          "type": "array"
+        },
+        "schema_version": {
+          "default": "1.0.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "stakeholders": {
+          "items": {
+            "$ref": "#/$defs/StakeholderRecord"
+          },
+          "title": "Stakeholders",
+          "type": "array"
+        },
+        "stale_record_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Stale Record Ids",
+          "type": "array"
+        },
+        "system_boundary": {
+          "$ref": "#/$defs/SystemBoundary"
+        },
+        "updated_at": {
+          "title": "Updated At",
+          "type": "string"
+        },
+        "work_packages": {
+          "items": {
+            "$ref": "#/$defs/WorkPackage"
+          },
+          "title": "Work Packages",
+          "type": "array"
+        }
+      },
+      "required": [
+        "program_id",
+        "project_id",
+        "revision_id",
+        "created_at",
+        "updated_at",
+        "need",
+        "stakeholders",
+        "concept_of_operations",
+        "system_boundary",
+        "operating_environments",
+        "lifecycle_checkpoints",
+        "configurations",
+        "work_packages",
+        "release_boundaries",
+        "competency_graph",
+        "requirement_graph",
+        "analysis_graph",
+        "product_definition_graph",
+        "claim_evidence_graph",
+        "capability_registry",
+        "notebook"
+      ],
+      "title": "EngineeringProgram",
+      "type": "object"
+    },
+    "EngineeringTaskRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "assumption_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Assumption Ids",
+          "type": "array"
+        },
+        "attempt": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "expected_outputs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Expected Outputs",
+          "type": "array"
+        },
+        "fidelity": {
+          "default": "concept",
+          "title": "Fidelity",
+          "type": "string"
+        },
+        "graph_revision_id": {
+          "title": "Graph Revision Id",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "input_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Input Hashes",
+          "type": "array"
+        },
+        "input_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Input Node Ids",
+          "type": "array"
+        },
+        "invalidated_by": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Invalidated By",
+          "type": "array"
+        },
+        "limitations": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Limitations",
+          "type": "array"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        },
+        "output_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Output Hashes",
+          "type": "array"
+        },
+        "output_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Output Node Ids",
+          "type": "array"
+        },
+        "pass_fail_criteria": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Pass Fail Criteria",
+          "type": "array"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "result": {
+          "$ref": "#/$defs/VerificationResult",
+          "default": "not_evaluated"
+        },
+        "stage": {
+          "title": "Stage",
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/WorkState",
+          "default": "pending"
+        },
+        "target_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Target Node Ids",
+          "type": "array"
+        },
+        "task_type": {
+          "title": "Task Type",
+          "type": "string"
+        },
+        "tool_or_solver": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tool Or Solver"
+        },
+        "tool_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tool Version"
+        },
+        "warnings": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Warnings",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "task_type",
+        "stage",
+        "graph_revision_id",
+        "method",
+        "provenance"
+      ],
+      "title": "EngineeringTaskRecord",
+      "type": "object"
+    },
+    "EngineeringTruthState": {
+      "description": "Closed terminal engineering-truth semantics on the wire.",
+      "enum": [
+        "deterministic",
+        "solver",
+        "physical",
+        "visual",
+        "estimated",
+        "assumed",
+        "failed",
+        "blocked",
+        "unsupported",
+        "specialist_authority"
+      ],
+      "title": "EngineeringTruthState",
+      "type": "string"
+    },
+    "EvidenceApplicabilityTarget": {
+      "additionalProperties": true,
+      "description": "Host-derived context in which carried evidence may remain current.",
+      "properties": {
+        "applicability_fingerprint": {
+          "title": "Applicability Fingerprint",
+          "type": "string"
+        },
+        "configuration_fingerprint": {
+          "title": "Configuration Fingerprint",
+          "type": "string"
+        },
+        "dependency_fingerprint": {
+          "title": "Dependency Fingerprint",
+          "type": "string"
+        },
+        "target_branch_id": {
+          "title": "Target Branch Id",
+          "type": "string"
+        },
+        "target_revision_id": {
+          "title": "Target Revision Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "target_revision_id",
+        "target_branch_id",
+        "dependency_fingerprint",
+        "configuration_fingerprint",
+        "applicability_fingerprint"
+      ],
+      "title": "EvidenceApplicabilityTarget",
+      "type": "object"
+    },
+    "EvidenceBinding": {
+      "additionalProperties": true,
+      "properties": {
+        "applicability_fingerprint": {
+          "title": "Applicability Fingerprint",
+          "type": "string"
+        },
+        "carried_forward_from_revision_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Carried Forward From Revision Id"
+        },
+        "claim_id": {
+          "title": "Claim Id",
+          "type": "string"
+        },
+        "configuration_fingerprint": {
+          "title": "Configuration Fingerprint",
+          "type": "string"
+        },
+        "dependency_fingerprint": {
+          "title": "Dependency Fingerprint",
+          "type": "string"
+        },
+        "evidence_class": {
+          "title": "Evidence Class",
+          "type": "string"
+        },
+        "evidence_id": {
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "invalidated_by": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Invalidated By",
+          "type": "array"
+        },
+        "revision_id": {
+          "title": "Revision Id",
+          "type": "string"
+        },
+        "validity": {
+          "title": "Validity",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "evidence_id",
+        "claim_id",
+        "evidence_class",
+        "revision_id",
+        "dependency_fingerprint",
+        "configuration_fingerprint",
+        "applicability_fingerprint",
+        "validity"
+      ],
+      "title": "EvidenceBinding",
+      "type": "object"
+    },
+    "FactClassification": {
+      "enum": [
+        "user_requirement",
+        "user_preference",
+        "sourced_fact",
+        "derived_value",
+        "measurement",
+        "assumption",
+        "model_proposal",
+        "image_observation",
+        "verified_result"
+      ],
+      "title": "FactClassification",
+      "type": "string"
+    },
+    "FailureModeRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "affected_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Affected Node Ids",
+          "type": "array"
+        },
+        "cause": {
+          "title": "Cause",
+          "type": "string"
+        },
+        "detectability": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Detectability"
+        },
+        "detection_method": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Detection Method"
+        },
+        "effect": {
+          "title": "Effect",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "likelihood": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Likelihood"
+        },
+        "mitigation": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Mitigation"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "residual_risk": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Residual Risk"
+        },
+        "severity": {
+          "title": "Severity",
+          "type": "string"
+        },
+        "status": {
+          "default": "open",
+          "title": "Status",
+          "type": "string"
+        },
+        "verification_task_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verification Task Id"
+        }
+      },
+      "required": [
+        "id",
+        "affected_node_ids",
+        "cause",
+        "effect",
+        "severity",
+        "provenance"
+      ],
+      "title": "FailureModeRecord",
+      "type": "object"
+    },
+    "GeometryTaskRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "assumption_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Assumption Ids",
+          "type": "array"
+        },
+        "attempt": {
+          "default": 0,
+          "minimum": 0,
+          "title": "Attempt",
+          "type": "integer"
+        },
+        "cad_engine_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cad Engine Version"
+        },
+        "datum_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Datum Ids",
+          "type": "array"
+        },
+        "error": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Error"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "expected_artifact_formats": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Expected Artifact Formats",
+          "type": "array"
+        },
+        "expected_outputs": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Expected Outputs",
+          "type": "array"
+        },
+        "fidelity": {
+          "default": "concept",
+          "title": "Fidelity",
+          "type": "string"
+        },
+        "frame_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Frame Ids",
+          "type": "array"
+        },
+        "geometry_source_hash": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Geometry Source Hash"
+        },
+        "graph_revision_id": {
+          "title": "Graph Revision Id",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "input_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Input Hashes",
+          "type": "array"
+        },
+        "input_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Input Node Ids",
+          "type": "array"
+        },
+        "inspection_criterion_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Inspection Criterion Ids",
+          "type": "array"
+        },
+        "interface_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Interface Ids",
+          "type": "array"
+        },
+        "invalidated_by": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Invalidated By",
+          "type": "array"
+        },
+        "limitations": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Limitations",
+          "type": "array"
+        },
+        "manufacturing_intent": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Manufacturing Intent"
+        },
+        "material_process_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Material Process Id"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        },
+        "output_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Output Hashes",
+          "type": "array"
+        },
+        "output_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Output Node Ids",
+          "type": "array"
+        },
+        "parameter_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Parameter Ids",
+          "type": "array"
+        },
+        "parent_assembly_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Assembly Id"
+        },
+        "pass_fail_criteria": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Pass Fail Criteria",
+          "type": "array"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "result": {
+          "$ref": "#/$defs/VerificationResult",
+          "default": "not_evaluated"
+        },
+        "stage": {
+          "title": "Stage",
+          "type": "string"
+        },
+        "status": {
+          "$ref": "#/$defs/WorkState",
+          "default": "pending"
+        },
+        "target_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Target Node Ids",
+          "type": "array"
+        },
+        "task_type": {
+          "title": "Task Type",
+          "type": "string"
+        },
+        "tool_or_solver": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tool Or Solver"
+        },
+        "tool_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Tool Version"
+        },
+        "warnings": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Warnings",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "task_type",
+        "stage",
+        "graph_revision_id",
+        "method",
+        "provenance"
+      ],
+      "title": "GeometryTaskRecord",
+      "type": "object"
+    },
+    "ImageObservationRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "ambiguities": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Ambiguities",
+          "type": "array"
+        },
+        "attachment_id": {
+          "title": "Attachment Id",
+          "type": "string"
+        },
+        "confidence": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "exact_dimension_claim": {
+          "default": false,
+          "title": "Exact Dimension Claim",
+          "type": "boolean"
+        },
+        "height_px": {
+          "exclusiveMinimum": 0,
+          "title": "Height Px",
+          "type": "integer"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "image_hash": {
+          "title": "Image Hash",
+          "type": "string"
+        },
+        "labels": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Labels",
+          "type": "array"
+        },
+        "material_or_finish_hypotheses": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Material Or Finish Hypotheses",
+          "type": "array"
+        },
+        "mime_type": {
+          "title": "Mime Type",
+          "type": "string"
+        },
+        "model_id": {
+          "title": "Model Id",
+          "type": "string"
+        },
+        "model_provider": {
+          "title": "Model Provider",
+          "type": "string"
+        },
+        "observation_type": {
+          "title": "Observation Type",
+          "type": "string"
+        },
+        "occlusions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Occlusions",
+          "type": "array"
+        },
+        "region": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ImageRegion"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "relative_relationships": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Relative Relationships",
+          "type": "array"
+        },
+        "scale_available": {
+          "default": false,
+          "title": "Scale Available",
+          "type": "boolean"
+        },
+        "width_px": {
+          "exclusiveMinimum": 0,
+          "title": "Width Px",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "attachment_id",
+        "image_hash",
+        "mime_type",
+        "width_px",
+        "height_px",
+        "observation_type",
+        "description",
+        "confidence",
+        "model_provider",
+        "model_id"
+      ],
+      "title": "ImageObservationRecord",
+      "type": "object"
+    },
+    "ImageRegion": {
+      "additionalProperties": true,
+      "properties": {
+        "height": {
+          "exclusiveMinimum": 0.0,
+          "maximum": 1.0,
+          "title": "Height",
+          "type": "number"
+        },
+        "width": {
+          "exclusiveMinimum": 0.0,
+          "maximum": 1.0,
+          "title": "Width",
+          "type": "number"
+        },
+        "x": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "X",
+          "type": "number"
+        },
+        "y": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Y",
+          "type": "number"
+        }
+      },
+      "required": [
+        "x",
+        "y",
+        "width",
+        "height"
+      ],
+      "title": "ImageRegion",
+      "type": "object"
+    },
+    "InterfaceRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "allowed_loads": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Allowed Loads",
+          "type": "array"
+        },
+        "compatibility_constraints": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Compatibility Constraints",
+          "type": "array"
+        },
+        "connected_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Connected Node Ids",
+          "type": "array"
+        },
+        "contact_type": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Contact Type"
+        },
+        "frame_id": {
+          "title": "Frame Id",
+          "type": "string"
+        },
+        "geometry": {
+          "additionalProperties": true,
+          "title": "Geometry",
+          "type": "object"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "interface_type": {
+          "title": "Interface Type",
+          "type": "string"
+        },
+        "joining_method": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Joining Method"
+        },
+        "owner_node_id": {
+          "title": "Owner Node Id",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "required_alignment": {
+          "additionalProperties": true,
+          "title": "Required Alignment",
+          "type": "object"
+        },
+        "required_clearances": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Required Clearances",
+          "type": "array"
+        },
+        "surface_condition": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Surface Condition"
+        },
+        "verification_criterion_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Verification Criterion Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "interface_type",
+        "owner_node_id",
+        "frame_id",
+        "provenance"
+      ],
+      "title": "InterfaceRecord",
+      "type": "object"
+    },
+    "InvalidationRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "affected_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Affected Node Ids",
+          "type": "array"
+        },
+        "changed_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Changed Node Ids",
+          "type": "array"
+        },
+        "created_at": {
+          "title": "Created At",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "new_revision_id": {
+          "title": "New Revision Id",
+          "type": "string"
+        },
+        "prior_revision_id": {
+          "title": "Prior Revision Id",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "changed_node_ids",
+        "affected_node_ids",
+        "reason",
+        "prior_revision_id",
+        "new_revision_id",
+        "created_at"
+      ],
+      "title": "InvalidationRecord",
+      "type": "object"
+    },
+    "JointRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "actuation": {
+          "additionalProperties": true,
+          "title": "Actuation",
+          "type": "object"
+        },
+        "backlash": {
+          "additionalProperties": true,
+          "title": "Backlash",
+          "type": "object"
+        },
+        "child_frame_id": {
+          "title": "Child Frame Id",
+          "type": "string"
+        },
+        "constrained_degrees_of_freedom": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Constrained Degrees Of Freedom",
+          "type": "array"
+        },
+        "damping": {
+          "additionalProperties": true,
+          "title": "Damping",
+          "type": "object"
+        },
+        "degrees_of_freedom": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Degrees Of Freedom",
+          "type": "array"
+        },
+        "failure_state": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Failure State"
+        },
+        "friction": {
+          "additionalProperties": true,
+          "title": "Friction",
+          "type": "object"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "joint_type": {
+          "title": "Joint Type",
+          "type": "string"
+        },
+        "motion_limits": {
+          "additionalProperties": true,
+          "title": "Motion Limits",
+          "type": "object"
+        },
+        "parent_frame_id": {
+          "title": "Parent Frame Id",
+          "type": "string"
+        },
+        "preload": {
+          "additionalProperties": true,
+          "title": "Preload",
+          "type": "object"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "sensing": {
+          "additionalProperties": true,
+          "title": "Sensing",
+          "type": "object"
+        },
+        "stiffness": {
+          "additionalProperties": true,
+          "title": "Stiffness",
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "joint_type",
+        "parent_frame_id",
+        "child_frame_id",
+        "provenance"
+      ],
+      "title": "JointRecord",
+      "type": "object"
+    },
+    "LifecycleCheckpoint": {
+      "additionalProperties": true,
+      "properties": {
+        "authority_record_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Authority Record Ids",
+          "type": "array"
+        },
+        "entry_criteria": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Entry Criteria",
+          "type": "array"
+        },
+        "exit_criteria": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Exit Criteria",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "required_evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Required Evidence Ids",
+          "type": "array"
+        },
+        "sequence": {
+          "maximum": 15,
+          "minimum": 1,
+          "title": "Sequence",
+          "type": "integer"
+        },
+        "stage": {
+          "$ref": "#/$defs/LifecycleStage"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "stage",
+        "sequence",
+        "status"
+      ],
+      "title": "LifecycleCheckpoint",
+      "type": "object"
+    },
+    "LifecycleStage": {
+      "description": "The complete v1 engineering lifecycle, in checkpoint order.",
+      "enum": [
+        "need",
+        "stakeholder_requirements",
+        "concept_of_operations",
+        "system_requirements",
+        "architecture_definition",
+        "concept_design",
+        "preliminary_design",
+        "detailed_design",
+        "analysis_and_simulation",
+        "prototype_realization",
+        "verification",
+        "validation",
+        "production_release",
+        "operation_and_sustainment",
+        "retirement_and_disposal"
+      ],
+      "title": "LifecycleStage",
+      "type": "string"
+    },
+    "LoadCaseRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "application": {
+          "additionalProperties": true,
+          "title": "Application",
+          "type": "object"
+        },
+        "boundary_conditions": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Boundary Conditions",
+          "type": "array"
+        },
+        "condition": {
+          "default": "normal",
+          "title": "Condition",
+          "type": "string"
+        },
+        "duty_cycle": {
+          "additionalProperties": true,
+          "title": "Duty Cycle",
+          "type": "object"
+        },
+        "environment_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Environment Ids",
+          "type": "array"
+        },
+        "frame_id": {
+          "title": "Frame Id",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "lifetime_cycles": {
+          "anyOf": [
+            {
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lifetime Cycles"
+        },
+        "load_type": {
+          "title": "Load Type",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "quantities": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Quantities",
+          "type": "array"
+        },
+        "reliability_target": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Reliability Target"
+        },
+        "safety_factor": {
+          "anyOf": [
+            {
+              "exclusiveMinimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Safety Factor"
+        },
+        "target_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Target Node Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "load_type",
+        "target_node_ids",
+        "frame_id",
+        "application",
+        "provenance"
+      ],
+      "title": "LoadCaseRecord",
+      "type": "object"
+    },
+    "MaterialProcessRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "coating": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Coating"
+        },
+        "condition_or_temper": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Condition Or Temper"
+        },
+        "constraints": {
+          "additionalProperties": true,
+          "title": "Constraints",
+          "type": "object"
+        },
+        "cost_assumptions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Cost Assumptions",
+          "type": "array"
+        },
+        "exact_grade": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Exact Grade"
+        },
+        "finish": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Finish"
+        },
+        "heat_treatment": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Heat Treatment"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "inspection_process": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Inspection Process"
+        },
+        "lead_time_assumptions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Lead Time Assumptions",
+          "type": "array"
+        },
+        "manufacturing_process": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Manufacturing Process"
+        },
+        "material_basis": {
+          "anyOf": [
+            {
+              "enum": [
+                "stated",
+                "derived",
+                "assumed",
+                "unspecified"
+              ],
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Material Basis"
+        },
+        "material_family": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Material Family"
+        },
+        "production_volume": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Production Volume"
+        },
+        "property_source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Property Source Ids",
+          "type": "array"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "repair_recycling_constraints": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Repair Recycling Constraints",
+          "type": "array"
+        },
+        "scope_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Scope Node Ids",
+          "type": "array"
+        },
+        "secondary_processes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Secondary Processes",
+          "type": "array"
+        },
+        "starting_dimensions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Starting Dimensions",
+          "type": "array"
+        },
+        "stock_form": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Stock Form"
+        },
+        "surface_treatment": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Surface Treatment"
+        }
+      },
+      "required": [
+        "id",
+        "provenance"
+      ],
+      "title": "MaterialProcessRecord",
+      "type": "object"
+    },
+    "NeedStatement": {
+      "additionalProperties": true,
+      "properties": {
+        "constraints": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Constraints",
+          "type": "array"
+        },
+        "desired_outcomes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Desired Outcomes",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "problem_or_opportunity": {
+          "title": "Problem Or Opportunity",
+          "type": "string"
+        },
+        "source_requirement_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Requirement Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "problem_or_opportunity",
+        "desired_outcomes"
+      ],
+      "title": "NeedStatement",
+      "type": "object"
+    },
+    "NotebookEntry": {
+      "additionalProperties": true,
+      "properties": {
+        "author": {
+          "title": "Author",
+          "type": "string"
+        },
+        "created_at": {
+          "title": "Created At",
+          "type": "string"
+        },
+        "dependency_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Ids",
+          "type": "array"
+        },
+        "entry_type": {
+          "title": "Entry Type",
+          "type": "string"
+        },
+        "evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "limitations": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Limitations",
+          "type": "array"
+        },
+        "record_references": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Record References",
+          "type": "array"
+        },
+        "sequence": {
+          "minimum": 1,
+          "title": "Sequence",
+          "type": "integer"
+        },
+        "text": {
+          "title": "Text",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "sequence",
+        "created_at",
+        "author",
+        "entry_type",
+        "text"
+      ],
+      "title": "NotebookEntry",
+      "type": "object"
+    },
+    "OperatingEnvironment": {
+      "additionalProperties": true,
+      "properties": {
+        "applicable_standard_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Applicable Standard Ids",
+          "type": "array"
+        },
+        "conditions": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Conditions",
+          "type": "array"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "hazards": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Hazards",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "source_references": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Source References",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "description"
+      ],
+      "title": "OperatingEnvironment",
+      "type": "object"
+    },
+    "ParameterRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "approximate": {
+          "default": false,
+          "title": "Approximate",
+          "type": "boolean"
+        },
+        "assumption_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Assumption Reference"
+        },
+        "canonical_units": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Canonical Units"
+        },
+        "canonical_value": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Canonical Value"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        },
+        "dependency_parameter_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Parameter Ids",
+          "type": "array"
+        },
+        "description": {
+          "default": "",
+          "title": "Description",
+          "type": "string"
+        },
+        "editable": {
+          "default": true,
+          "title": "Editable",
+          "type": "boolean"
+        },
+        "formula": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Formula"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "maximum": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Maximum"
+        },
+        "maximum_inclusive": {
+          "default": true,
+          "title": "Maximum Inclusive",
+          "type": "boolean"
+        },
+        "minimum": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Minimum"
+        },
+        "minimum_inclusive": {
+          "default": true,
+          "title": "Minimum Inclusive",
+          "type": "boolean"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "nominal": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Nominal"
+        },
+        "original_units": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Original Units"
+        },
+        "original_value_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Original Value Text"
+        },
+        "physical_dimension": {
+          "title": "Physical Dimension",
+          "type": "string"
+        },
+        "precision_digits": {
+          "anyOf": [
+            {
+              "minimum": 0,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Precision Digits"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "revision_state": {
+          "default": "current",
+          "title": "Revision State",
+          "type": "string"
+        },
+        "significant_figures": {
+          "anyOf": [
+            {
+              "minimum": 1,
+              "type": "integer"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Significant Figures"
+        },
+        "source_classification": {
+          "$ref": "#/$defs/FactClassification"
+        },
+        "source_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Reference"
+        },
+        "symbol": {
+          "title": "Symbol",
+          "type": "string"
+        },
+        "tolerance": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/Tolerance"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "id",
+        "symbol",
+        "name",
+        "physical_dimension",
+        "source_classification",
+        "provenance"
+      ],
+      "title": "ParameterRecord",
+      "type": "object"
+    },
+    "PreferenceRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "alternative_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Alternative Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "priority": {
+          "default": 1.0,
+          "minimum": 0.0,
+          "title": "Priority",
+          "type": "number"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "revision_history": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Revision History",
+          "type": "array"
+        },
+        "satisfaction_score": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Satisfaction Score"
+        },
+        "tradeable": {
+          "default": true,
+          "title": "Tradeable",
+          "type": "boolean"
+        },
+        "user_source": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "User Source"
+        },
+        "wording": {
+          "title": "Wording",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "wording",
+        "provenance"
+      ],
+      "title": "PreferenceRecord",
+      "type": "object"
+    },
+    "ProductDefinitionGraph": {
+      "additionalProperties": true,
+      "properties": {
+        "artifact_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Artifact Ids",
+          "type": "array"
+        },
+        "configuration_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Configuration Ids",
+          "type": "array"
+        },
+        "dependency_link_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Link Ids",
+          "type": "array"
+        },
+        "edge_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Edge Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "interface_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Interface Ids",
+          "type": "array"
+        },
+        "node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Node Ids",
+          "type": "array"
+        },
+        "parameter_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Parameter Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "node_ids",
+        "edge_ids"
+      ],
+      "title": "ProductDefinitionGraph",
+      "type": "object"
+    },
+    "ProgramDecision": {
+      "additionalProperties": true,
+      "properties": {
+        "authority_record_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Authority Record Ids",
+          "type": "array"
+        },
+        "dependency_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Ids",
+          "type": "array"
+        },
+        "evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "outcome": {
+          "title": "Outcome",
+          "type": "string"
+        },
+        "owner": {
+          "title": "Owner",
+          "type": "string"
+        },
+        "question": {
+          "title": "Question",
+          "type": "string"
+        },
+        "rationale": {
+          "title": "Rationale",
+          "type": "string"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "question",
+        "outcome",
+        "rationale",
+        "owner",
+        "status"
+      ],
+      "title": "ProgramDecision",
+      "type": "object"
+    },
+    "ProgramInvalidation": {
+      "additionalProperties": true,
+      "properties": {
+        "carried_forward_evidence_binding_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Carried Forward Evidence Binding Ids",
+          "type": "array"
+        },
+        "changed_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Changed Ids",
+          "type": "array"
+        },
+        "created_at": {
+          "title": "Created At",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "new_revision_id": {
+          "title": "New Revision Id",
+          "type": "string"
+        },
+        "prior_revision_id": {
+          "title": "Prior Revision Id",
+          "type": "string"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "stale_descendant_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Stale Descendant Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "changed_ids",
+        "stale_descendant_ids",
+        "reason",
+        "prior_revision_id",
+        "new_revision_id",
+        "created_at"
+      ],
+      "title": "ProgramInvalidation",
+      "type": "object"
+    },
+    "Provenance": {
+      "additionalProperties": true,
+      "properties": {
+        "actor": {
+          "title": "Actor",
+          "type": "string"
+        },
+        "classification": {
+          "$ref": "#/$defs/FactClassification"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        },
+        "created_at": {
+          "title": "Created At",
+          "type": "string"
+        },
+        "input_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Input Hashes",
+          "type": "array"
+        },
+        "model_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Id"
+        },
+        "model_provider": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Provider"
+        },
+        "prompt_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prompt Id"
+        },
+        "prompt_version": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Prompt Version"
+        },
+        "rationale_summary": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rationale Summary"
+        },
+        "source_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Source Ids",
+          "type": "array"
+        },
+        "source_location": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Location"
+        }
+      },
+      "required": [
+        "classification",
+        "actor",
+        "created_at"
+      ],
+      "title": "Provenance",
+      "type": "object"
+    },
+    "PurchasedComponentRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "cad_artifact_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Cad Artifact Id"
+        },
+        "confidence": {
+          "default": 0.0,
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "conflict_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Conflict Ids",
+          "type": "array"
+        },
+        "content_hash": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Content Hash"
+        },
+        "datasheet_source_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Datasheet Source Id"
+        },
+        "drawing_source_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Drawing Source Id"
+        },
+        "graph_node_id": {
+          "title": "Graph Node Id",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "interface_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Interface Ids",
+          "type": "array"
+        },
+        "lifecycle_status": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lifecycle Status"
+        },
+        "manufacturer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Manufacturer"
+        },
+        "manufacturer_part_number": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Manufacturer Part Number"
+        },
+        "official_source_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Official Source Id"
+        },
+        "product_name": {
+          "title": "Product Name",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "retrieved_at": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Retrieved At"
+        },
+        "revision": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Revision"
+        },
+        "sourced_fact_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Sourced Fact Ids",
+          "type": "array"
+        },
+        "substitution_constraints": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Substitution Constraints",
+          "type": "array"
+        },
+        "supplier_references": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Supplier References",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "graph_node_id",
+        "product_name",
+        "provenance"
+      ],
+      "title": "PurchasedComponentRecord",
+      "type": "object"
+    },
+    "ReleaseBoundary": {
+      "additionalProperties": true,
+      "properties": {
+        "authority_record_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Authority Record Ids",
+          "type": "array"
+        },
+        "claim_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Claim Ids",
+          "type": "array"
+        },
+        "configuration_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Configuration Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "kind": {
+          "title": "Kind",
+          "type": "string"
+        },
+        "limitations": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Limitations",
+          "type": "array"
+        },
+        "mandatory_requirement_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Mandatory Requirement Ids",
+          "type": "array"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "status",
+        "configuration_ids",
+        "mandatory_requirement_ids"
+      ],
+      "title": "ReleaseBoundary",
+      "type": "object"
+    },
+    "ReleaseState": {
+      "enum": [
+        "draft",
+        "proposed",
+        "researched",
+        "calculated",
+        "geometry_authored",
+        "inspected",
+        "repair_required",
+        "partially_verified",
+        "verified",
+        "approved",
+        "released",
+        "superseded",
+        "rejected"
+      ],
+      "title": "ReleaseState",
+      "type": "string"
+    },
+    "RepairAttemptRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "attempt_number": {
+          "minimum": 1,
+          "title": "Attempt Number",
+          "type": "integer"
+        },
+        "changed_source_hash": {
+          "title": "Changed Source Hash",
+          "type": "string"
+        },
+        "failure_evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Failure Evidence Ids",
+          "type": "array"
+        },
+        "geometry_task_id": {
+          "title": "Geometry Task Id",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "inspection_result": {
+          "$ref": "#/$defs/VerificationResult",
+          "default": "not_evaluated"
+        },
+        "model_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Id"
+        },
+        "model_provider": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Provider"
+        },
+        "new_artifact_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "New Artifact Id"
+        },
+        "prior_artifact_id": {
+          "title": "Prior Artifact Id",
+          "type": "string"
+        },
+        "proposed_correction": {
+          "title": "Proposed Correction",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "geometry_task_id",
+        "prior_artifact_id",
+        "failure_evidence_ids",
+        "proposed_correction",
+        "changed_source_hash",
+        "attempt_number"
+      ],
+      "title": "RepairAttemptRecord",
+      "type": "object"
+    },
+    "RequirementGraph": {
+      "additionalProperties": true,
+      "properties": {
+        "dependency_link_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Link Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "requirement_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Requirement Ids",
+          "type": "array"
+        },
+        "requirement_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Requirement Node Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "requirement_ids",
+        "requirement_node_ids"
+      ],
+      "title": "RequirementGraph",
+      "type": "object"
+    },
+    "RequirementRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "acceptance_threshold": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Acceptance Threshold"
+        },
+        "allocation_targets": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Allocation Targets",
+          "type": "array"
+        },
+        "classification": {
+          "default": "functional",
+          "title": "Classification",
+          "type": "string"
+        },
+        "conflict_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Conflict Ids",
+          "type": "array"
+        },
+        "declared": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Declared"
+        },
+        "declared_kind": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Declared Kind"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "mandatory": {
+          "default": true,
+          "title": "Mandatory",
+          "type": "boolean"
+        },
+        "normalized_wording": {
+          "title": "Normalized Wording",
+          "type": "string"
+        },
+        "original_wording": {
+          "title": "Original Wording",
+          "type": "string"
+        },
+        "priority": {
+          "default": 1.0,
+          "minimum": 0.0,
+          "title": "Priority",
+          "type": "number"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "quantity_references": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Quantity References",
+          "type": "array"
+        },
+        "rationale_summary": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Rationale Summary"
+        },
+        "requirement_type": {
+          "title": "Requirement Type",
+          "type": "string"
+        },
+        "revision_history": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Revision History",
+          "type": "array"
+        },
+        "source_classification": {
+          "$ref": "#/$defs/FactClassification"
+        },
+        "source_reference": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Reference"
+        },
+        "status": {
+          "default": "active",
+          "title": "Status",
+          "type": "string"
+        },
+        "verification_method": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Verification Method"
+        }
+      },
+      "required": [
+        "id",
+        "original_wording",
+        "normalized_wording",
+        "requirement_type",
+        "source_classification",
+        "provenance"
+      ],
+      "title": "RequirementRecord",
+      "type": "object"
+    },
+    "RevisionEntry": {
+      "additionalProperties": true,
+      "properties": {
+        "actor": {
+          "title": "Actor",
+          "type": "string"
+        },
+        "branch_id": {
+          "title": "Branch Id",
+          "type": "string"
+        },
+        "created_at": {
+          "title": "Created At",
+          "type": "string"
+        },
+        "hash_scope": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Hash Scope"
+        },
+        "parent_branch_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Branch Id"
+        },
+        "parent_revision_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Revision Id"
+        },
+        "reason": {
+          "title": "Reason",
+          "type": "string"
+        },
+        "revision_id": {
+          "title": "Revision Id",
+          "type": "string"
+        },
+        "snapshot": {
+          "anyOf": [
+            {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Snapshot"
+        },
+        "state_hash": {
+          "title": "State Hash",
+          "type": "string"
+        }
+      },
+      "required": [
+        "revision_id",
+        "branch_id",
+        "created_at",
+        "actor",
+        "reason",
+        "state_hash"
+      ],
+      "title": "RevisionEntry",
+      "type": "object"
+    },
+    "RiskRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "cause": {
+          "title": "Cause",
+          "type": "string"
+        },
+        "consequence": {
+          "title": "Consequence",
+          "type": "string"
+        },
+        "dependency_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Ids",
+          "type": "array"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "likelihood": {
+          "title": "Likelihood",
+          "type": "string"
+        },
+        "mitigation_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Mitigation Ids",
+          "type": "array"
+        },
+        "owner": {
+          "title": "Owner",
+          "type": "string"
+        },
+        "severity": {
+          "title": "Severity",
+          "type": "string"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "description",
+        "cause",
+        "consequence",
+        "likelihood",
+        "severity",
+        "owner",
+        "status"
+      ],
+      "title": "RiskRecord",
+      "type": "object"
+    },
+    "SourceFactRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "confidence": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "conflict_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Conflict Ids",
+          "type": "array"
+        },
+        "field_name": {
+          "title": "Field Name",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "original_text": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Original Text"
+        },
+        "original_units": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Original Units"
+        },
+        "parsed_value": {
+          "default": null,
+          "title": "Parsed Value"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "selected": {
+          "default": false,
+          "title": "Selected",
+          "type": "boolean"
+        },
+        "source_id": {
+          "title": "Source Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "source_id",
+        "field_name",
+        "confidence",
+        "provenance"
+      ],
+      "title": "SourceFactRecord",
+      "type": "object"
+    },
+    "SourceRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "authority_rank": {
+          "minimum": 0,
+          "title": "Authority Rank",
+          "type": "integer"
+        },
+        "content_hash": {
+          "title": "Content Hash",
+          "type": "string"
+        },
+        "document_identity": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Document Identity"
+        },
+        "document_number": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Document Number"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "locations": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Locations",
+          "type": "array"
+        },
+        "manufacturer": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Manufacturer"
+        },
+        "mime_type": {
+          "title": "Mime Type",
+          "type": "string"
+        },
+        "publisher": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Publisher"
+        },
+        "quoted_fields": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Quoted Fields",
+          "type": "array"
+        },
+        "referencing_fact_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Referencing Fact Ids",
+          "type": "array"
+        },
+        "retrieval_method": {
+          "title": "Retrieval Method",
+          "type": "string"
+        },
+        "retrieved_at": {
+          "title": "Retrieved At",
+          "type": "string"
+        },
+        "revision": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Revision"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "url": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Url"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "retrieved_at",
+        "mime_type",
+        "content_hash",
+        "retrieval_method",
+        "authority_rank"
+      ],
+      "title": "SourceRecord",
+      "type": "object"
+    },
+    "StakeholderRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "authority_scopes": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Authority Scopes",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "needs": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Needs",
+          "type": "array"
+        },
+        "role": {
+          "title": "Role",
+          "type": "string"
+        },
+        "source_references": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Source References",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "role"
+      ],
+      "title": "StakeholderRecord",
+      "type": "object"
+    },
+    "SystemBoundary": {
+      "additionalProperties": true,
+      "properties": {
+        "boundary_assumptions": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Boundary Assumptions",
+          "type": "array"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "inside_node_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Inside Node Ids",
+          "type": "array"
+        },
+        "interface_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Interface Ids",
+          "type": "array"
+        },
+        "outside_entities": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Outside Entities",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "description"
+      ],
+      "title": "SystemBoundary",
+      "type": "object"
+    },
+    "Tolerance": {
+      "additionalProperties": true,
+      "properties": {
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        },
+        "distribution": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Distribution"
+        },
+        "lower": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Lower"
+        },
+        "style": {
+          "title": "Style",
+          "type": "string"
+        },
+        "upper": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Upper"
+        }
+      },
+      "required": [
+        "style"
+      ],
+      "title": "Tolerance",
+      "type": "object"
+    },
+    "UniversalDesignSpec": {
+      "additionalProperties": true,
+      "properties": {
+        "alternatives": {
+          "items": {
+            "$ref": "#/$defs/AlternativeRecord"
+          },
+          "title": "Alternatives",
+          "type": "array"
+        },
+        "artifacts": {
+          "items": {
+            "$ref": "#/$defs/ArtifactRecord"
+          },
+          "title": "Artifacts",
+          "type": "array"
+        },
+        "assumptions": {
+          "items": {
+            "$ref": "#/$defs/AssumptionRecord"
+          },
+          "title": "Assumptions",
+          "type": "array"
+        },
+        "branch_id": {
+          "default": "main",
+          "title": "Branch Id",
+          "type": "string"
+        },
+        "conflicts": {
+          "items": {
+            "$ref": "#/$defs/ConflictRecord"
+          },
+          "title": "Conflicts",
+          "type": "array"
+        },
+        "created_at": {
+          "title": "Created At",
+          "type": "string"
+        },
+        "creating_actor": {
+          "title": "Creating Actor",
+          "type": "string"
+        },
+        "decisions": {
+          "items": {
+            "$ref": "#/$defs/DecisionRecord"
+          },
+          "title": "Decisions",
+          "type": "array"
+        },
+        "design_id": {
+          "title": "Design Id",
+          "type": "string"
+        },
+        "desired_fidelity": {
+          "default": "concept",
+          "title": "Desired Fidelity",
+          "type": "string"
+        },
+        "downstream_integrations": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Downstream Integrations",
+          "type": "array"
+        },
+        "environments": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Environments",
+          "type": "array"
+        },
+        "evidence": {
+          "items": {
+            "$ref": "#/$defs/UniversalEvidenceRecord"
+          },
+          "title": "Evidence",
+          "type": "array"
+        },
+        "explicit_exclusions": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Explicit Exclusions",
+          "type": "array"
+        },
+        "failure_modes": {
+          "items": {
+            "$ref": "#/$defs/FailureModeRecord"
+          },
+          "title": "Failure Modes",
+          "type": "array"
+        },
+        "frames": {
+          "items": {
+            "$ref": "#/$defs/CoordinateFrameRecord"
+          },
+          "title": "Frames",
+          "type": "array"
+        },
+        "graph_hash": {
+          "title": "Graph Hash",
+          "type": "string"
+        },
+        "image_observations": {
+          "items": {
+            "$ref": "#/$defs/ImageObservationRecord"
+          },
+          "title": "Image Observations",
+          "type": "array"
+        },
+        "input_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Input Hashes",
+          "type": "array"
+        },
+        "intended_users": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Intended Users",
+          "type": "array"
+        },
+        "interfaces": {
+          "items": {
+            "$ref": "#/$defs/InterfaceRecord"
+          },
+          "title": "Interfaces",
+          "type": "array"
+        },
+        "joints": {
+          "items": {
+            "$ref": "#/$defs/JointRecord"
+          },
+          "title": "Joints",
+          "type": "array"
+        },
+        "legacy_metadata": {
+          "additionalProperties": true,
+          "title": "Legacy Metadata",
+          "type": "object"
+        },
+        "load_cases": {
+          "items": {
+            "$ref": "#/$defs/LoadCaseRecord"
+          },
+          "title": "Load Cases",
+          "type": "array"
+        },
+        "materials_and_processes": {
+          "items": {
+            "$ref": "#/$defs/MaterialProcessRecord"
+          },
+          "title": "Materials And Processes",
+          "type": "array"
+        },
+        "model_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Id"
+        },
+        "model_provider": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Model Provider"
+        },
+        "normalized_engineering_intent": {
+          "title": "Normalized Engineering Intent",
+          "type": "string"
+        },
+        "operating_context": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Operating Context",
+          "type": "array"
+        },
+        "original_user_request": {
+          "title": "Original User Request",
+          "type": "string"
+        },
+        "parameters": {
+          "items": {
+            "$ref": "#/$defs/ParameterRecord"
+          },
+          "title": "Parameters",
+          "type": "array"
+        },
+        "parent_revision_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Parent Revision Id"
+        },
+        "planner_prompt_hash": {
+          "title": "Planner Prompt Hash",
+          "type": "string"
+        },
+        "planner_prompt_id": {
+          "title": "Planner Prompt Id",
+          "type": "string"
+        },
+        "planner_prompt_version": {
+          "title": "Planner Prompt Version",
+          "type": "string"
+        },
+        "preferences": {
+          "items": {
+            "$ref": "#/$defs/PreferenceRecord"
+          },
+          "title": "Preferences",
+          "type": "array"
+        },
+        "project_id": {
+          "title": "Project Id",
+          "type": "string"
+        },
+        "purchased_components": {
+          "items": {
+            "$ref": "#/$defs/PurchasedComponentRecord"
+          },
+          "title": "Purchased Components",
+          "type": "array"
+        },
+        "release_state": {
+          "$ref": "#/$defs/ReleaseState",
+          "default": "draft"
+        },
+        "repair_attempts": {
+          "items": {
+            "$ref": "#/$defs/RepairAttemptRecord"
+          },
+          "title": "Repair Attempts",
+          "type": "array"
+        },
+        "requested_deliverables": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Requested Deliverables",
+          "type": "array"
+        },
+        "requirement_allocations": {
+          "items": {
+            "additionalProperties": true,
+            "type": "object"
+          },
+          "title": "Requirement Allocations",
+          "type": "array"
+        },
+        "requirements": {
+          "items": {
+            "$ref": "#/$defs/RequirementRecord"
+          },
+          "title": "Requirements",
+          "type": "array"
+        },
+        "research_capabilities": {
+          "additionalProperties": {
+            "type": "boolean"
+          },
+          "title": "Research Capabilities",
+          "type": "object"
+        },
+        "revision_id": {
+          "title": "Revision Id",
+          "type": "string"
+        },
+        "safety_policy_disposition": {
+          "default": "ordinary_mechanical_design",
+          "title": "Safety Policy Disposition",
+          "type": "string"
+        },
+        "schema_version": {
+          "default": "1.1.0",
+          "title": "Schema Version",
+          "type": "string"
+        },
+        "scope_boundaries": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Scope Boundaries",
+          "type": "array"
+        },
+        "source_facts": {
+          "items": {
+            "$ref": "#/$defs/SourceFactRecord"
+          },
+          "title": "Source Facts",
+          "type": "array"
+        },
+        "sources": {
+          "items": {
+            "$ref": "#/$defs/SourceRecord"
+          },
+          "title": "Sources",
+          "type": "array"
+        },
+        "tasks": {
+          "items": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/EngineeringTaskRecord"
+              },
+              {
+                "$ref": "#/$defs/GeometryTaskRecord"
+              }
+            ]
+          },
+          "title": "Tasks",
+          "type": "array"
+        },
+        "tool_contract_version": {
+          "title": "Tool Contract Version",
+          "type": "string"
+        },
+        "unresolved_questions": {
+          "items": {
+            "$ref": "#/$defs/ConflictRecord"
+          },
+          "title": "Unresolved Questions",
+          "type": "array"
+        },
+        "updated_at": {
+          "title": "Updated At",
+          "type": "string"
+        },
+        "verification_criteria": {
+          "items": {
+            "$ref": "#/$defs/VerificationCriterionRecord"
+          },
+          "title": "Verification Criteria",
+          "type": "array"
+        }
+      },
+      "required": [
+        "project_id",
+        "design_id",
+        "revision_id",
+        "created_at",
+        "updated_at",
+        "creating_actor",
+        "planner_prompt_id",
+        "planner_prompt_version",
+        "planner_prompt_hash",
+        "tool_contract_version",
+        "input_hashes",
+        "graph_hash",
+        "original_user_request",
+        "normalized_engineering_intent"
+      ],
+      "title": "UniversalDesignSpec",
+      "type": "object"
+    },
+    "UniversalEvidenceRecord": {
+      "additionalProperties": true,
+      "description": "Hash-bound evidence that can satisfy a task, criterion, or requirement.",
+      "properties": {
+        "applicability_fingerprint": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Applicability Fingerprint"
+        },
+        "applicability_target": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/EvidenceApplicabilityTarget"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "artifact_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Artifact Ids",
+          "type": "array"
+        },
+        "carried_forward_from_revision_id": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Carried Forward From Revision Id"
+        },
+        "confidence": {
+          "anyOf": [
+            {
+              "maximum": 1.0,
+              "minimum": 0.0,
+              "type": "number"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Confidence"
+        },
+        "configuration_fingerprint": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Configuration Fingerprint"
+        },
+        "configuration_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Configuration Ids",
+          "type": "array"
+        },
+        "created_at": {
+          "title": "Created At",
+          "type": "string"
+        },
+        "dependency_fingerprint": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Dependency Fingerprint"
+        },
+        "evidence_type": {
+          "title": "Evidence Type",
+          "type": "string"
+        },
+        "human_review_status": {
+          "default": "not_required",
+          "title": "Human Review Status",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "input_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Input Hashes",
+          "type": "array"
+        },
+        "invalidated_by": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Invalidated By",
+          "type": "array"
+        },
+        "limitations": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Limitations",
+          "type": "array"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        },
+        "output_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Output Hashes",
+          "type": "array"
+        },
+        "producer": {
+          "title": "Producer",
+          "type": "string"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "requirement_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Requirement Ids",
+          "type": "array"
+        },
+        "result": {
+          "$ref": "#/$defs/VerificationResult"
+        },
+        "revision_id": {
+          "title": "Revision Id",
+          "type": "string"
+        },
+        "tool_id": {
+          "title": "Tool Id",
+          "type": "string"
+        },
+        "tool_version": {
+          "title": "Tool Version",
+          "type": "string"
+        },
+        "units": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Units"
+        },
+        "validity": {
+          "default": "current",
+          "title": "Validity",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "evidence_type",
+        "producer",
+        "tool_id",
+        "tool_version",
+        "output_hashes",
+        "method",
+        "created_at",
+        "revision_id",
+        "result",
+        "provenance"
+      ],
+      "title": "UniversalEvidenceRecord",
+      "type": "object"
+    },
+    "VerificationCriterionRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "allocated_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Allocated Node Ids",
+          "type": "array"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "invalidating_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Invalidating Node Ids",
+          "type": "array"
+        },
+        "mandatory": {
+          "default": true,
+          "title": "Mandatory",
+          "type": "boolean"
+        },
+        "method": {
+          "title": "Method",
+          "type": "string"
+        },
+        "pass_fail_criteria": {
+          "additionalProperties": true,
+          "title": "Pass Fail Criteria",
+          "type": "object"
+        },
+        "requirement_id": {
+          "title": "Requirement Id",
+          "type": "string"
+        },
+        "result": {
+          "$ref": "#/$defs/VerificationResult",
+          "default": "not_evaluated"
+        },
+        "verification_task_id": {
+          "title": "Verification Task Id",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "requirement_id",
+        "allocated_node_ids",
+        "verification_task_id",
+        "method",
+        "pass_fail_criteria"
+      ],
+      "title": "VerificationCriterionRecord",
+      "type": "object"
+    },
+    "VerificationResult": {
+      "enum": [
+        "not_evaluated",
+        "pass",
+        "fail",
+        "warning",
+        "unsupported",
+        "unavailable",
+        "execution_error"
+      ],
+      "title": "VerificationResult",
+      "type": "string"
+    },
+    "WorkPackage": {
+      "additionalProperties": true,
+      "properties": {
+        "dependency_work_package_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Work Package Ids",
+          "type": "array"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "required_competency_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Required Competency Ids",
+          "type": "array"
+        },
+        "risk_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Risk Ids",
+          "type": "array"
+        },
+        "stage": {
+          "title": "Stage",
+          "type": "string"
+        },
+        "status": {
+          "title": "Status",
+          "type": "string"
+        },
+        "task_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Task Ids",
+          "type": "array"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "stage",
+        "task_ids",
+        "status"
+      ],
+      "title": "WorkPackage",
+      "type": "object"
+    },
+    "WorkState": {
+      "enum": [
+        "pending",
+        "ready",
+        "running",
+        "blocked",
+        "completed",
+        "failed",
+        "superseded",
+        "skipped_with_reason"
+      ],
+      "title": "WorkState",
+      "type": "string"
+    },
+    "WorkflowStageRecord": {
+      "additionalProperties": true,
+      "properties": {
+        "errors": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Errors",
+          "type": "array"
+        },
+        "graph_revision_id": {
+          "title": "Graph Revision Id",
+          "type": "string"
+        },
+        "id": {
+          "title": "Id",
+          "type": "string"
+        },
+        "input_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Input Node Ids",
+          "type": "array"
+        },
+        "invalidated_by": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Invalidated By",
+          "type": "array"
+        },
+        "name": {
+          "title": "Name",
+          "type": "string"
+        },
+        "output_node_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Output Node Ids",
+          "type": "array"
+        },
+        "provenance": {
+          "$ref": "#/$defs/Provenance"
+        },
+        "sequence": {
+          "minimum": 0,
+          "title": "Sequence",
+          "type": "integer"
+        },
+        "skipped_reason": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Skipped Reason"
+        },
+        "status": {
+          "$ref": "#/$defs/WorkState"
+        },
+        "task_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Task Ids",
+          "type": "array"
+        },
+        "unresolved_question_ids": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Unresolved Question Ids",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "name",
+        "sequence",
+        "graph_revision_id",
+        "status",
+        "provenance"
+      ],
+      "title": "WorkflowStageRecord",
+      "type": "object"
+    }
+  },
+  "additionalProperties": true,
+  "description": "One durable, revisioned universal design document stored by Lattice.",
+  "properties": {
+    "contract_id": {
+      "default": "lattice.universal-mechanical-engineering-project",
+      "title": "Contract Id",
+      "type": "string"
+    },
+    "contract_version": {
+      "default": "1.1.0",
+      "title": "Contract Version",
+      "type": "string"
+    },
+    "engineering_program": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/EngineeringProgram"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null
+    },
+    "graph": {
+      "$ref": "#/$defs/DesignGraph"
+    },
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "revision_history": {
+      "items": {
+        "$ref": "#/$defs/RevisionEntry"
+      },
+      "title": "Revision History",
+      "type": "array"
+    },
+    "schema_version": {
+      "const": 3,
+      "default": 3,
+      "title": "Schema Version",
+      "type": "integer"
+    },
+    "spec": {
+      "$ref": "#/$defs/UniversalDesignSpec"
+    },
+    "state_hash": {
+      "title": "State Hash",
+      "type": "string"
+    },
+    "type": {
+      "default": "universal_project_state",
+      "title": "Type",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "spec",
+    "graph",
+    "state_hash"
+  ],
+  "title": "UniversalProjectState",
+  "type": "object"
+}

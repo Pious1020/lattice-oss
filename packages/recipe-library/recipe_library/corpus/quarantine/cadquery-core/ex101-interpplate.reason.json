@@ -1,0 +1,6 @@
+{
+  "raw_path": "examples/Ex101_InterpPlate.py",
+  "reason": "interpPlate uses a multi-surface interpolation callback contract that cannot be represented by the bounded untrusted_recipe adapter",
+  "reason_code": "unsupported_surface_interpolation",
+  "source_name": "cadquery-core"
+}

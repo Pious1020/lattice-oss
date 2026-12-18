@@ -1,0 +1,60 @@
+[workspace]
+resolver = "2"
+members = ["."]
+
+[package]
+name = "lattice-windows"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+license-file = "../../LICENSE"
+description = "Internal native Windows client for Lattice"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "lattice-windows"
+path = "src/main.rs"
+
+[features]
+default = []
+fixture = []
+
+[dependencies]
+crossbeam-channel = "0.5"
+directories = "6"
+eframe = { version = "=0.33.3", default-features = false, features = ["accesskit", "default_fonts", "wgpu"] }
+egui = "=0.33.3"
+lattice-core = { path = "../macos/crates/lattice-core" }
+lattice-viewport = { path = "../macos/crates/lattice-viewport", features = ["egui"] }
+rfd = "0.17.2"
+ring = "0.17.14"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time"] }
+url = "2"
+uuid = { version = "1", features = ["serde", "v4"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61.2", features = ["Win32_Foundation", "Win32_Storage_FileSystem"] }
+
+[dev-dependencies]
+egui_kittest = { version = "=0.33.3", features = ["eframe", "snapshot", "wgpu"] }
+tempfile = "3"
+wiremock = "0.6"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = "debuginfo"
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+dbg_macro = "deny"
+todo = "deny"
+unwrap_used = "deny"

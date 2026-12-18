@@ -1,0 +1,180 @@
+FIXTURE mode-choice-medium
+NODES 284 CONTROLS 2
+CONTROL AXButton|Let Lattice figure it out|help=A calm chat-first workflow that reveals engineering controls after a usable artifact exists.|value=-
+CONTROL AXButton|Advanced controls|help=Design Map, native model stage, evidence, parameters, and explicit generation controls.|value=-
+READING How should Lattice help?
+READING You can switch modes at any time without losing the conversation or engineering state.
+READING Choose a workspace
+PASS all interactive elements are named; no duplicate sidebar control
+FIXTURE chat-empty-medium
+NODES 294 CONTROLS 5
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Allow web search for this turn|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXMenuButton|Autopilot mode|help=Switch to Advanced without losing project or conversation state|value=-
+READING Start with a brief
+READING Describe what you want to design. Lattice will ask focused questions when needed.
+READING Return sends · Shift-Return adds a line · Search is off by default
+READING Autopilot
+PASS all interactive elements are named; no duplicate sidebar control
+FIXTURE attachments-medium
+NODES 306 CONTROLS 7
+CONTROL AXButton|Cancel assistant startup while uploading bracket.step|help=Cancel this assistant startup|value=-
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Allow web search for this turn|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Refine|help=-|value=-
+CONTROL AXMenuButton|Autopilot mode|help=Switch to Advanced without losing project or conversation state|value=-
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING bracket.step
+READING STEP · 1 KB
+READING Return sends · Shift-Return adds a line · Search is off by default
+READING Autopilot
+PASS all interactive elements are named; no duplicate sidebar control
+FIXTURE clarification-medium
+NODES 304 CONTROLS 8
+CONTROL AXButton|M4|help=Places this answer in the composer so you can review and send it|value=-
+CONTROL AXButton|#10|help=Places this answer in the composer so you can review and send it|value=-
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Allow web search for this turn|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Refine|help=-|value=-
+CONTROL AXMenuButton|Autopilot mode|help=Switch to Advanced without losing project or conversation state|value=-
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING Clarification
+READING Which mounting-hole standard should I use?
+READING Return sends · Shift-Return adds a line · Search is off by default
+READING Autopilot
+PASS all interactive elements are named; no duplicate sidebar control
+FIXTURE success-result-large
+NODES 341 CONTROLS 32
+CONTROL AXButton|Attach Files|help=Attach Files…|value=-
+CONTROL AXTextField|Describe a change|help=Press Command-L to expand the Forge Shelf. Press Command-Return to create explicitly.|value=Design a compact mounting bracket
+CONTROL AXButton|Create Version|help=Wait for the configured runtime to become ready.|value=-
+CONTROL AXButton|Expand Forge Shelf|help=Expand Forge Shelf|value=-
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXButton|fixture, STL model, visible|help=-|value=Dimensions unavailable. Not selected.
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXButton|Close|help=Dismiss|value=-
+CONTROL AXCheckBox|Search|help=Allow web search for this turn|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Refine|help=-|value=-
+CONTROL AXButton|Save fixture.stl|help=Save this bridge-backed stl artifact with a native panel|value=-
+CONTROL AXMenuButton|Autopilot mode|help=Switch to Advanced without losing project or conversation state|value=-
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING Current selection, fixture
+READING Model Stage
+READING fixture
+READING The version finished. A pass result was not reported.
+READING Loaded fixture.stl.
+READING Return sends · Shift-Return adds a line · Search is off by default
+READING Assistant-reported artifact status. A save action appears only for bridge-backed files.
+READING Autopilot review
+PASS all interactive elements are named; no duplicate sidebar control
+FIXTURE advanced-three-pane-large
+NODES 391 CONTROLS 38
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|Attach Files|help=Attach Files…|value=-
+CONTROL AXTextField|Describe a change|help=Press Command-L to expand the Forge Shelf. Press Command-Return to create explicitly.|value=Design a compact mounting bracket
+CONTROL AXButton|Create Version|help=Wait for the configured runtime to become ready.|value=-
+CONTROL AXButton|Expand Forge Shelf|help=Expand Forge Shelf|value=-
+CONTROL AXButton|Describe a Design|help=-|value=-
+CONTROL AXButton|Open STL…|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=-|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+READING Design, Fixture Design
+READING No objects available
+READING Version, Mounting bracket
+READING No evidence available
+READING No exports available
+READING No model yet
+READING Describe a design, or open an STL.
+READING Model Stage
+READING Mounting bracket
+READING The version finished and its reported checks passed.
+READING No viewable objects are available.
+READING Inspector
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING This is the same conversation and project state used by Autopilot.
+READING The version finished and its reported checks passed.
+READING Current design: Fixture Design
+READING Assistant
+PASS all interactive elements are named; no duplicate sidebar control
+FIXTURE accessibility-large-text-medium
+NODES 299 CONTROLS 6
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Allow web search for this turn|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Refine|help=-|value=-
+CONTROL AXMenuButton|Autopilot mode|help=Switch to Advanced without losing project or conversation state|value=-
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING Return sends · Shift-Return adds a line · Search is off by default
+READING Autopilot
+PASS all interactive elements are named; no duplicate sidebar control

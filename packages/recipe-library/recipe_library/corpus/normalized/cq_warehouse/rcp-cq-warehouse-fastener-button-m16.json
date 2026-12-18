@@ -1,0 +1,84 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "fastener",
+    "head_button",
+    "subtractive",
+    "threaded_shank"
+  ],
+  "compatibility": {
+    "features": [
+      "fastener",
+      "head_button"
+    ],
+    "interface_kinds": [
+      "threaded_shank"
+    ],
+    "part_family": "fastener",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Button head fastener M16",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "8530216293e15d5aa5e9fc8ddd7a1e1d8195ee1fc1dd29b690436e8e72818d4b",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 0,
+    "marker": "class SocketHeadCapScrew",
+    "numeric_literals_seen": 430,
+    "top_level_assignments_seen": 3
+  },
+  "parameters": [
+    {
+      "default": 28.8,
+      "key": "head_diameter_mm",
+      "kind": "number",
+      "maximum": 115.2,
+      "minimum": 7.2,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 8.8,
+      "key": "head_height_mm",
+      "kind": "number",
+      "maximum": 35.2,
+      "minimum": 2.2,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 64.0,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 320.0,
+      "minimum": 24.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 16.0,
+      "key": "shank_diameter_mm",
+      "kind": "number",
+      "maximum": 20.0,
+      "minimum": 12.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "src/cq_warehouse/fastener.py",
+  "raw_sha256": "250fcfc0ddc9d8d626abd2647c6fc40e2ac269557539ca104c502bc82cb29274",
+  "recipe_id": "rcp-cq-warehouse-fastener-button-m16",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cq_warehouse",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "daa46507ecc429c0e2dce11d9d5ffd09b12a42af",
+  "upstream_url": "https://github.com/gumyr/cq_warehouse"
+}

@@ -1,0 +1,25 @@
+{
+  "recipe_id": "fixture.sliding_lid_track",
+  "name": "Paired Sliding Lid Tracks",
+  "description": "Matched inward-opening C-channel tracks with collision-safe mounting-hole counts, flanges thickened to preserve canonical recesses or tapers plus a 0.4 mm throat, and optional closed-end stops.",
+  "category": "fixtures/enclosure_accessories",
+  "module": "sliding_lid_track",
+  "function": "build_sliding_lid_track",
+  "parameters": {
+    "panel_width": {"type": "number", "default": 80.0, "minimum": 15.0, "maximum": 1000.0, "unit": "mm"},
+    "track_length": {"type": "number", "default": 100.0, "minimum": 20.0, "maximum": 2000.0, "unit": "mm"},
+    "lid_thickness": {"type": "number", "default": 2.0, "minimum": 0.6, "maximum": 20.0, "unit": "mm"},
+    "fit_clearance": {"type": "number", "default": 0.3, "minimum": 0.1, "maximum": 3.0, "unit": "mm"},
+    "wall_thickness": {"type": "number", "default": 2.0, "minimum": 0.8, "maximum": 20.0, "unit": "mm"},
+    "groove_overlap": {"type": "number", "default": 4.0, "minimum": 1.0, "maximum": 200.0, "unit": "mm"},
+    "mounting_flange_width": {"type": "number", "default": 9.0, "minimum": 4.4, "maximum": 60.0, "unit": "mm"},
+    "mounting_holes_per_track": {"type": "integer", "default": 3, "minimum": 1, "maximum": 12},
+    "mounting_edge_margin": {"type": "number", "default": 8.0, "minimum": 3.2, "maximum": 1000.0, "unit": "mm"},
+    "include_end_stops": {"type": "boolean", "default": true},
+    "end_stop_length": {"type": "number", "default": 2.0, "minimum": 0.8, "maximum": 500.0, "unit": "mm"},
+    "screw_type": {"type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+    "hole_style": {"type": "string", "default": "clearance", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+  },
+  "feature_tags": ["lid_tracks", "mounting_faces", "lid_interfaces"],
+  "tags": ["sliding-lid", "track", "channel", "enclosure", "parametric"]
+}

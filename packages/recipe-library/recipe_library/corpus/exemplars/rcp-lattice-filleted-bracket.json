@@ -1,0 +1,50 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "boss",
+    "bracket",
+    "cap",
+    "fillet",
+    "holes",
+    "mount",
+    "plate",
+    "rib",
+    "round",
+    "rounded"
+  ],
+  "compatibility": {
+    "features": [
+      "boss",
+      "bracket",
+      "cap",
+      "fillet",
+      "holes",
+      "mount",
+      "plate",
+      "rib",
+      "round",
+      "rounded"
+    ],
+    "interface_kinds": [],
+    "part_family": "bracket",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Filleted Bracket With Mounting Holes",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "ac6eb334c468f7dabc0a1c8b9968230a34db1dbecc05f7b5378a25a9f12573c3",
+  "parameters": [],
+  "raw_path": "lattice-authored/rcp-lattice-filleted-bracket.py",
+  "raw_sha256": "ac6eb334c468f7dabc0a1c8b9968230a34db1dbecc05f7b5378a25a9f12573c3",
+  "recipe_id": "rcp-lattice-filleted-bracket",
+  "retrieval_date": "2026-08-06",
+  "source_name": "lattice-rich",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "n/a",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

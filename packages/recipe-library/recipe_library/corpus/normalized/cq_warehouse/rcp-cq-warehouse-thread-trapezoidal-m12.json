@@ -1,0 +1,84 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "profile_trapezoidal",
+    "subtractive",
+    "thread",
+    "threaded_shank"
+  ],
+  "compatibility": {
+    "features": [
+      "profile_trapezoidal",
+      "thread"
+    ],
+    "interface_kinds": [
+      "threaded_shank"
+    ],
+    "part_family": "thread",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "TRAPEZOIDAL external thread M12",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "b7346f334975be43ffc89558669bcf400ed1be17289d04771c4c2f798a5687ae",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 0,
+    "marker": "class IsoThread",
+    "numeric_literals_seen": 449,
+    "top_level_assignments_seen": 2
+  },
+  "parameters": [
+    {
+      "default": 48.0,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 240.0,
+      "minimum": 12.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 12.0,
+      "key": "major_diameter_mm",
+      "kind": "number",
+      "maximum": 15.0,
+      "minimum": 9.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 1.75,
+      "key": "pitch_mm",
+      "kind": "number",
+      "maximum": 3.5,
+      "minimum": 0.875,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 0.9625,
+      "key": "thread_depth_mm",
+      "kind": "number",
+      "maximum": 1.75,
+      "minimum": 0.35,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "src/cq_warehouse/thread.py",
+  "raw_sha256": "7e3ccf76c3c397d34a6aeffbefd80f2261ce76edc626cf0409d7cba936abaf75",
+  "recipe_id": "rcp-cq-warehouse-thread-trapezoidal-m12",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cq_warehouse",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "daa46507ecc429c0e2dce11d9d5ffd09b12a42af",
+  "upstream_url": "https://github.com/gumyr/cq_warehouse"
+}

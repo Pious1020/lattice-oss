@@ -1,0 +1,234 @@
+{
+  "acceptedRequests" : [
+
+  ],
+  "advanced" : {
+    "camera" : {
+      "orientation" : 0,
+      "pose" : {
+        "distance" : 3.1558547,
+        "pitchRadians" : 0.6154797,
+        "targetX" : 0,
+        "targetY" : 0,
+        "targetZ" : 0,
+        "version" : 1,
+        "yawRadians" : -0.7853982
+      },
+      "wireframe" : false
+    },
+    "forge" : {
+      "isExpanded" : false,
+      "startingPoint" : "general"
+    },
+    "panes" : {
+      "inspectorVisible" : true,
+      "inspectorWidth" : 340,
+      "sidebarVisible" : true,
+      "sidebarWidth" : 240
+    },
+    "selection" : {
+      "kind" : "design"
+    }
+  },
+  "attachments" : [
+
+  ],
+  "autopilot" : {
+    "activities" : [
+      {
+        "id" : "2182246D-BB70-43D9-8F8F-E2037B4635A1",
+        "isComplete" : true,
+        "title" : "intake_recorded"
+      }
+    ],
+    "artifacts" : [
+
+    ],
+    "assistantDraft" : "",
+    "resultTruth" : "none",
+    "searchPermission" : {
+      "allowed" : false,
+      "state" : "off"
+    },
+    "transcript" : [
+      {
+        "activities" : [
+
+        ],
+        "artifacts" : [
+
+        ],
+        "citations" : [
+
+        ],
+        "createdAt" : "2026-07-28T18:32:16Z",
+        "id" : "03A06179-671B-46DD-B015-3911FECEF136",
+        "isStreaming" : false,
+        "role" : "user",
+        "sequence" : 1,
+        "text" : "Design a turbocharger compressor wheel with 11 main and 11 splitter blades, a 54 mm exducer diameter, and 30 degrees of backsweep at the tip."
+      },
+      {
+        "activities" : [
+
+        ],
+        "artifacts" : [
+
+        ],
+        "citations" : [
+
+        ],
+        "createdAt" : "2026-07-28T18:32:16Z",
+        "id" : "AA9EA364-FEB1-43B5-B810-0A9C0460EB4B",
+        "isStreaming" : false,
+        "role" : "assistant",
+        "sequence" : 3,
+        "text" : "The integrated assistant could not complete this turn."
+      },
+      {
+        "activities" : [
+
+        ],
+        "artifacts" : [
+
+        ],
+        "citations" : [
+
+        ],
+        "createdAt" : "2026-07-28T18:32:16Z",
+        "id" : "FDFB0D83-60A2-4F39-9DC6-A308ED64E229",
+        "isStreaming" : false,
+        "role" : "status",
+        "sequence" : 2,
+        "text" : "intake_recorded"
+      }
+    ]
+  },
+  "camera" : {
+    "orientation" : 0,
+    "pose" : {
+      "distance" : 3.1558547,
+      "pitchRadians" : 0.6154797,
+      "targetX" : 0,
+      "targetY" : 0,
+      "targetZ" : 0,
+      "version" : 1,
+      "yawRadians" : -0.7853982
+    },
+    "wireframe" : false
+  },
+  "chat" : {
+    "activities" : [
+      {
+        "id" : "2182246D-BB70-43D9-8F8F-E2037B4635A1",
+        "isComplete" : true,
+        "title" : "intake_recorded"
+      }
+    ],
+    "artifacts" : [
+
+    ],
+    "cancellation" : "idle",
+    "conversationID" : "1A9B936F-85DB-46B6-8B34-C454F4C80EFA",
+    "draft" : "",
+    "lastEventSequence" : 3,
+    "messages" : [
+      {
+        "activities" : [
+
+        ],
+        "artifacts" : [
+
+        ],
+        "citations" : [
+
+        ],
+        "createdAt" : "2026-07-28T18:32:16Z",
+        "id" : "03A06179-671B-46DD-B015-3911FECEF136",
+        "isStreaming" : false,
+        "role" : "user",
+        "sequence" : 1,
+        "text" : "Design a turbocharger compressor wheel with 11 main and 11 splitter blades, a 54 mm exducer diameter, and 30 degrees of backsweep at the tip."
+      },
+      {
+        "activities" : [
+
+        ],
+        "artifacts" : [
+
+        ],
+        "citations" : [
+
+        ],
+        "createdAt" : "2026-07-28T18:32:16Z",
+        "id" : "AA9EA364-FEB1-43B5-B810-0A9C0460EB4B",
+        "isStreaming" : false,
+        "role" : "assistant",
+        "sequence" : 3,
+        "text" : "The integrated assistant could not complete this turn."
+      },
+      {
+        "activities" : [
+
+        ],
+        "artifacts" : [
+
+        ],
+        "citations" : [
+
+        ],
+        "createdAt" : "2026-07-28T18:32:16Z",
+        "id" : "FDFB0D83-60A2-4F39-9DC6-A308ED64E229",
+        "isStreaming" : false,
+        "role" : "status",
+        "sequence" : 2,
+        "text" : "intake_recorded"
+      }
+    ],
+    "resultTruth" : "none",
+    "searchPermission" : {
+      "allowed" : false,
+      "state" : "off"
+    },
+    "sequence" : 2
+  },
+  "createdAt" : "2026-07-28T18:32:06Z",
+  "designName" : "Untitled Design",
+  "designSummary" : "",
+  "draftBrief" : "",
+  "forge" : {
+    "isExpanded" : false,
+    "startingPoint" : "general"
+  },
+  "history" : {
+    "selection" : {
+      "kind" : "overview"
+    }
+  },
+  "mode" : "autopilot",
+  "modeChoice" : {
+    "mode" : "autopilot",
+    "state" : "complete"
+  },
+  "panes" : {
+    "inspectorVisible" : true,
+    "inspectorWidth" : 340,
+    "sidebarVisible" : true,
+    "sidebarWidth" : 240
+  },
+  "resultReveal" : {
+    "contextChanged" : false,
+    "inspectorDismissed" : false,
+    "revealed" : false
+  },
+  "schemaVersion" : 3,
+  "selection" : {
+    "kind" : "design"
+  },
+  "textScale" : 1,
+  "updatedAt" : "2026-07-28T18:32:34Z",
+  "versions" : [
+
+  ],
+  "workspaceID" : "DA6E2209-D231-4DDE-958B-191D2AFD7C0D"
+}

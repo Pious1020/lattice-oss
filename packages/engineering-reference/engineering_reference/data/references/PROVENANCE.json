@@ -1,0 +1,57 @@
+{
+  "sources": [
+    {
+      "license_basis": "us_government_work_public_domain",
+      "license_note": "National Bureau of Standards Handbook, a US government work under 17 U.S.C. 105; not Standard Reference Data under the SRD Act, and therefore not NIST-copyrightable.",
+      "page_locator": "PDF pages 42-43 of the Part I volume; Table 2.8 (UNC) and Table 2.9 (UNF)",
+      "publisher": "National Bureau of Standards (predecessor to NIST)",
+      "retrieved_utc": "2026-07-28",
+      "sha256": "fedabc4380ca7808d820d72250e069d133345047cbe3b0d1c9d7a67829639409",
+      "source_designation": "NBS Handbook H28 (1957), Part I, Tables 2.8 and 2.9",
+      "source_id": "h28-1957-partI-tables-2.8-2.9",
+      "title": "Screw-Thread Standards for Federal Services, 1957. Handbook H28 (1957), Part I",
+      "upstream_url": "https://archive.org/download/screwthreadstand2811unit/screwthreadstand2811unit.pdf",
+      "vendored_file": "H28-1957-PartI-table2.8-2.9-basic-dimensions.pdf"
+    },
+    {
+      "license_basis": "us_government_work_public_domain",
+      "license_note": "National Bureau of Standards Handbook, a US government work under 17 U.S.C. 105; not Standard Reference Data under the SRD Act, and therefore not NIST-copyrightable.",
+      "page_locator": "PDF pages 59-61 of the Part I volume; Table 2.21, classes 1A/2A/3A/1B/2B/3B",
+      "publisher": "National Bureau of Standards (predecessor to NIST)",
+      "retrieved_utc": "2026-07-28",
+      "sha256": "10bdc43ef971c2f6f237753c9a15d867c995827c4af3b2aed953e9ccc36290c1",
+      "source_designation": "NBS Handbook H28 (1957), Part I, Table 2.21",
+      "source_id": "h28-1957-partI-table-2.21",
+      "title": "Screw-Thread Standards for Federal Services, 1957. Handbook H28 (1957), Part I",
+      "upstream_url": "https://archive.org/download/screwthreadstand2811unit/screwthreadstand2811unit.pdf",
+      "vendored_file": "H28-1957-PartI-table2.21-limits-of-size-excerpt.pdf"
+    },
+    {
+      "license_basis": "us_government_work_public_domain",
+      "license_note": "National Bureau of Standards Handbook, a US government work under 17 U.S.C. 105; not Standard Reference Data under the SRD Act, and therefore not NIST-copyrightable.",
+      "page_locator": "PDF pages 221-222 of the Part I volume; Appendix A3, Table A3.1",
+      "publisher": "National Bureau of Standards (predecessor to NIST)",
+      "retrieved_utc": "2026-07-28",
+      "sha256": "d7acddeab0171f9cf4e858f7719876c566b7eb642e9fb40568bc261f169ea693",
+      "source_designation": "NBS Handbook H28 (1957), Part I, Appendix A3",
+      "source_id": "h28-1957-partI-appendixA3",
+      "title": "Screw-Thread Standards for Federal Services, 1957. Handbook H28 (1957), Part I",
+      "upstream_url": "https://archive.org/download/screwthreadstand2811unit/screwthreadstand2811unit.pdf",
+      "vendored_file": "H28-1957-PartI-appendixA3-tap-drill-sizes-excerpt.pdf"
+    },
+    {
+      "license_basis": "us_government_work_public_domain",
+      "license_note": "National Bureau of Standards Handbook, a US government work under 17 U.S.C. 105; not Standard Reference Data under the SRD Act, and therefore not NIST-copyrightable.",
+      "page_locator": "PDF pages 70-72 of the Part III volume; Tables 14.1 and 14.2, ISO metric threads",
+      "publisher": "National Bureau of Standards (predecessor to NIST)",
+      "retrieved_utc": "2026-07-28",
+      "sha256": "25531f1c1caf857e077d2e883cd9c40ef2ebfaeade88871346fb2c4b36a01b89",
+      "source_designation": "NBS Handbook H28 (1957), Part III, Tables 14.1 and 14.2",
+      "source_id": "h28-1957-partIII-tables-14.1-14.2",
+      "title": "Screw-Thread Standards for Federal Services, 1957. Handbook H28 (1957), Part III",
+      "upstream_url": "https://archive.org/download/DTIC_ADA279121/DTIC_ADA279121.pdf",
+      "vendored_file": "H28-1957-PartIII-tables14.1-14.2-iso-metric-excerpt.pdf"
+    }
+  ],
+  "verification_policy": "sha256 pins verified during deterministic corpus build"
+}

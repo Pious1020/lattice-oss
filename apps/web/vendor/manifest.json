@@ -1,0 +1,12 @@
+{
+  "three": {
+    "version": "0.128.0",
+    "license": "MIT",
+    "source": "https://github.com/mrdoob/three.js/tree/r128",
+    "files": {
+      "three-r128.min.js": "sha384-088dc42c1554cfd5d03bef7bc7a9f03033e8b0f4795efb315b6b9aecdd577b281e875231b60aad0a419f418f5659d1ee",
+      "STLLoader-r128.js": "sha384-405f0498fea9c8d13e8bb5a6725b730b875dcc554a0f17e7e560f9817c8a4d2138482c34476e5323eab42d49677fbb6a",
+      "OrbitControls-r128.js": "sha384-c1a819848160638843fbb6b08d08d1e1ed84dbde32e89d874a777c79335cd7966e6d3790795459c21409f96ea19c1b1f"
+    }
+  }
+}

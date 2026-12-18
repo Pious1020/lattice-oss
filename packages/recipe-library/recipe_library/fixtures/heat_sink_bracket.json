@@ -1,0 +1,25 @@
+{
+  "recipe_id": "fixture.heat_sink_bracket",
+  "name": "Parametric Heat-Sink Bracket",
+  "description": "Ventilated base frame with collision-safe mounting ears and rows, boolean-overlapped locating rails, base-safe retention lips, and style-aware thickness that preserves canonical hardware recesses plus a 0.4 mm pilot throat.",
+  "category": "fixtures/cooling",
+  "module": "heat_sink_bracket",
+  "function": "build_heat_sink_bracket",
+  "parameters": {
+    "sink_width": {"type": "number", "default": 40.0, "minimum": 8.0, "maximum": 500.0, "unit": "mm"},
+    "sink_depth": {"type": "number", "default": 40.0, "minimum": 8.0, "maximum": 500.0, "unit": "mm"},
+    "sink_height": {"type": "number", "default": 15.0, "minimum": 3.0, "maximum": 300.0, "unit": "mm"},
+    "fit_clearance": {"type": "number", "default": 0.5, "minimum": 0.1, "maximum": 5.0, "unit": "mm"},
+    "wall_thickness": {"type": "number", "default": 2.4, "minimum": 1.0, "maximum": 20.0, "unit": "mm"},
+    "base_thickness": {"type": "number", "default": 2.4, "minimum": 1.0, "maximum": 20.0, "unit": "mm"},
+    "bracket_height": {"type": ["number", "null"], "default": null, "minimum": 1.0, "maximum": 300.0, "unit": "mm"},
+    "retention_lip": {"type": "number", "default": 1.2, "minimum": 0.0, "maximum": 100.0, "unit": "mm"},
+    "ear_extension": {"type": "number", "default": 9.0, "minimum": 6.0, "maximum": 50.0, "unit": "mm"},
+    "mounting_spacing_y": {"type": ["number", "null"], "default": null, "minimum": 0.0, "maximum": 500.0, "unit": "mm"},
+    "screw_type": {"type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+    "hole_style": {"type": "string", "default": "clearance", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+  },
+  "features": ["ventilated_center", "retention_rails", "retention_lips", "standardized_mounting_holes"],
+  "feature_tags": ["mounting_face", "retention_interface"],
+  "tags": ["heat-sink", "cooling", "bracket", "parametric"]
+}

@@ -1,0 +1,50 @@
+{
+  "facts": {
+    "solid_count": 1,
+    "is_valid": true,
+    "volume_mm3": 6100.0,
+    "bbox_mm": {
+      "min": [-18.0, -18.0, 0.0],
+      "max": [18.0, 18.0, 4.0]
+    },
+    "hole_probes": [
+      {"id": "ifc-plate-holes-0", "clear": true, "has_wall": true},
+      {"id": "ifc-plate-holes-1", "clear": true, "has_wall": true},
+      {"id": "ifc-plate-holes-2", "clear": true, "has_wall": true},
+      {"id": "ifc-plate-holes-3", "clear": true, "has_wall": true}
+    ],
+    "exports": {
+      "step": "p.step",
+      "stl": "p.stl"
+    }
+  },
+  "spec": {
+    "type": "part_spec",
+    "id": "spec-plate",
+    "component": "cmp-plate",
+    "description": "plate",
+    "must_satisfy_interfaces": ["ifc-plate-holes"],
+    "parameters": {
+      "thickness_mm": 4.0
+    },
+    "process": "FDM"
+  },
+  "interfaces": {
+    "ifc-plate-holes": {
+      "type": "interface",
+      "id": "ifc-plate-holes",
+      "component": "cmp-plate",
+      "kind": "hole_pattern",
+      "frame": "frm-plate",
+      "stable_key": "plate/holes",
+      "spec": {
+        "hole_dia_mm": 2.9,
+        "nx": 2,
+        "ny": 2,
+        "dx_mm": 30.0,
+        "dy_mm": 30.0
+      }
+    }
+  },
+  "expect_hard_fail_checks": ["chk-edge-distance"]
+}

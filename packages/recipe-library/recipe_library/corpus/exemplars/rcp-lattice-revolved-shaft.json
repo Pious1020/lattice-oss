@@ -1,0 +1,52 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "camshaft",
+    "crankshaft",
+    "cylindrical",
+    "journal",
+    "pin",
+    "profile",
+    "revolved",
+    "shaft",
+    "stepped",
+    "taper",
+    "turned"
+  ],
+  "compatibility": {
+    "features": [
+      "camshaft",
+      "crankshaft",
+      "cylindrical",
+      "journal",
+      "pin",
+      "profile",
+      "revolved",
+      "shaft",
+      "stepped",
+      "taper",
+      "turned"
+    ],
+    "interface_kinds": [],
+    "part_family": "shaft",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Revolved Stepped Shaft Profile",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "05f96f9f8e0507d6fadd9eefd8ac7aa3cc8c6268b97b49ddef673b8ae29d7d89",
+  "parameters": [],
+  "raw_path": "lattice-authored/rcp-lattice-revolved-shaft.py",
+  "raw_sha256": "05f96f9f8e0507d6fadd9eefd8ac7aa3cc8c6268b97b49ddef673b8ae29d7d89",
+  "recipe_id": "rcp-lattice-revolved-shaft",
+  "retrieval_date": "2026-08-06",
+  "source_name": "lattice-rich",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "n/a",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

@@ -1,0 +1,72 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "cadquery_core_example",
+    "subtractive",
+    "vase"
+  ],
+  "compatibility": {
+    "features": [
+      "cadquery_core_example",
+      "vase"
+    ],
+    "interface_kinds": [],
+    "part_family": "vase",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Ex022 Revolution",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "e130cf59a1ee15f747f812156df8965455187cf519fb6e2d20f9488f3c15c3ae",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 1,
+    "marker": "import cadquery as cq",
+    "numeric_literals_seen": 3,
+    "top_level_assignments_seen": 4
+  },
+  "parameters": [
+    {
+      "default": 50.0,
+      "key": "height_mm",
+      "kind": "number",
+      "maximum": 300.0,
+      "minimum": 5.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 20.0,
+      "key": "inner_diameter_mm",
+      "kind": "number",
+      "maximum": 200.0,
+      "minimum": 2.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 2.0,
+      "key": "wall_mm",
+      "kind": "number",
+      "maximum": 12.0,
+      "minimum": 0.8,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/Ex022_Revolution.py",
+  "raw_sha256": "aa444da5b898ce99a45244c41f34ea51eaf9afdad1b5065081d9abfde7fb693e",
+  "recipe_id": "rcp-cadquery-core-vase-ex022",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cadquery-core",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "3e34909cee8e595b4ff69b5350a0f90f9e6466c4",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

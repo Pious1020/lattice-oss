@@ -1,0 +1,312 @@
+{
+  "accepted_candidate": "initial-composition",
+  "artifacts": {
+    "body-alpha-solid": {
+      "kind": "canonical-solid-record",
+      "media_type": "application/vnd.lattice.canonical-solid+json",
+      "payload": {
+        "body_id": "body-alpha",
+        "canonical_units": "mm",
+        "dimensions": {
+          "height": 8.0,
+          "length": 40.0,
+          "width": 20.0
+        },
+        "features": [
+          "base-prism",
+          "through-opening"
+        ],
+        "topology_identity": "body-alpha-topology-v1"
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    },
+    "body-beta-solid": {
+      "kind": "canonical-solid-record",
+      "media_type": "application/vnd.lattice.canonical-solid+json",
+      "payload": {
+        "body_id": "body-beta",
+        "canonical_units": "mm",
+        "dimensions": {
+          "height": 6.0,
+          "length": 24.0,
+          "width": 12.0
+        },
+        "features": [
+          "base-prism",
+          "datum-bore"
+        ],
+        "topology_identity": "body-beta-topology-v1"
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    },
+    "mass-rollup-report": {
+      "kind": "calculation-report",
+      "media_type": "application/json",
+      "payload": {
+        "canonical_units": {
+          "density": "kg/m^3",
+          "mass": "kg",
+          "volume": "mm^3"
+        },
+        "formula": "mass_kg = volume_mm3 * 1e-9 * density_kg_m3",
+        "inputs": {
+          "body-alpha-volume": 6240.0,
+          "body-beta-volume": 1696.0,
+          "density": 2700.0
+        },
+        "outputs": {
+          "body-alpha-mass": 0.016848,
+          "body-beta-mass": 0.0045792,
+          "total-mass": 0.0214272
+        }
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    }
+  },
+  "candidates": [
+    {
+      "accept": true,
+      "accepted_at": "2026-07-26T14:05:00Z",
+      "candidate_id": "initial-composition",
+      "evidence_records": [
+        {
+          "evidence_type": "topology-inspection",
+          "human_reviewed": false,
+          "input_artifact_ids": [
+            "body-alpha-solid",
+            "body-beta-solid"
+          ],
+          "limitations": [],
+          "method": "canonical body identity and count inspection",
+          "output_artifact_ids": [
+            "body-alpha-solid",
+            "body-beta-solid"
+          ],
+          "payload": {
+            "actual_body_ids": [
+              "body-alpha",
+              "body-beta"
+            ],
+            "expected_body_count": 2,
+            "status": "pass"
+          },
+          "producer": "provider-free-topology-fixture",
+          "record_id": "body-count-evidence",
+          "requirement_ids": [
+            "REQ-BODY-COUNT-001"
+          ],
+          "status": "pass",
+          "timestamp": "2026-07-26T14:03:00Z",
+          "tool": "canonical-topology-inspector",
+          "tool_version": "1.0.0",
+          "units": null
+        },
+        {
+          "evidence_type": "calculation",
+          "human_reviewed": false,
+          "input_artifact_ids": [
+            "body-alpha-solid",
+            "body-beta-solid"
+          ],
+          "limitations": [
+            "Uses declared nominal density; no supplier lot certification is represented."
+          ],
+          "method": "pure deterministic mass rollup",
+          "output_artifact_ids": [
+            "mass-rollup-report"
+          ],
+          "payload": {
+            "maximum_mass_kg": 0.025,
+            "measured_mass_kg": 0.0214272,
+            "status": "pass"
+          },
+          "producer": "provider-free-calculation-fixture",
+          "record_id": "mass-rollup-evidence",
+          "requirement_ids": [
+            "REQ-MASS-001"
+          ],
+          "status": "pass",
+          "timestamp": "2026-07-26T14:04:00Z",
+          "tool": "pure-calculation-runner",
+          "tool_version": "1.0.0",
+          "units": "kg"
+        }
+      ],
+      "files": {
+        "source/calculations/mass_properties.py": "\"\"\"Pure mass calculations in documented canonical units.\"\"\"\n\nCUBIC_METRES_PER_CUBIC_MILLIMETRE = 1e-9\n\n\ndef mass_kg(volume_mm3: float, density_kg_m3: float) -> float:\n    \"\"\"Return mass without hidden state or repeated conversion drift.\"\"\"\n    return volume_mm3 * CUBIC_METRES_PER_CUBIC_MILLIMETRE * density_kg_m3\n\n\ndef total_mass_kg(component_masses_kg: tuple[float, ...]) -> float:\n    \"\"\"Roll up independently calculated component masses.\"\"\"\n    return sum(component_masses_kg)\n",
+        "source/calculations/section_properties.py": "\"\"\"Pure rectangular section-property calculations in millimetres.\"\"\"\n\n\ndef rectangle_area_mm2(width_mm: float, height_mm: float) -> float:\n    \"\"\"Return rectangular area in square millimetres.\"\"\"\n    return width_mm * height_mm\n\n\ndef rectangle_second_moment_mm4(width_mm: float, height_mm: float) -> float:\n    \"\"\"Return centroidal second moment about the width axis.\"\"\"\n    return width_mm * height_mm**3 / 12.0\n",
+        "source/parts/body_alpha.py": "\"\"\"Independent parameter bindings for the first named body.\"\"\"\n\nBODY_ID = \"body-alpha\"\nPARAMETERS_MM = {\"length\": 40.0, \"width\": 20.0, \"height\": 8.0}\nFEATURE_IDENTITIES = (\"base-prism\", \"through-opening\")\n",
+        "source/parts/body_beta.py": "\"\"\"Independent parameter bindings for the second named body.\"\"\"\n\nBODY_ID = \"body-beta\"\nPARAMETERS_MM = {\"length\": 24.0, \"width\": 12.0, \"height\": 6.0}\nFEATURE_IDENTITIES = (\"base-prism\", \"datum-bore\")\n",
+        "source/tests/test_invariants.py": "\"\"\"Provider-free preservation assertions for the generated composition.\"\"\"\n\nEXPECTED_BODY_IDS = (\"body-alpha\", \"body-beta\")\nMAXIMUM_TOTAL_MASS_KG = 0.025\n\n\ndef body_identity_invariant(actual_ids: tuple[str, ...]) -> bool:\n    return actual_ids == EXPECTED_BODY_IDS\n\n\ndef mass_invariant(actual_mass_kg: float) -> bool:\n    return actual_mass_kg <= MAXIMUM_TOTAL_MASS_KG\n",
+        "source/workspace/build_plan.py": "\"\"\"Declarative dependency plan; execution is owned by the governed runtime.\"\"\"\n\nBUILD_ORDER = (\n    \"calculate-body-alpha\",\n    \"calculate-body-beta\",\n    \"build-body-alpha\",\n    \"build-body-beta\",\n    \"roll-up-mass\",\n)\nINDEPENDENT_NODES = ((\"build-body-alpha\", \"build-body-beta\"),)\n"
+      },
+      "metadata": {
+        "artifact_ids": [
+          "body-alpha-solid",
+          "body-beta-solid",
+          "mass-rollup-report"
+        ],
+        "artifacts": "pass",
+        "compile": "pass",
+        "diagnostics": [],
+        "evidence": "pass",
+        "execution": "pass",
+        "model_identity": "cerebras/gpt-oss-120b",
+        "preserve_requirements": [],
+        "prompt_identity": "initial-implementation",
+        "prompt_version": "1.0.0",
+        "purpose": "create independent body modules and pure calculation records",
+        "requirements_expected_to_change": [
+          "REQ-BODY-COUNT-001",
+          "REQ-MASS-001"
+        ],
+        "source_policy": "pass",
+        "tests": "pass",
+        "timestamp": "2026-07-26T14:02:00Z"
+      }
+    }
+  ],
+  "checkpoints": [],
+  "demonstrated_capabilities": [
+    "deterministic-export",
+    "multi-module-source",
+    "multiple-named-bodies",
+    "pure-calculations"
+  ],
+  "description": "Two independently regenerable bodies with pure section and mass calculations.",
+  "expected": {
+    "accepted_source_content_hash": "1909662ced043c2374863e81453bcb4587c5835d4f718f9c87ebd236fea3df3b",
+    "accepted_source_revision": "revision-73d0d25cb428950ecb33f154",
+    "checkpoint_ids": {},
+    "export_sha256": "5f4f3239b2359a9107d9308832cc55bcf5ee4a27722fdc18ab50517f4e6319c1",
+    "failed_source_revisions": [],
+    "important_artifact_hashes": {
+      "body-alpha-solid": "e830a005fb41c0812defba6f6fd7194c010c5d9bb69314b7e5070aaca66a4318",
+      "body-beta-solid": "c869c5f2b45b169184d28758972708e6833231d61de512b513f8e6f940be3d65",
+      "mass-rollup-report": "2e12ba23ae2f0c504f5b9d523a13de37e8e7b71edc948be67f2922c32f83cac0"
+    },
+    "root_content_hash": "bbee99bec31a203fe0584f2fdc126ea5352c158f8a5b684888cec251213406ef"
+  },
+  "sample_id": "multi-body-calculations",
+  "schema": "lattice.generated-engineering-sample/v1",
+  "workspace": {
+    "created_at": "2026-07-26T14:00:00Z",
+    "design_state": {
+      "bodies": [
+        {
+          "id": "body-alpha",
+          "module": "source/parts/body_alpha.py",
+          "parameters": [
+            "alpha-length",
+            "alpha-width",
+            "alpha-height"
+          ]
+        },
+        {
+          "id": "body-beta",
+          "module": "source/parts/body_beta.py",
+          "parameters": [
+            "beta-length",
+            "beta-width",
+            "beta-height"
+          ]
+        }
+      ],
+      "calculations": [
+        {
+          "id": "section-properties",
+          "module": "source/calculations/section_properties.py",
+          "pure": true
+        },
+        {
+          "id": "mass-properties",
+          "module": "source/calculations/mass_properties.py",
+          "pure": true
+        }
+      ],
+      "parameters": [
+        {
+          "id": "alpha-length",
+          "maximum": 80.0,
+          "minimum": 10.0,
+          "unit": "mm",
+          "value": 40.0
+        },
+        {
+          "id": "alpha-width",
+          "maximum": 50.0,
+          "minimum": 10.0,
+          "unit": "mm",
+          "value": 20.0
+        },
+        {
+          "id": "alpha-height",
+          "maximum": 20.0,
+          "minimum": 2.0,
+          "unit": "mm",
+          "value": 8.0
+        },
+        {
+          "id": "beta-length",
+          "maximum": 50.0,
+          "minimum": 8.0,
+          "unit": "mm",
+          "value": 24.0
+        },
+        {
+          "id": "beta-width",
+          "maximum": 30.0,
+          "minimum": 4.0,
+          "unit": "mm",
+          "value": 12.0
+        },
+        {
+          "id": "beta-height",
+          "maximum": 16.0,
+          "minimum": 2.0,
+          "unit": "mm",
+          "value": 6.0
+        },
+        {
+          "id": "material-density",
+          "source": "sample declared nominal",
+          "unit": "kg/m^3",
+          "value": 2700.0
+        }
+      ],
+      "requirements": [
+        {
+          "id": "REQ-BODY-COUNT-001",
+          "statement": "The composition shall contain exactly two independently identified bodies.",
+          "verification_method": "inspection"
+        },
+        {
+          "id": "REQ-MASS-001",
+          "statement": "Nominal calculated total mass shall not exceed 0.025 kg.",
+          "unit": "kg",
+          "verification_method": "calculation"
+        }
+      ],
+      "revision": "design-multi-body-001",
+      "schema": "lattice.sample-design-state/v1"
+    },
+    "model_routes": {
+      "engineering_author": {
+        "model": "gpt-oss-120b",
+        "provider": "cerebras",
+        "route_version": "1.0.0"
+      }
+    },
+    "project_id": "project-multi-body-composition",
+    "prompt_versions": {
+      "initial-implementation": "1.0.0"
+    },
+    "toolchain": {
+      "artifact_canonicalization": "json-v1",
+      "cad_sdk": "safe-compositional-sdk-v1",
+      "python": "3.12",
+      "revision": "sample-toolchain-001"
+    },
+    "workspace_id": "workspace-sample-multi-body"
+  }
+}

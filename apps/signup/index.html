@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; font-src 'self'">
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Request early access to Lattice's experimental bounded CAD templates and recorded software checks.">
+  <title>Lattice — Early Access</title>
+  <link rel="icon" type="image/png" sizes="128x128" href="favicon.png">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="signup-contract.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#signup">Skip to signup</a>
+
+  <div class="page-frame">
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Lattice home">
+        <span class="brand-mark" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+        </span>
+        <span>LATTICE</span>
+      </a>
+
+      <div class="header-status" aria-label="Release status">
+        <span class="status-light" aria-hidden="true"></span>
+        EARLY ACCESS / 2026
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <aside class="hero-index" aria-label="Product sequence">
+          <p>BUILD SEQUENCE</p>
+          <ol>
+            <li><span>01</span>DESCRIBE</li>
+            <li><span>02</span>BUILD</li>
+            <li><span>03</span>PROVE</li>
+          </ol>
+        </aside>
+
+        <div class="hero-main">
+          <div class="hero-kicker">
+            <span>MECHANICAL DESIGN SYSTEM</span>
+            <span>ACCESS_001</span>
+          </div>
+
+          <h1 id="hero-title">
+            DESCRIBE A SUPPORTED TEMPLATE.
+            <span>REQUEST CAD WITH RECORDED SOFTWARE CHECKS.</span>
+          </h1>
+
+          <div class="hero-lower">
+            <p class="hero-copy">
+              Supported templates can produce editable CAD with deterministic
+              checks. General briefs may remain advisory, partial, unsupported,
+              or error outcomes.
+            </p>
+
+            <div class="signup-block" id="signup">
+              <p class="signup-label">REQUEST EARLY ACCESS</p>
+              <form
+                class="signup-form"
+                novalidate
+                data-endpoint=""
+              >
+                <div class="form-trap" aria-hidden="true">
+                  <label for="company-website">Company website</label>
+                  <input
+                    id="company-website"
+                    name="website"
+                    type="text"
+                    tabindex="-1"
+                    autocomplete="off"
+                  >
+                </div>
+                <label class="sr-only" for="email">Work email address</label>
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  inputmode="email"
+                  autocomplete="email"
+                  placeholder="YOU@EXAMPLE.COM"
+                  aria-describedby="form-status"
+                  required
+                >
+                <button type="submit">
+                  <span class="button-label">JOIN THE LIST</span>
+                  <span class="button-arrow" aria-hidden="true">↗</span>
+                </button>
+              </form>
+              <div class="form-meta" tabindex="-1">
+                <p id="form-status" class="form-status" aria-live="polite" tabindex="-1"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="signal-strip" aria-label="How Lattice works">
+        <div>
+          <span>01 / INPUT</span>
+          <strong>PLAIN ENGLISH + DIMENSIONS</strong>
+        </div>
+        <div>
+          <span>02 / PROCESS</span>
+          <strong>PLAN + GENERATE + CHECK</strong>
+        </div>
+        <div>
+          <span>03 / OUTPUT</span>
+          <strong>WHEN AVAILABLE: STEP/STL + CHECK REPORT</strong>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 LATTICE</p>
+      <p>BRIEF → GEOMETRY → EVIDENCE</p>
+      <p>STATUS: PRE-LAUNCH</p>
+    </footer>
+  </div>
+</body>
+</html>

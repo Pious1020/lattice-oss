@@ -1,0 +1,20 @@
+{
+  "commit": "72cecc0f8950507e6cf4d150b0413ca4c7561d6d",
+  "files": {
+    "examples/cast_bearing_unit.py": "aeb7984dc7913b31824182cedf8c8da6d6fba04a29de909199b732eacf3e846e",
+    "examples/din_rail.py": "9b85dc5ecd7295f7a0c24d88dc9d78b128b2daccd8d24ad68e793f578b711b7a",
+    "examples/heat_exchanger.py": "a4d67aa7734aade93e8b420027b183f249b012cc0f162f556fffdfb00244b98f",
+    "examples/key_cap.py": "b3e60ac27fbd3ce647abfd6a884712b469092912a6687aa937718ccf49d1ffa8",
+    "examples/lego.py": "c031d60e2088c434ccf9f2a550f9402345985e425e08883f679624a35fc09b26",
+    "examples/maker_coin.py": "bfa335dd12e90672b62e9fc160d181eb7dad56810edd631aef3b92d6e5390682",
+    "examples/pegboard_j_hook.py": "148c9b788315cdb520a211f5b995106a6a6c43cc02a6aa7705272ef4cfc42982",
+    "examples/pillow_block.py": "c1435eb6963c57fb6ef1a7188da98047eb35508e86e6d8aefcfabfc77af68dec",
+    "examples/toy_truck.py": "19ad031294926ac3b1a0aa99a4a817ef1f38e327ba5e2e61333bf3674dd29f7f",
+    "examples/vase.py": "5d7b59db01f4e6edd76fe9d823e670864549b1be2c3c279a0324fac91eccced5"
+  },
+  "license_file": "LICENSE",
+  "license_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+  "license_spdx": "Apache-2.0",
+  "retrieval_date": "2026-07-14",
+  "upstream_url": "https://github.com/gumyr/build123d"
+}

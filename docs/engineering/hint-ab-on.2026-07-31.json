@@ -1,0 +1,76 @@
+{
+  "schema_version": "lattice.assembly-bench/1",
+  "requests_measured": 2,
+  "requests_not_attempted": 0,
+  "parts_total": 11,
+  "parts_published": 5,
+  "parts_geometry_verified": 7,
+  "assemblies_interference_verified": 1,
+  "published_rate": 0.455,
+  "geometry_rate": 0.636,
+  "by_domain": {
+    "enclosure": {
+      "parts": 6,
+      "published": 1,
+      "geometry": 2
+    },
+    "turbomachinery": {
+      "parts": 5,
+      "published": 4,
+      "geometry": 5
+    }
+  },
+  "total_cost_usd": 0.1141,
+  "results": [
+    {
+      "name": "enclosure",
+      "domain": "enclosure",
+      "status": "measured",
+      "part_nodes": 6,
+      "parts_published": 1,
+      "parts_geometry_verified": 2,
+      "assembly_verification": "not_attempted",
+      "total_cost_usd": 0.0219,
+      "seconds": 580.7,
+      "refusals": [
+        {
+          "part": "Removable Lid",
+          "detail": "generated-CAD execution failed with VerificationContractError: artifact technical viewport capture failed"
+        },
+        {
+          "part": "Front Panel",
+          "detail": "generated-CAD execution failed with VerificationContractError: artifact technical viewport capture failed"
+        },
+        {
+          "part": "Rear Panel",
+          "detail": "generated-CAD execution failed with VerificationContractError: artifact technical viewport capture failed"
+        },
+        {
+          "part": "M3 Press-In Clinch Nut",
+          "detail": "generated part did not pass deterministic generation checks: generated-CAD deterministic repair attempts exhausted after 3 repairable candidates; latest score=(1, 0.0)"
+        },
+        {
+          "part": "M3 Machine Screw",
+          "detail": "generated CAD did not pass visual verification: feature:requested-01-boss:fail"
+        }
+      ]
+    },
+    {
+      "name": "turbine",
+      "domain": "turbomachinery",
+      "status": "measured",
+      "part_nodes": 5,
+      "parts_published": 4,
+      "parts_geometry_verified": 5,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.0922,
+      "seconds": 385.2,
+      "refusals": [
+        {
+          "part": "Turbine Drive Shaft",
+          "detail": "generated CAD did not pass visual verification: feature:whole_artifact:fail"
+        }
+      ]
+    }
+  ]
+}

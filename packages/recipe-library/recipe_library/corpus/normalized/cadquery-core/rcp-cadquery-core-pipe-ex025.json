@@ -1,0 +1,72 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "cadquery_core_example",
+    "pipe",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "cadquery_core_example",
+      "pipe"
+    ],
+    "interface_kinds": [],
+    "part_family": "pipe",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Ex025 Swept Helix",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "3a526661dab220b127e565fd90ccd8baeb8ccf4413bcb38d702d75dfc25f44fa",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 1,
+    "marker": "import cadquery as cq",
+    "numeric_literals_seen": 12,
+    "top_level_assignments_seen": 6
+  },
+  "parameters": [
+    {
+      "default": 62.0,
+      "key": "height_mm",
+      "kind": "number",
+      "maximum": 300.0,
+      "minimum": 5.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 24.8,
+      "key": "inner_diameter_mm",
+      "kind": "number",
+      "maximum": 200.0,
+      "minimum": 2.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 2.0,
+      "key": "wall_mm",
+      "kind": "number",
+      "maximum": 12.0,
+      "minimum": 0.8,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/Ex025_Swept_Helix.py",
+  "raw_sha256": "eff4f036026e9e43106d8323aa7a96143ca96f0bc3b8da7d58d31c780593cd7b",
+  "recipe_id": "rcp-cadquery-core-pipe-ex025",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cadquery-core",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "3e34909cee8e595b4ff69b5350a0f90f9e6466c4",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

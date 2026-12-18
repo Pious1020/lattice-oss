@@ -1,0 +1,19 @@
+[project]
+name = "lattice-bom"
+version = "0.1.0"
+license = "Apache-2.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["lattice-design-state"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["bom"]
+
+[tool.uv.sources]
+lattice-design-state = { workspace = true }
+
+[tool.lattice.package]
+publish = false

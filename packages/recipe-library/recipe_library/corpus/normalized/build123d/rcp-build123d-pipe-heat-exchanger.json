@@ -1,0 +1,72 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "build123d_example",
+    "pipe",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "build123d_example",
+      "pipe"
+    ],
+    "interface_kinds": [],
+    "part_family": "pipe",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "build123d heat exchanger translation",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "7ab209ea47f715472a7b26f543d87d8111870f59b75720d3988a3143c214e972",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 0,
+    "marker": "build123d",
+    "numeric_literals_seen": 27,
+    "top_level_assignments_seen": 10
+  },
+  "parameters": [
+    {
+      "default": 58.0,
+      "key": "height_mm",
+      "kind": "number",
+      "maximum": 300.0,
+      "minimum": 5.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 23.2,
+      "key": "inner_diameter_mm",
+      "kind": "number",
+      "maximum": 200.0,
+      "minimum": 2.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 2.0,
+      "key": "wall_mm",
+      "kind": "number",
+      "maximum": 12.0,
+      "minimum": 0.8,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/heat_exchanger.py",
+  "raw_sha256": "a4d67aa7734aade93e8b420027b183f249b012cc0f162f556fffdfb00244b98f",
+  "recipe_id": "rcp-build123d-pipe-heat-exchanger",
+  "retrieval_date": "2026-07-14",
+  "source_name": "build123d",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "72cecc0f8950507e6cf4d150b0413ca4c7561d6d",
+  "upstream_url": "https://github.com/gumyr/build123d"
+}

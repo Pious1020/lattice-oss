@@ -1,0 +1,47 @@
+name: Native macOS
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: native-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  native-macos:
+    runs-on: macos-26
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.3.app/Contents/Developer
+      RUSTUP_TOOLCHAIN: '1.88.0'
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install exact Rust toolchain
+        run: |
+          rustup toolchain install 1.88.0 --profile minimal --component clippy,rustfmt
+          test "$(rustc --version)" = 'rustc 1.88.0 (6b00bc388 2025-06-23)'
+          test "$(cargo --version)" = 'cargo 1.88.0 (873a06493 2025-05-10)'
+      - name: Select exact Xcode line
+        run: |
+          test "$(xcodebuild -version | head -1)" = 'Xcode 26.3'
+          swiftc --version
+      - name: Run native Rust, Swift, package, and localhost gates
+        shell: zsh {0}
+        env:
+          CARGO_TARGET_DIR: ${{ runner.temp }}/lattice-cargo
+          TMPDIR: ${{ runner.temp }}
+        run: scripts/ci/native/run-native.sh
+      - name: Record hosted-runner AX scope
+        run: >-
+          echo '::notice title=Accessibility not evaluated::Hosted CI has no trusted
+          interactive AX session. This workflow reports no AX result.'

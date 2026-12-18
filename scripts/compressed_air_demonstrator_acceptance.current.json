@@ -1,0 +1,555 @@
+{
+  "criteria": [
+    {
+      "id": "AC-01",
+      "measured": {
+        "acceptance_target_definitions": 48,
+        "acceptance_target_occurrences": 81,
+        "acceptance_target_support_items": 7,
+        "exact_production_assembly_manifest_present": false,
+        "production_bom_assessment_invoked": false,
+        "production_default_definitions": 14,
+        "production_default_occurrences": 19,
+        "retained_component_ids": [
+          "connecting_rod",
+          "crankcase",
+          "crankshaft_throw",
+          "cylinder_liner",
+          "piston",
+          "wrist_pin"
+        ],
+        "retained_partial_unique_step_artifacts": 6
+      },
+      "reason": "the production BOM assessor requires a validated generated-assembly model; no exact 48-line/81-occurrence production assembly artifact exists to submit",
+      "status": "not_attempted",
+      "title": "Complete BOM and artifact closure",
+      "waits_on": [
+        "one exact canonical-prompt production assembly manifest",
+        "48 definitions and 81 occurrence bindings",
+        "production-executor freeze/publication evidence for every occurrence",
+        "supplier-bound S-001 through S-007 support package"
+      ]
+    },
+    {
+      "id": "AC-02",
+      "measured": {
+        "minimum_uncovered_occurrences": 75,
+        "required_occurrences": 81,
+        "results": {
+          "connecting_rod": {
+            "canonical_stl_sha256": "7c8c12166df602c0f62a062b10fea4695679ac3276743e4747dc2f19c716fe06",
+            "canonical_stl_size_bytes": 123684,
+            "containment_backend": "darwin-sandbox",
+            "error": null,
+            "error_type": null,
+            "is_valid": true,
+            "kind": "verified_generated_step_artifact",
+            "solid_count": 1,
+            "status": "ok",
+            "step_sha256": "90245f38ef9f6a25c6a1a7e9be43a48ade2dc50237aacf5a8b1e447db28df5a6",
+            "step_size_bytes": 78469,
+            "stl_mesh": {
+              "format": "binary",
+              "manifold_edge_count": 3708,
+              "maximum_allowed_volume_delta_fraction": 0.001,
+              "triangle_count": 2472,
+              "volume_delta_fraction": 0.00018682478525564337,
+              "volume_mm3": 85759.46202361521,
+              "zero_area_facet_count": 0
+            },
+            "volume_mm3": 85775.48701055616
+          },
+          "crankcase": {
+            "canonical_stl_sha256": "0978b98b12ec642aea7f574c7cd059786f9ee4d7c2ff63a5fb94cc25173a46e6",
+            "canonical_stl_size_bytes": 229484,
+            "containment_backend": "darwin-sandbox",
+            "error": null,
+            "error_type": null,
+            "is_valid": true,
+            "kind": "verified_generated_step_artifact",
+            "solid_count": 1,
+            "status": "ok",
+            "step_sha256": "767ac5b79fb6c7747cb9c6e652cd448f357b158fc9ac04f80f520a39f38ad9ff",
+            "step_size_bytes": 87566,
+            "stl_mesh": {
+              "format": "binary",
+              "manifold_edge_count": 6882,
+              "maximum_allowed_volume_delta_fraction": 0.001,
+              "triangle_count": 4588,
+              "volume_delta_fraction": 4.075720459328913e-05,
+              "volume_mm3": 2123992.583121729,
+              "zero_area_facet_count": 0
+            },
+            "volume_mm3": 2123906.01864959
+          },
+          "crankshaft_throw": {
+            "canonical_stl_sha256": "0e7aa0133d1fc25baa09f49571a770ebfaf9eaa087bee96657932a458819bd17",
+            "canonical_stl_size_bytes": 131884,
+            "containment_backend": "darwin-sandbox",
+            "error": null,
+            "error_type": null,
+            "is_valid": true,
+            "kind": "verified_generated_step_artifact",
+            "solid_count": 1,
+            "status": "ok",
+            "step_sha256": "7921a3a4f8c1a939521e8259c7d440ee4cb47ecb9625d7937b27068c5e0b574c",
+            "step_size_bytes": 77962,
+            "stl_mesh": {
+              "format": "binary",
+              "manifold_edge_count": 3954,
+              "maximum_allowed_volume_delta_fraction": 0.001,
+              "triangle_count": 2636,
+              "volume_delta_fraction": 0.00033833390996565986,
+              "volume_mm3": 260542.45917529505,
+              "zero_area_facet_count": 0
+            },
+            "volume_mm3": 260630.63935856608
+          },
+          "cylinder_liner": {
+            "canonical_stl_sha256": "33a2a8332bf472064d7eb0e523bfceffde934a541e317521f644680650921d29",
+            "canonical_stl_size_bytes": 75684,
+            "containment_backend": "darwin-sandbox",
+            "error": null,
+            "error_type": null,
+            "is_valid": true,
+            "kind": "verified_generated_step_artifact",
+            "solid_count": 1,
+            "status": "ok",
+            "step_sha256": "a2efd90f4dd04431b7fdb32fcc61bfcd920e14f248f169c16b6aaca4ce728413",
+            "step_size_bytes": 14227,
+            "stl_mesh": {
+              "format": "binary",
+              "manifold_edge_count": 2268,
+              "maximum_allowed_volume_delta_fraction": 0.001,
+              "triangle_count": 1512,
+              "volume_delta_fraction": 0.0004143384381530868,
+              "volume_mm3": 218043.22876232953,
+              "zero_area_facet_count": 0
+            },
+            "volume_mm3": 218133.60990156484
+          },
+          "piston": {
+            "canonical_stl_sha256": "78a052056a9c656048d6273e6b6c299573cfa237e32c7856f0dec91fd9eec451",
+            "canonical_stl_size_bytes": 603684,
+            "containment_backend": "darwin-sandbox",
+            "error": null,
+            "error_type": null,
+            "is_valid": true,
+            "kind": "verified_generated_step_artifact",
+            "solid_count": 1,
+            "status": "ok",
+            "step_sha256": "0724c2b8d02f864ec426f6bede1f700f2339a014299c67a9d54aeead79f01a9f",
+            "step_size_bytes": 200735,
+            "stl_mesh": {
+              "format": "binary",
+              "manifold_edge_count": 18108,
+              "maximum_allowed_volume_delta_fraction": 0.001,
+              "triangle_count": 12072,
+              "volume_delta_fraction": 0.00037394033290072425,
+              "volume_mm3": 173891.77247515842,
+              "zero_area_facet_count": 0
+            },
+            "volume_mm3": 173956.82194706766
+          },
+          "wrist_pin": {
+            "canonical_stl_sha256": "3ae70e28f91fe8f9378c0bea1c57c8955f46b9b5bec1b2ea4fa952d9c013a2ed",
+            "canonical_stl_size_bytes": 50484,
+            "containment_backend": "darwin-sandbox",
+            "error": null,
+            "error_type": null,
+            "is_valid": true,
+            "kind": "verified_generated_step_artifact",
+            "solid_count": 1,
+            "status": "ok",
+            "step_sha256": "483b930e0a3ba93d7789383c5ee3fcd43608e5c325b4704d95c1104936b5a97c",
+            "step_size_bytes": 9544,
+            "stl_mesh": {
+              "format": "binary",
+              "manifold_edge_count": 1512,
+              "maximum_allowed_volume_delta_fraction": 0.001,
+              "triangle_count": 1008,
+              "volume_delta_fraction": 0.0004144068634281804,
+              "volume_mm3": 10711.822979763454,
+              "zero_area_facet_count": 0
+            },
+            "volume_mm3": 10716.263873062759
+          }
+        },
+        "retained_unique_artifacts_checked": 6,
+        "retained_unique_artifacts_verified_ok": 6,
+        "verified_component_ids": [
+          "connecting_rod",
+          "crankcase",
+          "crankshaft_throw",
+          "cylinder_liner",
+          "piston",
+          "wrist_pin"
+        ]
+      },
+      "reason": "contained verification covered the retained partial artifact set, not all 81 required engine occurrences",
+      "status": "not_verifiable",
+      "title": "Every part passes contained geometry verification",
+      "waits_on": [
+        "accepted STEP and canonical STL for every missing occurrence",
+        "construction and supplier records bound to the exact run"
+      ]
+    },
+    {
+      "id": "AC-03",
+      "measured": {
+        "crank_throw_mm": 20.0,
+        "fits": [
+          {
+            "check_id": "cylindrical-fit:pin-to-piston-boss",
+            "clearance_mm": 0.02400000000000091,
+            "hole_diameter_mm": 22.0105,
+            "shaft_diameter_mm": 21.9865,
+            "status": "verified_correct"
+          },
+          {
+            "check_id": "cylindrical-fit:pin-to-rod-small-end",
+            "clearance_mm": 0.02400000000000091,
+            "hole_diameter_mm": 22.0105,
+            "shaft_diameter_mm": 21.9865,
+            "status": "verified_correct"
+          },
+          {
+            "check_id": "cylindrical-fit:piston-to-cylinder-bore",
+            "clearance_mm": 0.04049999999999443,
+            "hole_diameter_mm": 86.0175,
+            "shaft_diameter_mm": 85.977,
+            "status": "verified_correct"
+          },
+          {
+            "check_id": "cylindrical-fit:rod-big-end-to-crank-journal",
+            "clearance_mm": 0.029500000000005855,
+            "hole_diameter_mm": 48.0125,
+            "shaft_diameter_mm": 47.983,
+            "status": "verified_correct"
+          }
+        ],
+        "measured_fit_count": 4,
+        "piston_pin_axis_height_mm": 24.0,
+        "remaining_interface_selectors_complete": false,
+        "rod_centres_mm": 149.99999999999983,
+        "stroke_mm": 40.0
+      },
+      "reason": "four retained-core fits and three kinematic dimensions were measured, but the remaining engine interfaces have no produced surfaces/selectors",
+      "status": "not_verifiable",
+      "title": "Kinematic dimensions and declared ISO fits agree",
+      "waits_on": [
+        "artifact-derived selectors/contracts for every remaining interface",
+        "key/keyway side-clearance metrology",
+        "axial-retention metrology"
+      ]
+    },
+    {
+      "id": "AC-04",
+      "measured": {
+        "assembly_sequence_runner_present": false,
+        "insertion_segments_checked": 0,
+        "known_topology_diagnosis": "one-piece annular rod big end cannot pass around the retained twin-web crank",
+        "tool_access_envelopes_checked": 0
+      },
+      "reason": "no production insertion-path and fastener tool-access runner exists; static interference is not assembly-sequence evidence",
+      "status": "not_attempted",
+      "title": "The parts can actually be assembled",
+      "waits_on": [
+        "split connecting-rod or validated built-up crank architecture",
+        "hash-bound continuous insertion-path collision runner",
+        "fastener tool-envelope checker"
+      ]
+    },
+    {
+      "id": "AC-05",
+      "measured": {
+        "accounting_rule": "functional_dof = geometrically verified total_dof - independently free passive bearing-member rotations",
+        "expected_functional_dof": 1,
+        "formula": "M = 3(n - 1) - 2j1 - j2; j2 = 0 for revolute/prismatic lower pairs",
+        "functional_dof": 1,
+        "geometric_total_dof": 2,
+        "grounded_frame_members": [
+          "crankcase",
+          "cylinder_liner"
+        ],
+        "higher_pair_count": 0,
+        "independently_free_passive_rotation_count": 1,
+        "link_count": 5,
+        "lower_pair_count": 5,
+        "passive_dofs": [
+          {
+            "component_id": "wrist_pin",
+            "feature_ref": {
+              "component_id": "wrist_pin",
+              "feature_id": "outer_diameter"
+            },
+            "id": "floating-wrist-pin-spin",
+            "motion_kind": "rotation_about_measured_pin_axis",
+            "rationale": "The fully floating pin may spin inside both measured clearance fits, but that spin changes no crank, rod, or piston generalized coordinate.",
+            "related_interface_ids": [
+              "pin-to-piston-boss",
+              "pin-to-rod-small-end"
+            ]
+          }
+        ],
+        "production_result": {
+          "assertions": {
+            "mobility": {
+              "expected": 2,
+              "formula": "M = 3(n - 1) - 2j1 - j2; j2 = 0 for revolute/prismatic lower pairs",
+              "measured": 2,
+              "motion_model": "planar",
+              "status": "verified_correct"
+            }
+          },
+          "expected_mobility": 2,
+          "formula": "M = 3(n - 1) - 2j1 - j2; j2 = 0 for revolute/prismatic lower pairs",
+          "higher_pair_count": 0,
+          "link_count": 5,
+          "lower_pair_count": 5,
+          "mobility": 2,
+          "reason": null,
+          "status": "verified_correct"
+        }
+      },
+      "reason": "geometric mobility is 2 DOF and the manifest quotients 1 independently free passive rotation(s), leaving exactly 1 functional DOF",
+      "status": "verified_correct",
+      "title": "Mechanism mobility is exactly one functional DOF",
+      "waits_on": []
+    },
+    {
+      "id": "AC-06",
+      "measured": {
+        "cycle_degrees": 720,
+        "deck_margin_mm": -116.99999999999983,
+        "evaluated_sample_count": 145,
+        "included_step_solids": [
+          "piston",
+          "connecting_rod",
+          "crankshaft_throw",
+          "cylinder_liner",
+          "wrist_pin",
+          "crankcase"
+        ],
+        "maximum_closure_residual_mm": 2.842170943040401e-14,
+        "measured_deck_clearance_mm": -115.99999999999983,
+        "measured_stroke_mm": 40.0,
+        "not_included": [
+          "valve train (not present in retained manifest)",
+          "cylinder head and all other non-retained engine parts"
+        ],
+        "required_deck_clearance_mm": 1.0,
+        "sample_interval_degrees": 5,
+        "wrong_pairs": [
+          {
+            "first_collision_angle_degrees": 25,
+            "maximum_intersection_volume_mm3": 5186.268594680689,
+            "pair_id": "rod_shank_vs_cylinder_skirt",
+            "sampled_collision_count": 108
+          },
+          {
+            "first_collision_angle_degrees": 0,
+            "maximum_intersection_volume_mm3": 29293.864034982988,
+            "pair_id": "crankshaft_vs_cylinder_skirt",
+            "sampled_collision_count": 145
+          }
+        ]
+      },
+      "reason": "720-degree production sweep found interference: rod_shank_vs_cylinder_skirt, crankshaft_vs_cylinder_skirt; piston crown crosses the measured cylinder-deck plane",
+      "status": "verified_wrong",
+      "title": "Continuously certified 720-degree sweep has no forbidden interference",
+      "waits_on": [
+        "remove rod-shank/liner-skirt interference",
+        "remove crankshaft/liner-skirt interference",
+        "correct piston-crown/deck datum geometry to at least 1.00 mm clearance",
+        "expand the production sweep to every required obstruction and both valve STEPs"
+      ]
+    },
+    {
+      "id": "AC-07",
+      "measured": {
+        "dual_valve_actual_step_runner_present": false,
+        "effective_exhaust_area_mm2": null,
+        "effective_inlet_area_mm2": null,
+        "retained_cylinder_head_step_count": 0,
+        "retained_exhaust_valve_step_count": 0,
+        "retained_intake_valve_step_count": 0
+      },
+      "reason": "the retained manifest has no valve train or cylinder head, and no production dual-valve actual-STEP timing/gear-phase/port-area runner exists",
+      "status": "not_attempted",
+      "title": "Valve timing admits and exhausts air over required angles",
+      "waits_on": [
+        "retained generated intake and exhaust valve STEPs",
+        "ported cylinder-head STEP with external inlet and exhaust passages",
+        "cam/tappet/gear artifacts and measured phase",
+        "dual-valve lift and effective-flow-area runner"
+      ]
+    },
+    {
+      "id": "AC-08",
+      "measured": {
+        "clearance_volume_cm3": null,
+        "indicated_power_w_at_600_rpm": null,
+        "mean_indicated_torque_nm": null,
+        "pneumatic_runner_present": false,
+        "pressure_trace_sample_count": 0,
+        "required_indicated_power_w_at_600_rpm": 188.496,
+        "required_mean_indicated_torque_nm": 3.0,
+        "required_work_j_per_720_degree_cycle": 37.699,
+        "work_j_per_720_degree_cycle": null
+      },
+      "reason": "no production hash-bound pneumatic control-volume solver exists, and its measured chamber/port/valve prerequisites are absent",
+      "status": "not_attempted",
+      "title": "Positive net indicated work from actual geometry",
+      "waits_on": [
+        "AC-07 actual geometry/timing/area evidence",
+        "BREP-derived sealed TDC gas volume and cycle gas-domain validation",
+        "deterministic periodic RK4 pneumatic solver with dual work integrals"
+      ]
+    },
+    {
+      "id": "AC-09",
+      "measured": {
+        "byte_identical_claim_accepted": false,
+        "complete_engine_cold_runs_started": 0,
+        "complete_engine_successful_runs": 0,
+        "complete_engine_tree_comparisons": 0,
+        "required_successful_runs": 3,
+        "single_part_runner_is_criterion_coverage": false,
+        "whole_engine_replay_runner_present": false
+      },
+      "reason": "the available reproducibility script is a single-artifact runner, not a complete-engine tree comparator; no three exact canonical-prompt engine runs were started",
+      "status": "not_attempted",
+      "title": "Same prompt yields byte-identical complete output three times",
+      "waits_on": [
+        "whole-engine cold production executor",
+        "full relative-path/raw-byte replay comparator",
+        "three exit-0 runs with real non-empty complete evidence bundles",
+        "frozen executable, dependency, model, and provider identity binding"
+      ]
+    },
+    {
+      "id": "AC-10",
+      "measured": {
+        "acceptance_ledger_present": false,
+        "aggregate_passed": false,
+        "child_criteria_in_current_engine_ledger_schema": 4,
+        "required_child_criteria": 9
+      },
+      "reason": "no expanded AC-01-through-AC-09 acceptance-ledger artifact/runner exists; the current engine ledger schema covers only mating, mobility, motion, and valve overlap",
+      "status": "not_attempted",
+      "title": "One fail-closed aggregate release verdict",
+      "waits_on": [
+        "expanded release-ledger schema with AC-01 through AC-09 exactly once",
+        "hash binding for every child report",
+        "derived aggregate execution after all child criteria run"
+      ]
+    }
+  ],
+  "generated_at": "2026-07-29T07:48:10.434459Z",
+  "input_evidence": {
+    "mating_manifest_canonical_sha256": "0a23dbcde21c051278e31eaa099f00aaafa250eeaaf41b7dbeabfa268fe6fef0",
+    "mating_manifest_file_sha256": "61bf808ed22b401d6094c95dae7fd553990936b453e9449aea674d53ff84cfc4",
+    "mating_manifest_path": "/private/tmp/claude-501/-Users-piousvir-Developer-work/88789ff1-0c49-4351-8d72-66d9affd6c21/scratchpad/full-engine-mating-evidence/verified-mating-set.json",
+    "phase_d_invocation": {
+      "command": [
+        "/Users/piousvir/Developer/work/lattice-universal-engineering-production-closure/.venv/bin/python",
+        "/Users/piousvir/Developer/work/lattice-universal-engineering-production-closure/scripts/verify_engine_phase_d.py",
+        "--manifest",
+        "/private/tmp/claude-501/-Users-piousvir-Developer-work/88789ff1-0c49-4351-8d72-66d9affd6c21/scratchpad/full-engine-mating-evidence/verified-mating-set.json",
+        "--output",
+        "/private/tmp/claude-501/-Users-piousvir-Developer-work/88789ff1-0c49-4351-8d72-66d9affd6c21/scratchpad/compressed-air-acceptance-phase-d.json",
+        "--minimum-deck-clearance-mm",
+        "1.0"
+      ],
+      "exit_code": 0,
+      "stderr": "",
+      "stdout_sha256": "d7f2e70171d6d6fbfa82a405b6888bce1037771733c45492842754c716d7fa1d",
+      "stdout_size_bytes": 27093
+    },
+    "phase_d_report_sha256": "d06b24cb5fcbcbbd3aa7284d45f84bcb2bb1ad75624ab9c2b1d06208a2f90639",
+    "root": "/private/tmp/claude-501/-Users-piousvir-Developer-work/88789ff1-0c49-4351-8d72-66d9affd6c21/scratchpad/full-engine-mating-evidence"
+  },
+  "production_call_sites": {
+    "contained_step_and_stl": "cad_runner.verify_generated_step_artifact called by this script",
+    "fit_and_mating_remeasurement": "scripts/verify_engine_phase_d.py:_measure_and_recompose",
+    "mobility": "scripts/verify_engine_phase_d.py:_run_mobility",
+    "motion": "scripts/verify_engine_phase_d.py:_run_motion -> cad_runner.motion_sweep.verify_slider_crank_step_files"
+  },
+  "reconciliation": {
+    "decision": "The specifications define different, mutually incompatible targets and cannot be merged. The 86 mm pressurized ten-criterion specification governs this execution because it is the only one matching the requested design point and work threshold.",
+    "differences": [
+      {
+        "ACD-001_spec": "60 mm bore, 30 mm stroke, 90 mm rod centres",
+        "governing_spec": "86 mm bore, 40 mm stroke, 150 mm rod centres",
+        "topic": "design point"
+      },
+      {
+        "ACD-001_spec": "12 mm wrist pin, 20 mm rod and main journals",
+        "governing_spec": "22 mm wrist pin, 48 mm rod journal, 30 mm main journal",
+        "topic": "pins and journals"
+      },
+      {
+        "ACD-001_spec": "unpressurized hand-rotation mechanism; no pneumatic work claim",
+        "governing_spec": "500 kPa gauge, 600 rpm, 2.00 N m shaft target, >=37.699 J indicated work",
+        "topic": "pneumatic/performance boundary"
+      },
+      {
+        "ACD-001_spec": "no valve train; open head relief passages",
+        "governing_spec": "cam-valved dual-port head with measured intake/exhaust areas",
+        "topic": "valve train"
+      },
+      {
+        "ACD-001_spec": "14 definitions and 26 occurrences including purchased proxies",
+        "governing_spec": "48 definitions, 81 engine occurrences, plus 7 support items",
+        "topic": "BOM"
+      },
+      {
+        "ACD-001_spec": "eight Gate A items, physical hand-rotation Gate B, repeatability gate",
+        "governing_spec": "ten AC-01 through AC-10 digital criteria",
+        "topic": "acceptance gates"
+      },
+      {
+        "ACD-001_spec": "reserves the phrase for physical hand rotation and explicitly disclaims pneumatic self-running",
+        "governing_spec": "computed indicated-work criterion; still disclaims physical dynamometer proof",
+        "topic": "meaning of actually runs"
+      },
+      {
+        "ACD-001_spec": "raw bytes for listed stable artifacts; normalized identity allowed for reports",
+        "governing_spec": "raw bytes and sorted path sets for the complete evidence bundle",
+        "topic": "reproducibility bytes"
+      }
+    ],
+    "governing_spec_for_this_execution": "docs/acceptance/compressed-air-demonstrator.md"
+  },
+  "release_claim_passed": false,
+  "schema_version": "lattice.compressed-air-demonstrator-current-state/1",
+  "shortest_path_to_next_green": {
+    "already_green": "AC-05 mobility is verified_correct at 1 functional DOF",
+    "candidate": "AC-06",
+    "ordered_work": [
+      "shorten/relieve the liner skirt so the rod shank and crankshaft have clearance",
+      "correct the measured piston-crown/deck datum chain to provide at least 1.00 mm",
+      "retain the head, valve train, gears, flywheel, guards, bearings, seals, and rod hardware",
+      "expand the production adaptive sweep to every required pair and >=0.25 mm continuous margin",
+      "rerun the same hash-bound Phase D seam without changing thresholds"
+    ],
+    "why": "It already has production measurement seams and a decisive real artifact run; the other failing criteria first require absent production runners or most of the 48-line BOM. AC-06 cannot pass at partial scope, so the complete obstruction set must be added rather than waiving it."
+  },
+  "specification_bindings": {
+    "governing": {
+      "path": "docs/acceptance/compressed-air-demonstrator.md",
+      "sha256": "57d5a02f9c99929b47b072aadfc1a02fff4fa5439e2bc5cdb802b24e50ea7167"
+    },
+    "independent": {
+      "path": "docs/engineering/production-closure/COMPRESSED_AIR_DEMONSTRATOR_ACCEPTANCE.md",
+      "sha256": "d45b686ee33f894faa7607d6fc05f35adce10f82cab00f3ce9d7c2c386fa13d6"
+    }
+  },
+  "status_counts": {
+    "not_attempted": 6,
+    "not_verifiable": 2,
+    "verified_correct": 1,
+    "verified_wrong": 1
+  }
+}

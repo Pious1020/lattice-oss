@@ -1,0 +1,51 @@
+{
+  "facts": {
+    "solid_count": 1,
+    "is_valid": true,
+    "volume_mm3": 18200.0,
+    "bbox_mm": {
+      "min": [-40.0, -30.0, 0.0],
+      "max": [40.0, 30.0, 20.0]
+    },
+    "hole_probes": [
+      {"id": "ifc-enclosure-mounting-0", "clear": true, "has_wall": true},
+      {"id": "ifc-enclosure-mounting-1", "clear": true, "has_wall": true},
+      {"id": "ifc-enclosure-mounting-2", "clear": true, "has_wall": true},
+      {"id": "ifc-enclosure-mounting-3", "clear": true, "has_wall": true}
+    ],
+    "exports": {
+      "step": "enclosure.step",
+      "stl": "enclosure.stl"
+    }
+  },
+  "spec": {
+    "type": "part_spec",
+    "id": "spec-enclosure",
+    "component": "cmp-enclosure",
+    "description": "enclosure",
+    "must_satisfy_interfaces": ["ifc-enclosure-mounting"],
+    "parameters": {
+      "wall_mm": 2.0,
+      "thickness_mm": 3.0
+    },
+    "process": "FDM"
+  },
+  "interfaces": {
+    "ifc-enclosure-mounting": {
+      "type": "interface",
+      "id": "ifc-enclosure-mounting",
+      "component": "cmp-enclosure",
+      "kind": "hole_pattern",
+      "frame": "frm-enclosure",
+      "stable_key": "enclosure/mounting",
+      "spec": {
+        "hole_dia_mm": 3.4,
+        "nx": 2,
+        "ny": 2,
+        "dx_mm": 60.0,
+        "dy_mm": 40.0
+      }
+    }
+  },
+  "expect_hard_fail_checks": []
+}

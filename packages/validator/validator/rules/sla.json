@@ -1,0 +1,9 @@
+{
+  "process": "SLA",
+  "min_wall_mm": 1.0,
+  "min_hole_dia_mm": 0.75,
+  "max_overhang_deg": 30.0,
+  "min_internal_radius_mm": 0.0,
+  "min_feature_mm": 0.1,
+  "notes": "Stereolithography standard rules"
+}

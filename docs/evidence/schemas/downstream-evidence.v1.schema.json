@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lattice.local/schemas/downstream-evidence.v1.schema.json",
+  "title": "Lattice downstream evidence record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "evidence_id",
+    "evidence_type",
+    "recorded_at_utc",
+    "evaluator",
+    "generation_binding",
+    "artifact_bindings",
+    "procedure",
+    "result"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "evidence_id": {"type": "string", "minLength": 1, "maxLength": 128},
+    "evidence_type": {
+      "enum": [
+        "print_manufacturing_trial",
+        "cmm_inspection",
+        "supplier_acceptance",
+        "downstream_cad_review",
+        "load_test",
+        "manufacturing_approval"
+      ]
+    },
+    "recorded_at_utc": {"type": "string", "format": "date-time"},
+    "evaluator": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["actor_id", "organization", "independent_of_generation"],
+      "properties": {
+        "actor_id": {"type": "string", "minLength": 1, "maxLength": 128},
+        "organization": {"type": "string", "minLength": 1, "maxLength": 256},
+        "independent_of_generation": {"const": true}
+      }
+    },
+    "generation_binding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["run_id", "generation_id", "source_commit", "canonical_input_sha256"],
+      "properties": {
+        "run_id": {"type": "string", "minLength": 1, "maxLength": 128},
+        "generation_id": {"type": "string", "minLength": 1, "maxLength": 128},
+        "source_commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "canonical_input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "artifact_bindings": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "media_type", "bytes", "sha256"],
+        "properties": {
+          "name": {"type": "string", "minLength": 1, "maxLength": 256},
+          "media_type": {"type": "string", "minLength": 1, "maxLength": 128},
+          "bytes": {"type": "integer", "minimum": 1},
+          "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+        }
+      }
+    },
+    "procedure": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["procedure_id", "revision", "evaluation_input_sha256"],
+      "properties": {
+        "procedure_id": {"type": "string", "minLength": 1, "maxLength": 128},
+        "revision": {"type": "string", "minLength": 1, "maxLength": 64},
+        "evaluation_input_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      }
+    },
+    "result": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["disposition", "result_sha256"],
+      "properties": {
+        "disposition": {"enum": ["accepted", "rejected", "inconclusive"]},
+        "result_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "notes": {"type": "string", "maxLength": 4096},
+        "measurements": {"type": "object"}
+      }
+    },
+    "approval": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["decision", "approver_actor_id", "approved_at_utc"],
+      "properties": {
+        "decision": {"enum": ["approved", "rejected"]},
+        "approver_actor_id": {"type": "string", "minLength": 1, "maxLength": 128},
+        "approved_at_utc": {"type": "string", "format": "date-time"}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"evidence_type": {"const": "manufacturing_approval"}}},
+      "then": {"required": ["approval"]}
+    }
+  ]
+}

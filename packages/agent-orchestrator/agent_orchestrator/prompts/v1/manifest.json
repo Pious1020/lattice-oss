@@ -1,0 +1,14 @@
+{
+  "content_sha256": "53d7726a6e8832bc4d6ba2f4b8002cb771b8dfe92dbdc67d2e9d60e6176cff9b",
+  "prompts": {
+    "document_analyst": "document_analyst.md",
+    "lead": "lead.md",
+    "source_scout": "source_scout.md",
+    "strategist": "strategist.md",
+    "synthesizer": "synthesizer.md",
+    "verifier": "verifier.md"
+  },
+  "protocol_id": "lattice.research/v1",
+  "suite_id": "lattice.deep-research",
+  "version": "1.0.0"
+}

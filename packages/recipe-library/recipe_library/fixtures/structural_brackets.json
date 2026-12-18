@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "module": "recipe_library.fixtures.structural_brackets",
+  "units": "mm",
+  "validation_policy": "coerce_and_clamp",
+  "recipes": [
+    {
+      "id": "flat_l_bracket",
+      "builder": "make_flat_l_bracket",
+      "category": "mounting_bracket",
+      "description": "Planar L bracket with independent mounting-hole rows and conditional stock growth that preserves canonical entry features plus a 0.4 mm throat.",
+      "features": ["mounting_face", "x_arm_hole_row", "y_arm_hole_row"],
+      "parameters": [
+        {"name": "arm_length_x", "type": "number", "default": 60.0, "minimum": 1.0, "maximum": 600.0},
+        {"name": "arm_length_y", "type": "number", "default": 60.0, "minimum": 1.0, "maximum": 600.0},
+        {"name": "arm_width", "type": "number", "default": 20.0, "minimum": 1.0, "maximum": 120.0},
+        {"name": "thickness", "type": "number", "default": 4.0, "minimum": 1.0, "maximum": 20.0},
+        {"name": "holes_per_arm", "type": "integer", "default": 2, "minimum": 0, "maximum": 12},
+        {"name": "hole_edge_offset", "type": "number", "default": 10.0, "minimum": 0.0, "maximum": 90.0},
+        {"name": "screw_type", "type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+        {"name": "hole_style", "type": "string", "default": "clearance", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+      ]
+    },
+    {
+      "id": "gusseted_corner_mount",
+      "builder": "make_gusseted_corner_mount",
+      "category": "mounting_bracket",
+      "description": "Right-angle mount with clamped triangular ribs and mounting legs that grow for canonical entry features plus a 0.4 mm throat.",
+      "features": ["base_mounting_face", "upright_mounting_face", "gusset_ribs"],
+      "parameters": [
+        {"name": "length", "type": "number", "default": 70.0, "minimum": 1.0, "maximum": 600.0},
+        {"name": "base_depth", "type": "number", "default": 35.0, "minimum": 1.0, "maximum": 300.0},
+        {"name": "upright_height", "type": "number", "default": 35.0, "minimum": 1.0, "maximum": 300.0},
+        {"name": "thickness", "type": "number", "default": 4.0, "minimum": 1.5, "maximum": 20.0},
+        {"name": "rib_count", "type": "integer", "default": 2, "minimum": 0, "maximum": 12},
+        {"name": "rib_thickness", "type": "number", "default": 4.0, "minimum": 1.0, "maximum": 40.0},
+        {"name": "gusset_depth", "type": "number", "default": 22.0, "minimum": 1.0, "maximum": 300.0},
+        {"name": "gusset_height", "type": "number", "default": 22.0, "minimum": 1.0, "maximum": 300.0},
+        {"name": "holes_per_leg", "type": "integer", "default": 2, "minimum": 0, "maximum": 12},
+        {"name": "hole_edge_offset", "type": "number", "default": 10.0, "minimum": 0.0, "maximum": 80.0},
+        {"name": "screw_type", "type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+        {"name": "hole_style", "type": "string", "default": "clearance", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+      ]
+    },
+    {
+      "id": "t_joint",
+      "builder": "make_t_joint",
+      "category": "mounting_bracket",
+      "description": "Planar T-joint with independent hole layouts and conditional stock growth that preserves canonical entry features plus a 0.4 mm throat.",
+      "features": ["mounting_face", "crossbar_hole_row", "stem_hole_row"],
+      "parameters": [
+        {"name": "crossbar_length", "type": "number", "default": 90.0, "minimum": 1.0, "maximum": 600.0},
+        {"name": "crossbar_width", "type": "number", "default": 24.0, "minimum": 1.0, "maximum": 160.0},
+        {"name": "stem_length", "type": "number", "default": 55.0, "minimum": 1.0, "maximum": 600.0},
+        {"name": "stem_width", "type": "number", "default": 24.0, "minimum": 1.0, "maximum": 160.0},
+        {"name": "thickness", "type": "number", "default": 4.0, "minimum": 1.0, "maximum": 20.0},
+        {"name": "crossbar_holes", "type": "integer", "default": 3, "minimum": 0, "maximum": 12},
+        {"name": "stem_holes", "type": "integer", "default": 2, "minimum": 0, "maximum": 12},
+        {"name": "hole_edge_offset", "type": "number", "default": 10.0, "minimum": 0.0, "maximum": 90.0},
+        {"name": "screw_type", "type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+        {"name": "hole_style", "type": "string", "default": "clearance", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+      ]
+    }
+  ]
+}

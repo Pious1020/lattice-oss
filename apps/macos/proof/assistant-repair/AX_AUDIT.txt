@@ -1,0 +1,832 @@
+FIXTURE chat-empty-medium
+NODES 112 CONTROLS 36
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|Open Assistant|help=-|value=-
+CONTROL AXButton|Open STL…|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXRadioButton|History|help=-|value=0
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Use the separate Research workflow when configured|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Design History|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+READING Design, Fixture Design
+READING No objects available
+READING No versions yet
+READING No evidence available
+READING No exports available
+READING No model yet
+READING Describe a design, or open an STL.
+READING Model Stage
+READING No version selected
+READING Inspector
+READING Assistant ready · Deterministic fixture
+READING Assistant
+READING Ask for engineering help using the shared Assistant composer.
+READING One assistant composer · Attach files · Search per turn
+READING The configured Lattice runtime is ready.
+READING Current design: Fixture Design
+PASS all interactive elements are named; no duplicate sidebar control
+FIXTURE attachments-medium
+NODES 123 CONTROLS 37
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|Open Assistant|help=-|value=-
+CONTROL AXButton|Open STL…|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXRadioButton|History|help=-|value=0
+CONTROL AXButton|Cancel assistant startup while uploading bracket.step|help=Cancel this assistant startup|value=-
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Use the separate Research workflow when configured|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Design History|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+READING Design, Fixture Design
+READING No objects available
+READING No versions yet
+READING No evidence available
+READING No exports available
+READING No model yet
+READING Describe a design, or open an STL.
+READING Model Stage
+READING No version selected
+READING Inspector
+READING Assistant ready · Deterministic fixture
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING bracket.step
+READING STEP · 1 KB
+READING One assistant composer · Attach files · Search per turn
+READING The configured Lattice runtime is ready.
+READING Current design: Fixture Design
+PASS all interactive elements are named; no duplicate sidebar control
+FIXTURE clarification-medium
+NODES 121 CONTROLS 38
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|Open Assistant|help=-|value=-
+CONTROL AXButton|Open STL…|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXRadioButton|History|help=-|value=0
+CONTROL AXButton|M4|help=Places this answer in the shared composer so you can review and send it|value=-
+CONTROL AXButton|#10|help=Places this answer in the shared composer so you can review and send it|value=-
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Use the separate Research workflow when configured|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Design History|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+READING Design, Fixture Design
+READING No objects available
+READING No versions yet
+READING No evidence available
+READING No exports available
+READING No model yet
+READING Describe a design, or open an STL.
+READING Model Stage
+READING No version selected
+READING Inspector
+READING Assistant ready · Deterministic fixture
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING Clarification
+READING Which mounting-hole standard should I use?
+READING One assistant composer · Attach files · Search per turn
+READING The configured Lattice runtime is ready.
+READING Current design: Fixture Design
+PASS all interactive elements are named; no duplicate sidebar control
+PASS fixture-specific accessibility controls and text are present
+FIXTURE reconnect-medium
+NODES 121 CONTROLS 37
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|Open Assistant|help=-|value=-
+CONTROL AXButton|Open STL…|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXRadioButton|History|help=-|value=0
+CONTROL AXLink|Reconnect|help=Replays this turn after the last received assistant event|value=-
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Use the separate Research workflow when configured|value=0
+CONTROL AXButton|Stop|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Design History|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+READING Design, Fixture Design
+READING No objects available
+READING No versions yet
+READING No evidence available
+READING No exports available
+READING No model yet
+READING Describe a design, or open an STL.
+READING Model Stage
+READING No version selected
+READING Inspector
+READING Assistant ready · Deterministic fixture
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING Status
+READING Connection interrupted after event 12. Reconnect to continue this turn.
+READING Exhausted: Reconnect from the last received event
+READING One assistant composer · Attach files · Search per turn
+READING The configured Lattice runtime is ready.
+READING Current design: Fixture Design
+PASS all interactive elements are named; no duplicate sidebar control
+PASS fixture-specific accessibility controls and text are present
+FIXTURE success-result-large
+NODES 119 CONTROLS 36
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|fixture, STL model, visible|help=-|value=Dimensions unavailable. Not selected.
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXButton|Close|help=Dismiss|value=-
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXRadioButton|History|help=-|value=0
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Use the separate Research workflow when configured|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Design History|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+READING Design, Fixture Design
+READING Object, fixture
+READING Version, fixture
+READING No evidence available
+READING Export, fixture.stl
+READING Current selection, fixture
+READING Model Stage
+READING fixture
+READING The version finished. A pass result was not reported.
+READING Loaded fixture.stl.
+READING Inspector
+READING Assistant ready · Deterministic fixture
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING One assistant composer · Attach files · Search per turn
+READING Current design: Fixture Design
+PASS all interactive elements are named; no duplicate sidebar control
+FIXTURE advanced-three-pane-large
+NODES 118 CONTROLS 36
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|Open Assistant|help=-|value=-
+CONTROL AXButton|Open STL…|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXRadioButton|History|help=-|value=0
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Use the separate Research workflow when configured|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Design History|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+READING Design, Fixture Design
+READING No objects available
+READING Version, Mounting bracket
+READING No evidence available
+READING No exports available
+READING No model yet
+READING Describe a design, or open an STL.
+READING Model Stage
+READING Mounting bracket
+READING The version finished and its reported checks passed.
+READING No viewable objects are available.
+READING Inspector
+READING Assistant ready · Deterministic fixture
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING One assistant composer · Attach files · Search per turn
+READING Current design: Fixture Design
+PASS all interactive elements are named; no duplicate sidebar control
+PASS fixture-specific accessibility controls and text are present
+FIXTURE assistant-focus-large
+NODES 116 CONTROLS 36
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|Open Assistant|help=-|value=-
+CONTROL AXButton|Open STL…|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXRadioButton|History|help=-|value=0
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Use the separate Research workflow when configured|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Design History|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+READING Design, Fixture Design
+READING No objects available
+READING No versions yet
+READING No evidence available
+READING No exports available
+READING No model yet
+READING Describe a design, or open an STL.
+READING Model Stage
+READING No version selected
+READING Inspector
+READING Assistant ready · Deterministic fixture
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING One assistant composer · Attach files · Search per turn
+READING The configured Lattice runtime is ready.
+READING Current design: Fixture Design
+PASS all interactive elements are named; no duplicate sidebar control
+PASS fixture-specific accessibility controls and text are present
+FIXTURE accessibility-large-text-medium
+NODES 116 CONTROLS 36
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|Open Assistant|help=-|value=-
+CONTROL AXButton|Open STL…|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXRadioButton|History|help=-|value=0
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Use the separate Research workflow when configured|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Design History|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+READING Design, Fixture Design
+READING No objects available
+READING No versions yet
+READING No evidence available
+READING No exports available
+READING No model yet
+READING Describe a design, or open an STL.
+READING Model Stage
+READING No version selected
+READING Inspector
+READING Assistant ready · Deterministic fixture
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING One assistant composer · Attach files · Search per turn
+READING The configured Lattice runtime is ready.
+READING Current design: Fixture Design
+PASS all interactive elements are named; no duplicate sidebar control
+FIXTURE history-restore-regeneration
+NODES 943 CONTROLS 180
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|Open Assistant|help=-|value=-
+CONTROL AXButton|Open STL…|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXRadioButton|History|help=-|value=0
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Use the separate Research workflow when configured|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Design History|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+CONTROL AXButton|Refresh|help=Refreshes local history state. It does not synchronize with a remote.|value=-
+CONTROL AXRadioButton|Local|help=-|value=1
+CONTROL AXRadioButton|Compare|help=-|value=0
+CONTROL AXRadioButton|Remotes|help=-|value=0
+CONTROL AXRadioButton|Operations|help=-|value=0
+CONTROL AXTextField|New branch name|help=-|value=-
+CONTROL AXButton|Create|help=Creates a local branch at the selected commit|value=-
+CONTROL AXTextField|New restore branch name|help=-|value=-
+CONTROL AXButton|Restore as fresh run|help=Confirms a fresh regeneration run on a new named branch; history is not rewound|value=-
+READING Design, Fixture Design
+READING No objects available
+READING Version, Mounting bracket
+READING No evidence available
+READING No exports available
+READING No model yet
+READING Describe a design, or open an STL.
+READING Model Stage
+READING Mounting bracket
+READING The version finished and its reported checks passed.
+READING No viewable objects are available.
+READING Inspector
+READING Assistant ready · Deterministic fixture
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING One assistant composer · Attach files · Search per turn
+READING Current design: Fixture Design
+READING Design History
+READING Local authored-state history; remotes are unsigned transport peers.
+READING History section
+READING Accepted fresh regeneration run fixture-run-restored.
+READING main
+READING mounting/right
+READING Commit bbbbbbbbbbbb: Refine mounting clearances
+READING Commit aaaaaaaaaaaa: Create mounting bracket
+READING Active branch
+READING Active commit
+READING bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+READING Object format
+READING SHA256
+READING Authored digest
+READING dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd
+READING SHA-256 integrity
+READING Recorded
+READING Branch names use lowercase letters, numbers, hyphens, and slash-separated segments.
+READING Starts at bbbbbbbbbbbb.
+READING Commit
+READING Parents
+READING 1 parent
+READING Operation
+READING iterate
+READING Actor
+READING Fixture designer (user)
+READING Created
+READING Dec 31, 2024 at 6:01:00 PM
+READING Source run
+READING fixture-run-history
+READING Source generation
+READING fixture-generation-7
+READING Source state
+READING sha256:3333333333333333333333333333333333333333333333333333333333333333
+READING History bytes
+READING Pointers only
+READING Local backing
+READING unavailable
+READING Parent 1: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+READING Restore never rewinds a branch. It admits a new run only after backing inputs are verified.
+READING bracket-body · part
+READING derived-mesh · mesh
+READING artifact-step · step
+READING Bytes are unavailable locally; this is a pointer only.
+READING None recorded.
+READING artifact-step
+READING These commits retain references, not verified executable artifact bytes.
+READING derived-mesh
+READING fit-measurements
+READING Invalidated or derived data must be regenerated; it is not presented as executable or measured.
+PASS all interactive elements are named; no duplicate sidebar control
+PASS fixture-specific accessibility controls and text are present
+FIXTURE history-diverged-remote
+NODES 869 CONTROLS 271
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|Open Assistant|help=-|value=-
+CONTROL AXButton|Open STL…|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXRadioButton|History|help=-|value=0
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Use the separate Research workflow when configured|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Design History|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+CONTROL AXButton|Refresh|help=Refreshes local history state. It does not synchronize with a remote.|value=-
+CONTROL AXRadioButton|Local|help=-|value=0
+CONTROL AXRadioButton|Compare|help=-|value=0
+CONTROL AXRadioButton|Remotes|help=-|value=1
+CONTROL AXRadioButton|Operations|help=-|value=0
+CONTROL AXTextField|Remote name|help=-|value=-
+CONTROL AXTextField|Remote URL|help=-|value=-
+CONTROL AXButton|Save remote|help=-|value=-
+CONTROL AXButton|Clear|help=-|value=-
+CONTROL AXButton|Inspect branches|help=-|value=-
+CONTROL AXMenuButton|Synchronize|help=-|value=-
+CONTROL AXButton|Remove|help=-|value=-
+CONTROL AXButton|Remote branch main, diverged, 2 ahead and 1 behind|help=-|value=-
+CONTROL AXButton|Compare tips|help=-|value=-
+CONTROL AXButton|Preview merge|help=-|value=-
+CONTROL AXMenuItem|Fetch|help=Fetch remote design branches explicitly|value=-
+CONTROL AXMenuItem|Publish|help=Publish is available only when the remote branch does not exist.|value=-
+CONTROL AXMenuItem|Push|help=Push is available only when the local branch is strictly ahead.|value=-
+CONTROL AXMenuItem|Pull|help=Pull is available only when the local branch is strictly behind; divergence requires comparison.|value=-
+READING Design, Fixture Design
+READING No objects available
+READING Version, Mounting bracket
+READING No evidence available
+READING No exports available
+READING No model yet
+READING Describe a design, or open an STL.
+READING Model Stage
+READING Mounting bracket
+READING The version finished and its reported checks passed.
+READING No viewable objects are available.
+READING Inspector
+READING Assistant ready · Deterministic fixture
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING One assistant composer · Attach files · Search per turn
+READING Current design: Fixture Design
+READING Design History
+READING Local authored-state history; remotes are unsigned transport peers.
+READING History section
+READING The URL is held only while this sheet is open; it is not saved in document restoration state.
+READING Transport
+READING https
+READING Authentication
+READING none
+READING Capability
+READING available
+READING Remote location: Fixture remote location redacted
+READING Last attempt
+READING Fetch succeeded · 1 branch · 2025-01-01T00:02:00Z · operation 66666666-7777-4888-8999-aaaaaaaaaaaa
+READING Last success
+READING Selected: origin/main
+READING Diverged history is never pulled or merged automatically. Compare and preview the authored-state conflict first.
+READING Local bbbbbbbbbbbb · remote cccccccccccc
+ACTION pressed Synchronize menu only; no menu item was activated
+PASS all interactive elements are named; no duplicate sidebar control
+PASS fixture-specific accessibility controls and text are present
+FIXTURE history-merge-conflict-accessibility
+NODES 671 CONTROLS 188
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|Open Assistant|help=-|value=-
+CONTROL AXButton|Open STL…|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXRadioButton|History|help=-|value=0
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Use the separate Research workflow when configured|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Design History|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+CONTROL AXButton|Refresh|help=Refreshes local history state. It does not synchronize with a remote.|value=-
+CONTROL AXRadioButton|Local|help=-|value=0
+CONTROL AXRadioButton|Compare|help=-|value=1
+CONTROL AXRadioButton|Remotes|help=-|value=0
+CONTROL AXRadioButton|Operations|help=-|value=0
+CONTROL AXMenuButton|Base selector|help=-|value=-
+CONTROL AXMenuButton|Head selector|help=-|value=-
+CONTROL AXButton|Compare|help=-|value=-
+CONTROL AXMenuButton|Ours selector|help=-|value=-
+CONTROL AXMenuButton|Theirs selector|help=-|value=-
+CONTROL AXButton|Preview merge|help=-|value=-
+READING Design, Fixture Design
+READING No objects available
+READING Version, Mounting bracket
+READING No evidence available
+READING No exports available
+READING No model yet
+READING Describe a design, or open an STL.
+READING Model Stage
+READING Mounting bracket
+READING The version finished and its reported checks passed.
+READING No viewable objects are available.
+READING Inspector
+READING Assistant ready · Deterministic fixture
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING One assistant composer · Attach files · Search per turn
+READING Current design: Fixture Design
+READING Design History
+READING Local authored-state history; remotes are unsigned transport peers.
+READING History section
+READING A preview never publishes a merge. Resolve conflicts in an explicit authored-state workflow, then regenerate derived artifacts or measurements as needed.
+READING Conflicts need resolution
+READING Base: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+READING Ours: bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+READING Theirs: cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc
+READING Derived artifacts or measurements require regeneration after applying authored-state changes.
+READING bracket-body · dimensions.width_mm
+READING Both branches changed the authored width.
+READING Base: 46
+READING Ours: 48
+READING Theirs: 52
+READING derived-mesh
+READING fit-measurements
+PASS all interactive elements are named; no duplicate sidebar control
+PASS fixture-specific accessibility controls and text are present
+FIXTURE history-operation-cancellation
+NODES 567 CONTROLS 168
+CONTROL AXTextField|Search design map|help=-|value=-
+CONTROL AXButton|Open Assistant|help=-|value=-
+CONTROL AXButton|Open STL…|help=-|value=-
+CONTROL AXButton|Fit Model|help=-|value=-
+CONTROL AXPopUpButton|Orbit Model|help=-|value=-
+CONTROL AXButton|Orbit Left|help=-|value=-
+CONTROL AXButton|Orbit Right|help=-|value=-
+CONTROL AXButton|Orbit Up|help=-|value=-
+CONTROL AXButton|Orbit Down|help=-|value=-
+CONTROL AXPopUpButton|Pan Model|help=-|value=-
+CONTROL AXButton|Pan Left|help=-|value=-
+CONTROL AXButton|Pan Right|help=-|value=-
+CONTROL AXButton|Pan Up|help=-|value=-
+CONTROL AXButton|Pan Down|help=-|value=-
+CONTROL AXButton|Zoom In|help=-|value=-
+CONTROL AXButton|Zoom Out|help=-|value=-
+CONTROL AXPopUpButton|Standard View|help=-|value=-
+CONTROL AXButton|Isometric|help=-|value=-
+CONTROL AXButton|Front|help=-|value=-
+CONTROL AXButton|Top|help=-|value=-
+CONTROL AXButton|Right|help=-|value=-
+CONTROL AXCheckBox|Wireframe|help=-|value=0
+CONTROL AXRadioButton|Assistant|help=-|value=1
+CONTROL AXRadioButton|Details|help=-|value=0
+CONTROL AXRadioButton|Evidence|help=-|value=0
+CONTROL AXRadioButton|History|help=-|value=0
+CONTROL AXButton|Attach files|help=Attach files|value=-
+CONTROL AXTextArea|Message composer|help=Return sends. Shift-Return inserts a new line. Command-Return sends.|value=-
+CONTROL AXCheckBox|Search|help=Use the separate Research workflow when configured|value=0
+CONTROL AXButton|Send|help=-|value=-
+CONTROL AXButton|Hide Sidebar|help=-|value=-
+CONTROL AXMenuButton|Standard View|help=Standard View|value=-
+CONTROL AXButton|Use Wireframe Rendering|help=-|value=-
+CONTROL AXButton|Design History|help=-|value=-
+CONTROL AXButton|Hide Evidence|help=-|value=-
+CONTROL AXButton|Refresh|help=Refreshes local history state. It does not synchronize with a remote.|value=-
+CONTROL AXRadioButton|Local|help=-|value=0
+CONTROL AXRadioButton|Compare|help=-|value=0
+CONTROL AXRadioButton|Remotes|help=-|value=0
+CONTROL AXRadioButton|Operations|help=-|value=1
+CONTROL AXButton|Cancel operation|help=-|value=-
+READING Design, Fixture Design
+READING No objects available
+READING Version, Mounting bracket
+READING No evidence available
+READING No exports available
+READING No model yet
+READING Describe a design, or open an STL.
+READING Model Stage
+READING Mounting bracket
+READING The version finished and its reported checks passed.
+READING No viewable objects are available.
+READING Inspector
+READING Assistant ready · Deterministic fixture
+READING User
+READING Design a compact mounting bracket
+READING Assistant
+READING I can help with that. I’ll keep the engineering state visible and truthful.
+READING One assistant composer · Attach files · Search per turn
+READING Current design: Fixture Design
+READING Design History
+READING Local authored-state history; remotes are unsigned transport peers.
+READING History section
+READING Operations are durable server records. Closing this workspace does not imply a remote operation stopped.
+READING State
+READING Running
+READING Updated
+READING Dec 31, 2024 at 6:02:30 PM
+READING Cancellation requested; wait for the durable result.
+PASS all interactive elements are named; no duplicate sidebar control
+PASS fixture-specific accessibility controls and text are present

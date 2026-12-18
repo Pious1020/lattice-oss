@@ -1,0 +1,26 @@
+{
+  "key": "generic-pcb-60x40-v1",
+  "name": "Generic PCB 60x40mm",
+  "kind": "reference",
+  "bbox_mm": [60.0, 40.0, 1.6],
+  "mass_g": 10.0,
+  "datasheet_url": "",
+  "interfaces": [
+    {
+      "name": "mount-holes",
+      "kind": "hole_pattern",
+      "spec": {
+        "pattern": "rect",
+        "nx": 2,
+        "ny": 2,
+        "dx_mm": 52.0,
+        "dy_mm": 32.0,
+        "hole_dia_mm": 3.2,
+        "depth_mm": "thru",
+        "origin_in_frame": [0.0, 0.0, 0.0],
+        "normal": [0.0, 0.0, -1.0]
+      },
+      "mates_with_kinds": ["boss_pattern", "hole_pattern"]
+    }
+  ]
+}

@@ -1,0 +1,563 @@
+[
+  {
+    "canonical_record": {
+      "acceptance_threshold": null,
+      "allocation_targets": [
+        "node-23580e8ec9eb36ce"
+      ],
+      "classification": "functional",
+      "conflict_ids": [],
+      "declared": "6061-T6 aluminum",
+      "declared_kind": "material",
+      "evidence_ids": [],
+      "id": "requirement-d48e67fc411e1531",
+      "mandatory": true,
+      "normalized_wording": "Provide The plate material shall be 6061-T6 aluminum.",
+      "original_wording": "The plate material shall be 6061-T6 aluminum.",
+      "priority": 1.0,
+      "provenance": {
+        "actor": "user",
+        "classification": "user_requirement",
+        "confidence": null,
+        "created_at": "2026-08-02T19:39:32.479196Z",
+        "input_hashes": [
+          "7a2f318ef713352adb76137400c264a5da247f3d3b1ea6a4b3916420cf73e579"
+        ],
+        "model_id": null,
+        "model_provider": null,
+        "prompt_id": null,
+        "prompt_version": null,
+        "rationale_summary": "Quantity or requirement supplied by the user.",
+        "source_ids": [],
+        "source_location": null
+      },
+      "quantity_references": [],
+      "rationale_summary": null,
+      "requirement_type": "user_intent",
+      "revision_history": [],
+      "source_classification": "user_requirement",
+      "source_reference": null,
+      "status": "active",
+      "verification_method": null
+    },
+    "evidence_rule": {
+      "accepted_evidence_types": [],
+      "accepted_methods": [],
+      "allow_human_review": false,
+      "mandatory": true,
+      "required_configuration_ids": [],
+      "required_criterion_ids": [
+        "criterion-203887e34d711022"
+      ],
+      "required_input_hashes": [
+        "c72dd412d80781431ae1cc0d717bdcbc344ab23335d8454ecb2f2a497e52564f",
+        "f20e5711eba6789dab09f5640326fa0460ab1d55cc9bd28d370744392b12331c"
+      ]
+    },
+    "id": "requirement-d48e67fc411e1531",
+    "priority": "mandatory",
+    "proof_obligations": {
+      "analyses_required": false,
+      "assembly_required": false,
+      "manufacturing_required": false,
+      "mass_properties_required": false,
+      "semantic_properties_not_verifiable": [
+        "not_verifiable:material:not_verifiable",
+        "material:aluminum:not_verifiable"
+      ],
+      "standards_review_required": false,
+      "unsupported_without_evidence": [
+        "semantic-property-verification"
+      ],
+      "unverified_quantitative_requirements": []
+    },
+    "request_sha256": "4dd9dfbb329f4800e0868aae9e5459e5f83f27f91d9756e78c4fc55074f46d5d",
+    "source": "canonical_universal_project_state",
+    "statement": "The plate material shall be 6061-T6 aluminum.",
+    "structured": {
+      "kind": "overall_envelope",
+      "size_mm": [
+        1400.0,
+        700.0,
+        25.0
+      ],
+      "tolerance_mm": 0.1
+    },
+    "verification": {
+      "analysis_dispatch": null,
+      "evidence_type": null,
+      "limitation": "semantic property claims are not_verifiable from rendered geometry: not_verifiable:material:not_verifiable, material:aluminum:not_verifiable; residual claim semantics were not conservatively classifiable as static geometry or appearance",
+      "supported": false,
+      "verification_method": "unavailable unclassified verification"
+    },
+    "verification_method": "unavailable unclassified verification"
+  },
+  {
+    "canonical_record": {
+      "acceptance_threshold": null,
+      "allocation_targets": [
+        "node-23580e8ec9eb36ce"
+      ],
+      "classification": "functional",
+      "conflict_ids": [],
+      "declared": "milling",
+      "declared_kind": "process",
+      "evidence_ids": [],
+      "id": "requirement-4a21a4fd2c8952c6",
+      "mandatory": true,
+      "normalized_wording": "Provide The plate shall be manufactured by milling.",
+      "original_wording": "The plate shall be manufactured by milling.",
+      "priority": 1.0,
+      "provenance": {
+        "actor": "user",
+        "classification": "user_requirement",
+        "confidence": null,
+        "created_at": "2026-08-02T19:39:32.479196Z",
+        "input_hashes": [
+          "7a2f318ef713352adb76137400c264a5da247f3d3b1ea6a4b3916420cf73e579"
+        ],
+        "model_id": null,
+        "model_provider": null,
+        "prompt_id": null,
+        "prompt_version": null,
+        "rationale_summary": "Quantity or requirement supplied by the user.",
+        "source_ids": [],
+        "source_location": null
+      },
+      "quantity_references": [],
+      "rationale_summary": null,
+      "requirement_type": "user_intent",
+      "revision_history": [],
+      "source_classification": "user_requirement",
+      "source_reference": null,
+      "status": "active",
+      "verification_method": null
+    },
+    "evidence_rule": {
+      "accepted_evidence_types": [
+        "declared_material_process"
+      ],
+      "accepted_methods": [
+        "declared_from_brief"
+      ],
+      "allow_human_review": false,
+      "mandatory": true,
+      "required_configuration_ids": [],
+      "required_criterion_ids": [
+        "criterion-3bc6d5eeae255c8e"
+      ],
+      "required_input_hashes": [
+        "1aec4d7b14e6aeea64171a888d92580d8d8a291bf76a09b8bc4a974a946e1d62",
+        "433bdf0b8dd8f6121240124c530408dd35412c3396b8c76f620a7f88e674f1cd"
+      ]
+    },
+    "id": "requirement-4a21a4fd2c8952c6",
+    "priority": "mandatory",
+    "proof_obligations": {
+      "analyses_required": false,
+      "assembly_required": false,
+      "manufacturing_required": true,
+      "mass_properties_required": false,
+      "semantic_properties_not_verifiable": [
+        "not_verifiable:manufactured:not_verifiable",
+        "not_verifiable:milling:not_verifiable"
+      ],
+      "standards_review_required": false,
+      "unsupported_without_evidence": [
+        "manufacturing",
+        "semantic-property-verification"
+      ],
+      "unverified_quantitative_requirements": []
+    },
+    "request_sha256": "4dd9dfbb329f4800e0868aae9e5459e5f83f27f91d9756e78c4fc55074f46d5d",
+    "source": "canonical_universal_project_state",
+    "statement": "The plate shall be manufactured by milling.",
+    "verification": {
+      "analysis_dispatch": null,
+      "evidence_type": "declared_material_process",
+      "limitation": null,
+      "supported": true,
+      "verification_method": "declared_from_brief"
+    },
+    "verification_method": "declared_from_brief"
+  },
+  {
+    "canonical_record": {
+      "acceptance_threshold": {
+        "comparison": "equals",
+        "declared": "1400 mm length",
+        "kind": "overall_dimension",
+        "measurement": "overall_size_x",
+        "path": "bounding_box_mm.x_size",
+        "tolerance_mm": 0.05,
+        "unit": "mm",
+        "value": 1400.0
+      },
+      "allocation_targets": [
+        "node-23580e8ec9eb36ce"
+      ],
+      "classification": "functional",
+      "conflict_ids": [],
+      "declared": "1400 mm length",
+      "declared_kind": "overall_dimension",
+      "evidence_ids": [],
+      "id": "requirement-bb304b863d92fc74",
+      "mandatory": true,
+      "normalized_wording": "Provide The overall dimensions shall be 1400 mm length by 700 mm width by 25 mm thickness.",
+      "original_wording": "The overall dimensions shall be 1400 mm length by 700 mm width by 25 mm thickness.",
+      "priority": 1.0,
+      "provenance": {
+        "actor": "user",
+        "classification": "user_requirement",
+        "confidence": null,
+        "created_at": "2026-08-02T19:39:32.479196Z",
+        "input_hashes": [
+          "7a2f318ef713352adb76137400c264a5da247f3d3b1ea6a4b3916420cf73e579"
+        ],
+        "model_id": null,
+        "model_provider": null,
+        "prompt_id": null,
+        "prompt_version": null,
+        "rationale_summary": "Quantity or requirement supplied by the user.",
+        "source_ids": [],
+        "source_location": null
+      },
+      "quantity_references": [
+        "parameter-59b46f62ee0815c8",
+        "parameter-6fa8a8f05280d3d5",
+        "parameter-d1dcf2949ece3c51",
+        "parameter-67ad1ae093198ece"
+      ],
+      "rationale_summary": null,
+      "requirement_type": "user_intent",
+      "revision_history": [],
+      "source_classification": "user_requirement",
+      "source_reference": null,
+      "status": "active",
+      "verification_method": "typed requirement measurement"
+    },
+    "evidence_rule": {
+      "accepted_evidence_types": [
+        "measurement:bounding_box_mm.x_size"
+      ],
+      "accepted_methods": [
+        "typed requirement measurement"
+      ],
+      "allow_human_review": false,
+      "mandatory": true,
+      "required_configuration_ids": [],
+      "required_criterion_ids": [
+        "criterion-3b81bc3f61cd0445"
+      ],
+      "required_input_hashes": [
+        "4080ec2ef28040a31acb611f782b08d6bb984426aabc5154ac28c1a42fb1a87d",
+        "3fce2360a3921de28ff33caf2b17fbd5632d0344422e526c29815e2bdb457eaf"
+      ]
+    },
+    "id": "requirement-bb304b863d92fc74",
+    "priority": "mandatory",
+    "proof_obligations": {
+      "analyses_required": false,
+      "assembly_required": false,
+      "manufacturing_required": false,
+      "mass_properties_required": false,
+      "semantic_properties_not_verifiable": [],
+      "standards_review_required": false,
+      "unsupported_without_evidence": [
+        "detailed-quantitative-verification"
+      ],
+      "unverified_quantitative_requirements": [
+        "unit-bearing-scalar"
+      ]
+    },
+    "request_sha256": "4dd9dfbb329f4800e0868aae9e5459e5f83f27f91d9756e78c4fc55074f46d5d",
+    "source": "canonical_universal_project_state",
+    "statement": "The overall dimensions shall be 1400 mm length by 700 mm width by 25 mm thickness.",
+    "verification": {
+      "analysis_dispatch": null,
+      "evidence_type": "measurement:bounding_box_mm.x_size",
+      "limitation": null,
+      "supported": true,
+      "verification_method": "typed requirement measurement"
+    },
+    "verification_method": "typed requirement measurement"
+  },
+  {
+    "canonical_record": {
+      "acceptance_threshold": {
+        "comparison": "equals",
+        "kind": "feature_count",
+        "measurement": "hole_count",
+        "path": "hole_count",
+        "unit": "count",
+        "value": 4.0
+      },
+      "allocation_targets": [],
+      "classification": "functional",
+      "conflict_ids": [],
+      "declared": null,
+      "declared_kind": null,
+      "evidence_ids": [],
+      "id": "allocated-feature-82f6fc0038c0286db525680217bd7783",
+      "mandatory": false,
+      "normalized_wording": "leg mounting holes",
+      "original_wording": "leg mounting holes",
+      "priority": 1.0,
+      "provenance": {
+        "actor": "user",
+        "classification": "user_requirement",
+        "confidence": null,
+        "created_at": "2026-08-02T19:39:32.479196Z",
+        "input_hashes": [
+          "7a2f318ef713352adb76137400c264a5da247f3d3b1ea6a4b3916420cf73e579"
+        ],
+        "model_id": null,
+        "model_provider": null,
+        "prompt_id": null,
+        "prompt_version": null,
+        "rationale_summary": "Quantity or requirement supplied by the user.",
+        "source_ids": [],
+        "source_location": null
+      },
+      "quantity_references": [],
+      "rationale_summary": null,
+      "requirement_type": "allocated_feature",
+      "revision_history": [],
+      "source_classification": "user_requirement",
+      "source_reference": null,
+      "status": "active",
+      "verification_method": "typed requirement measurement"
+    },
+    "evidence_rule": {
+      "accepted_evidence_types": [
+        "measurement:hole_count"
+      ],
+      "accepted_methods": [
+        "typed requirement measurement"
+      ],
+      "allow_human_review": false,
+      "mandatory": false,
+      "required_configuration_ids": [],
+      "required_criterion_ids": [
+        "criterion-2bffd45ee61eb45450e164e2d0507a63"
+      ],
+      "required_input_hashes": [
+        "11018fe9959bc0a011e3f6e7022a472f78bb08e084fc8f9501555197bfbc735d",
+        "9acd20eef2bf50f131dba56973a939bcc2b9b6794806a3c330c6ef786b472f28"
+      ]
+    },
+    "id": "allocated-feature-82f6fc0038c0286db525680217bd7783",
+    "priority": "optional",
+    "proof_obligations": {
+      "analyses_required": false,
+      "assembly_required": false,
+      "manufacturing_required": false,
+      "mass_properties_required": false,
+      "semantic_properties_not_verifiable": [
+        "not_verifiable:leg:not_verifiable",
+        "not_verifiable:mounting:not_verifiable"
+      ],
+      "standards_review_required": false,
+      "unsupported_without_evidence": [
+        "semantic-property-verification"
+      ],
+      "unverified_quantitative_requirements": []
+    },
+    "request_sha256": "4dd9dfbb329f4800e0868aae9e5459e5f83f27f91d9756e78c4fc55074f46d5d",
+    "source": "canonical_universal_project_state",
+    "statement": "leg mounting holes",
+    "verification": {
+      "analysis_dispatch": null,
+      "evidence_type": "measurement:hole_count",
+      "limitation": null,
+      "supported": true,
+      "verification_method": "typed requirement measurement"
+    },
+    "verification_method": "typed requirement measurement"
+  },
+  {
+    "canonical_record": {
+      "acceptance_threshold": {
+        "comparison": "equals",
+        "kind": "feature_dimension",
+        "measurement": "largest_hole_diameter",
+        "path": "scalar_measurements.largest_hole_diameter_mm",
+        "unit": "mm",
+        "value": 6.0
+      },
+      "allocation_targets": [],
+      "classification": "functional",
+      "conflict_ids": [],
+      "declared": null,
+      "declared_kind": null,
+      "evidence_ids": [],
+      "id": "allocated-feature-19c8d84b0c954f37cdc67e2a8030c8c9",
+      "mandatory": false,
+      "normalized_wording": "mounting hole diameter",
+      "original_wording": "mounting hole diameter",
+      "priority": 1.0,
+      "provenance": {
+        "actor": "user",
+        "classification": "user_requirement",
+        "confidence": null,
+        "created_at": "2026-08-02T19:39:32.479196Z",
+        "input_hashes": [
+          "7a2f318ef713352adb76137400c264a5da247f3d3b1ea6a4b3916420cf73e579"
+        ],
+        "model_id": null,
+        "model_provider": null,
+        "prompt_id": null,
+        "prompt_version": null,
+        "rationale_summary": "Quantity or requirement supplied by the user.",
+        "source_ids": [],
+        "source_location": null
+      },
+      "quantity_references": [],
+      "rationale_summary": null,
+      "requirement_type": "allocated_feature",
+      "revision_history": [],
+      "source_classification": "user_requirement",
+      "source_reference": null,
+      "status": "active",
+      "verification_method": "typed requirement measurement"
+    },
+    "evidence_rule": {
+      "accepted_evidence_types": [
+        "measurement:scalar_measurements.largest_hole_diameter_mm"
+      ],
+      "accepted_methods": [
+        "typed requirement measurement"
+      ],
+      "allow_human_review": false,
+      "mandatory": false,
+      "required_configuration_ids": [],
+      "required_criterion_ids": [
+        "criterion-b8c5c11b78d6e5527552ebcc3bf49e15"
+      ],
+      "required_input_hashes": [
+        "128ebe9f4f112e91ca46b08362f7aa3b6021b5890146c4cd09160c0ab9a95030",
+        "f05c4deb2ab7f0dd282927ca21dd695f40229715db5e0ba0087739c69c4b5bc5"
+      ]
+    },
+    "id": "allocated-feature-19c8d84b0c954f37cdc67e2a8030c8c9",
+    "priority": "optional",
+    "proof_obligations": {
+      "analyses_required": false,
+      "assembly_required": false,
+      "manufacturing_required": false,
+      "mass_properties_required": false,
+      "semantic_properties_not_verifiable": [
+        "not_verifiable:mounting:not_verifiable"
+      ],
+      "standards_review_required": false,
+      "unsupported_without_evidence": [
+        "semantic-property-verification"
+      ],
+      "unverified_quantitative_requirements": []
+    },
+    "request_sha256": "4dd9dfbb329f4800e0868aae9e5459e5f83f27f91d9756e78c4fc55074f46d5d",
+    "source": "canonical_universal_project_state",
+    "statement": "mounting hole diameter",
+    "verification": {
+      "analysis_dispatch": null,
+      "evidence_type": "measurement:scalar_measurements.largest_hole_diameter_mm",
+      "limitation": null,
+      "supported": true,
+      "verification_method": "typed requirement measurement"
+    },
+    "verification_method": "typed requirement measurement"
+  },
+  {
+    "canonical_record": {
+      "acceptance_threshold": {
+        "comparison": "at_least",
+        "kind": "feature_dimension",
+        "measurement": "minimum_wall_thickness",
+        "path": "scalar_measurements.minimum_wall_thickness_mm",
+        "unit": "mm",
+        "value": 1.0
+      },
+      "allocation_targets": [],
+      "classification": "functional",
+      "conflict_ids": [],
+      "declared": null,
+      "declared_kind": null,
+      "evidence_ids": [],
+      "id": "host-constraint-fb825e57bcfe92f2bed330e730696a0c",
+      "mandatory": true,
+      "normalized_wording": "minimum wall thickness",
+      "original_wording": "minimum wall thickness",
+      "priority": 1.0,
+      "provenance": {
+        "actor": "user",
+        "classification": "user_requirement",
+        "confidence": null,
+        "created_at": "2026-08-02T19:39:32.479196Z",
+        "input_hashes": [
+          "7a2f318ef713352adb76137400c264a5da247f3d3b1ea6a4b3916420cf73e579"
+        ],
+        "model_id": null,
+        "model_provider": null,
+        "prompt_id": null,
+        "prompt_version": null,
+        "rationale_summary": "Quantity or requirement supplied by the user.",
+        "source_ids": [],
+        "source_location": null
+      },
+      "quantity_references": [],
+      "rationale_summary": null,
+      "requirement_type": "host_constraint",
+      "revision_history": [],
+      "source_classification": "user_requirement",
+      "source_reference": null,
+      "status": "active",
+      "verification_method": "typed requirement measurement"
+    },
+    "evidence_rule": {
+      "accepted_evidence_types": [
+        "measurement:scalar_measurements.minimum_wall_thickness_mm"
+      ],
+      "accepted_methods": [
+        "typed requirement measurement"
+      ],
+      "allow_human_review": false,
+      "mandatory": true,
+      "required_configuration_ids": [],
+      "required_criterion_ids": [
+        "criterion-c67a4ab8094200a2657dd906ed91265d"
+      ],
+      "required_input_hashes": [
+        "acb6116d7e553dcc481bf065118dc5adeb2300a4794e7354542520faca094386",
+        "0d0f132adc6b4df3e446a2c47d0a0bf662e964e5cfdcc6482b6ba3c2a8a51668"
+      ]
+    },
+    "id": "host-constraint-fb825e57bcfe92f2bed330e730696a0c",
+    "priority": "mandatory",
+    "proof_obligations": {
+      "analyses_required": false,
+      "assembly_required": false,
+      "manufacturing_required": true,
+      "mass_properties_required": false,
+      "semantic_properties_not_verifiable": [
+        "not_verifiable:minimum:not_verifiable"
+      ],
+      "standards_review_required": false,
+      "unsupported_without_evidence": [
+        "manufacturing",
+        "semantic-property-verification"
+      ],
+      "unverified_quantitative_requirements": []
+    },
+    "request_sha256": "4dd9dfbb329f4800e0868aae9e5459e5f83f27f91d9756e78c4fc55074f46d5d",
+    "source": "canonical_universal_project_state",
+    "statement": "minimum wall thickness",
+    "verification": {
+      "analysis_dispatch": null,
+      "evidence_type": "measurement:scalar_measurements.minimum_wall_thickness_mm",
+      "limitation": null,
+      "supported": true,
+      "verification_method": "typed requirement measurement"
+    },
+    "verification_method": "typed requirement measurement"
+  }
+]

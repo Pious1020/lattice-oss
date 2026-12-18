@@ -1,0 +1,48 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "coil",
+    "compression",
+    "cylindrical",
+    "helical",
+    "helix",
+    "return",
+    "spring",
+    "valve",
+    "wire"
+  ],
+  "compatibility": {
+    "features": [
+      "coil",
+      "compression",
+      "cylindrical",
+      "helical",
+      "helix",
+      "return",
+      "spring",
+      "valve",
+      "wire"
+    ],
+    "interface_kinds": [],
+    "part_family": "spring",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Helical Compression Spring",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "fcebe58a3001b17aac002a1e9ceba35858d0f70e6c7566e65457bacef1fe2b7e",
+  "parameters": [],
+  "raw_path": "lattice-authored/rcp-lattice-helical-spring.py",
+  "raw_sha256": "fcebe58a3001b17aac002a1e9ceba35858d0f70e6c7566e65457bacef1fe2b7e",
+  "recipe_id": "rcp-lattice-helical-spring",
+  "retrieval_date": "2026-08-06",
+  "source_name": "lattice-rich",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "n/a",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

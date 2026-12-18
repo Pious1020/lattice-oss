@@ -1,0 +1,81 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "bearing",
+    "build123d_example",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "bearing",
+      "build123d_example"
+    ],
+    "interface_kinds": [],
+    "part_family": "bearing",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "build123d cast bearing unit translation",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "a360d0c67ec238b48b704043385e7f7a0aedd6c4f0f751f59d3892c229cc7851",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 0,
+    "marker": "build123d",
+    "numeric_literals_seen": 20,
+    "top_level_assignments_seen": 2
+  },
+  "parameters": [
+    {
+      "default": 12.0,
+      "key": "bore_diameter_mm",
+      "kind": "number",
+      "maximum": 40.0,
+      "minimum": 3.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 32.0,
+      "key": "outer_diameter_mm",
+      "kind": "number",
+      "maximum": 100.0,
+      "minimum": 12.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 2.0,
+      "key": "race_gap_mm",
+      "kind": "number",
+      "maximum": 8.0,
+      "minimum": 0.5,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 10.0,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 30.0,
+      "minimum": 3.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/cast_bearing_unit.py",
+  "raw_sha256": "aeb7984dc7913b31824182cedf8c8da6d6fba04a29de909199b732eacf3e846e",
+  "recipe_id": "rcp-build123d-bearing-cast-bearing-unit",
+  "retrieval_date": "2026-07-14",
+  "source_name": "build123d",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "72cecc0f8950507e6cf4d150b0413ca4c7561d6d",
+  "upstream_url": "https://github.com/gumyr/build123d"
+}

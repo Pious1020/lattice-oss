@@ -1,0 +1,25 @@
+{
+  "recipe_id": "fixture.gusseted_corner_mount",
+  "name": "Gusseted Corner Mount",
+  "description": "Right-angle structural mount with configurable triangular ribs and standardized holes on both legs.",
+  "category": "fixtures/structural_brackets",
+  "module": "gusseted_corner_mount",
+  "function": "build",
+  "parameters": {
+    "length": {"type": "number", "default": 70.0, "minimum": 1.0, "maximum": 600.0, "unit": "mm"},
+    "base_depth": {"type": "number", "default": 35.0, "minimum": 1.0, "maximum": 300.0, "unit": "mm"},
+    "upright_height": {"type": "number", "default": 35.0, "minimum": 1.0, "maximum": 300.0, "unit": "mm"},
+    "thickness": {"type": "number", "default": 4.0, "minimum": 1.5, "maximum": 20.0, "unit": "mm"},
+    "rib_count": {"type": "integer", "default": 2, "minimum": 0, "maximum": 12},
+    "rib_thickness": {"type": "number", "default": 4.0, "minimum": 1.0, "maximum": 40.0, "unit": "mm"},
+    "gusset_depth": {"type": "number", "default": 22.0, "minimum": 1.0, "maximum": 300.0, "unit": "mm"},
+    "gusset_height": {"type": "number", "default": 22.0, "minimum": 1.0, "maximum": 300.0, "unit": "mm"},
+    "holes_per_leg": {"type": "integer", "default": 2, "minimum": 0, "maximum": 12},
+    "hole_edge_offset": {"type": "number", "default": 10.0, "minimum": 0.0, "maximum": 80.0, "unit": "mm"},
+    "screw_type": {"type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+    "hole_style": {"type": "string", "default": "clearance", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+  },
+  "validation": {"policy": "coerce_and_clamp", "preserves_hole_ligament": true, "limits_rib_overlap": true},
+  "feature_tags": ["base_mounting_face", "upright_mounting_face", "gusset_ribs"],
+  "tags": ["bracket", "corner", "gusset", "ribbed", "structural", "parametric"]
+}

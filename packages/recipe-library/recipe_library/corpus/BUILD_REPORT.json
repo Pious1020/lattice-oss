@@ -1,0 +1,36 @@
+{
+  "attempted_recipes": 180,
+  "normalized_recipes": 178,
+  "quarantined_recipes": 2,
+  "raw_files": 50,
+  "raw_files_quarantined": 2,
+  "raw_files_with_normalized_output": 48,
+  "source_counts": {
+    "build123d": {
+      "attempted": 10,
+      "normalized": 9,
+      "quarantined": 1
+    },
+    "cadquery-contrib": {
+      "attempted": 30,
+      "normalized": 30,
+      "quarantined": 0
+    },
+    "cadquery-core": {
+      "attempted": 28,
+      "normalized": 27,
+      "quarantined": 1
+    },
+    "cq_gears": {
+      "attempted": 20,
+      "normalized": 20,
+      "quarantined": 0
+    },
+    "cq_warehouse": {
+      "attempted": 92,
+      "normalized": 92,
+      "quarantined": 0
+    }
+  },
+  "yield_rate": 0.988889
+}

@@ -1,0 +1,40 @@
+rules:
+  - id: design-intent-iso273-clearance
+    principle: "General-purpose metric clearance holes meet the selected ISO 273 series diameter."
+    operator: canonical_clearance
+    fact: fastener_clearance_holes
+    severity: hard
+    suggested_fix: "Use the canonical close, normal, or free clearance diameter from recipe_library.fixtures.hardware."
+    citation: "ISO 273:1979, Fasteners - Clearance holes for bolts and screws: https://www.iso.org/standard/4183.html"
+  - id: design-intent-nasa-nut-protrusion
+    principle: "Complete threads extend beyond a nut, nut plate, or insert by at least two pitches."
+    operator: pitch_multiple
+    fact: fastener_engagements
+    item_kinds:
+      - nut
+      - nut_plate
+      - insert
+    multiplier: 2
+    severity: soft
+    suggested_fix: "Select a longer fastener while checking grip, washers, and incomplete runout threads."
+    citation: "NASA-STD-5020B section 4.7.4, local extract data/references/NASA-STD-5020B-sections-4.7.3-4.7.5.pdf; source: https://standards.nasa.gov/sites/default/files/standards/NASA/B/0/2021-08-06-nasa-std-5020b_final.pdf"
+  - id: design-intent-nasa-locking-engagement
+    principle: "Fully formed threads engage a prevailing-torque locking feature."
+    operator: boolean_item
+    fact: fastener_engagements
+    item_kind: prevailing_torque_lock
+    item_field: fully_formed_threads_engaged
+    expected: true
+    severity: hard
+    suggested_fix: "Increase fastener length or choose compatible locking hardware so complete threads engage the feature."
+    citation: "NASA-STD-5020B TFSR 23, section 4.7.4, local extract data/references/NASA-STD-5020B-sections-4.7.3-4.7.5.pdf; source: https://standards.nasa.gov/sites/default/files/standards/NASA/B/0/2021-08-06-nasa-std-5020b_final.pdf"
+  - id: design-intent-nasa-blind-hole-interference
+    principle: "A fastener in a blind tapped hole avoids the bottom and incomplete internal threads."
+    operator: boolean_item
+    fact: fastener_engagements
+    item_kind: blind_hole
+    item_field: bottom_or_incomplete_thread_interference
+    expected: false
+    severity: hard
+    suggested_fix: "Shorten the fastener or deepen the usable complete-thread region while preserving bottom clearance."
+    citation: "NASA-STD-5020B TFSR 25, section 4.7.5, local extract data/references/NASA-STD-5020B-sections-4.7.3-4.7.5.pdf; source: https://standards.nasa.gov/sites/default/files/standards/NASA/B/0/2021-08-06-nasa-std-5020b_final.pdf"

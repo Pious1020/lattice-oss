@@ -1,0 +1,406 @@
+{
+  "accepted_candidate": "minimal-repair",
+  "artifacts": {
+    "plugin-manifest-record": {
+      "kind": "project-plugin-manifest",
+      "media_type": "application/json",
+      "payload": {
+        "artifact_types": [
+          "canonical-profile"
+        ],
+        "capabilities": [
+          "profile-x-offset"
+        ],
+        "determinism": "identical ordered points and distance produce identical ordered points",
+        "entry_points": {
+          "offset_profile": "source/plugins/profile_offset.py:offset_profile"
+        },
+        "filesystem_access": "workspace-source-read-only",
+        "known_limitations": [
+          "The operation translates profile points along +X; it is not a general curve-normal offset."
+        ],
+        "network": "denied",
+        "permissions": [],
+        "plugin_id": "project-profile-offset",
+        "resource_limits": {
+          "maximum_absolute_coordinate_mm": 1000000.0,
+          "maximum_absolute_distance_mm": 10000.0,
+          "maximum_points": 128,
+          "wall_seconds": 1
+        },
+        "sdk_version": "1.0.0",
+        "version": "1.0.0"
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    },
+    "plugin-measurement-report": {
+      "kind": "measurement-report",
+      "media_type": "application/json",
+      "payload": {
+        "expected_first_point": [
+          2.0,
+          0.0
+        ],
+        "measured_first_point": [
+          2.0,
+          0.0
+        ],
+        "offset_distance": 2.0,
+        "status": "pass",
+        "unit": "mm"
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    },
+    "plugin-policy-diagnostic": {
+      "kind": "source-policy-diagnostic",
+      "media_type": "application/json",
+      "payload": {
+        "classification": "source_policy_violation",
+        "diagnostics": [
+          "forbidden import: socket"
+        ],
+        "repair_route": "compiler-repair",
+        "status": "fail"
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    },
+    "plugin-produced-profile": {
+      "kind": "canonical-profile-record",
+      "media_type": "application/json",
+      "payload": {
+        "input_points_mm": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            8.0,
+            0.0
+          ],
+          [
+            8.0,
+            4.0
+          ],
+          [
+            0.0,
+            4.0
+          ]
+        ],
+        "operation": "profile-x-offset",
+        "output_points_mm": [
+          [
+            2.0,
+            0.0
+          ],
+          [
+            10.0,
+            0.0
+          ],
+          [
+            10.0,
+            4.0
+          ],
+          [
+            2.0,
+            4.0
+          ]
+        ],
+        "plugin_id": "project-profile-offset"
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    },
+    "plugin-test-report": {
+      "kind": "plugin-test-report",
+      "media_type": "application/json",
+      "payload": {
+        "adversarial_cases": {
+          "excessive-points": "rejected",
+          "non-finite-coordinate": "rejected",
+          "non-finite-distance": "rejected"
+        },
+        "capability_cases": {
+          "empty-profile": "pass",
+          "ordered-profile": "pass",
+          "zero-distance": "pass"
+        },
+        "plugin_id": "project-profile-offset",
+        "policy": "pass",
+        "status": "pass"
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    }
+  },
+  "candidates": [
+    {
+      "accept": false,
+      "candidate_id": "policy-rejected",
+      "evidence_records": [],
+      "files": {
+        "source/plugins/plugin_manifest.py": "\"\"\"Project-scoped plugin declaration kept with generated source.\"\"\"\n\nPLUGIN_ID = \"project-profile-offset\"\nPLUGIN_VERSION = \"1.0.0\"\nSDK_VERSION = \"1.0.0\"\nENTRY_POINTS = {\"offset_profile\": \"profile_offset:offset_profile\"}\nPERMISSIONS = ()\nNETWORK = \"denied\"\nRESOURCE_LIMITS = {\n    \"maximum_points\": 128,\n    \"maximum_absolute_coordinate_mm\": 1_000_000.0,\n    \"maximum_absolute_distance_mm\": 10_000.0,\n    \"wall_seconds\": 1,\n}\n",
+        "source/plugins/profile_offset.py": "\"\"\"Rejected candidate: forbidden network import is retained for inspection.\"\"\"\n\nimport socket\n\n\ndef offset_profile(points_mm, distance_mm):\n    socket.socket()\n    return tuple((x + distance_mm, y) for x, y in points_mm)\n"
+      },
+      "metadata": {
+        "artifact_ids": [
+          "plugin-policy-diagnostic"
+        ],
+        "artifacts": "fail",
+        "compile": "not_run",
+        "diagnostics": [
+          "forbidden import: socket"
+        ],
+        "evidence": "not_run",
+        "execution": "not_run",
+        "failure_classification": "source_policy_violation",
+        "model_identity": "cerebras/gpt-oss-120b",
+        "preserve_requirements": [],
+        "prompt_identity": "initial-implementation",
+        "prompt_version": "1.0.0",
+        "purpose": "propose a project-scoped profile operation",
+        "requirements_expected_to_change": [
+          "REQ-PLUGIN-OFFSET-001"
+        ],
+        "source_policy": "fail",
+        "tests": "not_run",
+        "timestamp": "2026-07-26T16:01:00Z"
+      }
+    },
+    {
+      "accept": true,
+      "accepted_at": "2026-07-26T16:05:00Z",
+      "candidate_id": "minimal-repair",
+      "evidence_records": [
+        {
+          "evidence_type": "plugin-acceptance-test",
+          "human_reviewed": false,
+          "input_artifact_ids": [
+            "plugin-manifest-record"
+          ],
+          "limitations": [
+            "Acceptance is scoped to this project and exact plugin content hash."
+          ],
+          "method": "source-policy, deterministic unit, adversarial, and capability fixtures",
+          "output_artifact_ids": [
+            "plugin-test-report"
+          ],
+          "payload": {
+            "plugin_id": "project-profile-offset",
+            "scope": "workspace",
+            "status": "pass"
+          },
+          "producer": "provider-free-plugin-fixture",
+          "record_id": "plugin-acceptance-evidence",
+          "requirement_ids": [
+            "REQ-PLUGIN-OFFSET-001"
+          ],
+          "status": "pass",
+          "timestamp": "2026-07-26T16:03:00Z",
+          "tool": "governed-plugin-validator",
+          "tool_version": "1.0.0",
+          "units": null
+        },
+        {
+          "evidence_type": "dimensional-measurement",
+          "human_reviewed": false,
+          "input_artifact_ids": [
+            "plugin-produced-profile"
+          ],
+          "limitations": [],
+          "method": "canonical first-point coordinate comparison",
+          "output_artifact_ids": [
+            "plugin-measurement-report"
+          ],
+          "payload": {
+            "expected_offset": 2.0,
+            "measured_offset": 2.0,
+            "status": "pass"
+          },
+          "producer": "provider-free-plugin-fixture",
+          "record_id": "plugin-dimensional-evidence",
+          "requirement_ids": [
+            "REQ-PLUGIN-OFFSET-001"
+          ],
+          "status": "pass",
+          "timestamp": "2026-07-26T16:04:00Z",
+          "tool": "canonical-profile-measurer",
+          "tool_version": "1.0.0",
+          "units": "mm"
+        }
+      ],
+      "files": {
+        "source/plugins/profile_offset.py": "\"\"\"Deterministic project-scoped profile translation primitive.\"\"\"\n\nMAXIMUM_POINTS = 128\nMAXIMUM_ABSOLUTE_COORDINATE_MM = 1_000_000.0\nMAXIMUM_ABSOLUTE_DISTANCE_MM = 10_000.0\n\n\ndef offset_profile(\n    points_mm: tuple[tuple[float, float], ...],\n    distance_mm: float,\n) -> tuple[tuple[float, float], ...]:\n    \"\"\"Translate a bounded ordered profile along +X without external state.\"\"\"\n    if len(points_mm) > MAXIMUM_POINTS:\n        raise ValueError(\"profile exceeds the declared point bound\")\n    if not abs(distance_mm) <= MAXIMUM_ABSOLUTE_DISTANCE_MM:\n        raise ValueError(\"offset distance must be finite and bounded\")\n    if not all(\n        abs(x) <= MAXIMUM_ABSOLUTE_COORDINATE_MM\n        and abs(y) <= MAXIMUM_ABSOLUTE_COORDINATE_MM\n        for x, y in points_mm\n    ):\n        raise ValueError(\"profile coordinates must be finite and bounded\")\n    return tuple((x + distance_mm, y) for x, y in points_mm)\n"
+      },
+      "metadata": {
+        "artifact_ids": [
+          "plugin-manifest-record",
+          "plugin-measurement-report",
+          "plugin-produced-profile",
+          "plugin-test-report"
+        ],
+        "artifacts": "pass",
+        "compile": "pass",
+        "diagnostics": [
+          "forbidden import: socket"
+        ],
+        "evidence": "pass",
+        "execution": "pass",
+        "model_identity": "cerebras/gpt-oss-120b",
+        "parent_candidate": "policy-rejected",
+        "preserve_requirements": [
+          "REQ-PLUGIN-OFFSET-001"
+        ],
+        "prompt_identity": "compiler-repair",
+        "prompt_version": "1.0.0",
+        "purpose": "remove the forbidden import with a one-file deterministic repair",
+        "requirements_expected_to_change": [
+          "REQ-PLUGIN-OFFSET-001"
+        ],
+        "source_policy": "pass",
+        "tests": "pass",
+        "timestamp": "2026-07-26T16:02:00Z"
+      }
+    }
+  ],
+  "checkpoints": [
+    {
+      "artifact_ids": [
+        "plugin-manifest-record",
+        "plugin-measurement-report",
+        "plugin-produced-profile",
+        "plugin-test-report"
+      ],
+      "blocked_nodes": [],
+      "cache_state": {
+        "plugin-capability-test": {
+          "artifact": "plugin-test-report",
+          "valid": true
+        },
+        "plugin-profile-build": {
+          "artifact": "plugin-produced-profile",
+          "valid": true
+        }
+      },
+      "cancelled": false,
+      "checkpoint_name": "post-plugin-acceptance",
+      "completed_nodes": [
+        "source-policy-repair",
+        "plugin-compile",
+        "plugin-unit-test",
+        "plugin-adversarial-test",
+        "plugin-capability-test",
+        "plugin-profile-build",
+        "plugin-measurement"
+      ],
+      "open_diagnostics": [],
+      "pending_nodes": [
+        "package-export"
+      ],
+      "plugin_registrations": [
+        {
+          "content_artifact_id": "plugin-manifest-record",
+          "plugin_id": "project-profile-offset",
+          "revoked": false,
+          "scope": "workspace",
+          "sdk_version": "1.0.0",
+          "version": "1.0.0"
+        }
+      ],
+      "remaining_budgets": {
+        "model_calls": 1,
+        "wall_seconds": 30
+      },
+      "requirement_status": {
+        "REQ-PLUGIN-OFFSET-001": "pass"
+      },
+      "source_candidate": "minimal-repair",
+      "timestamp": "2026-07-26T16:06:00Z"
+    }
+  ],
+  "demonstrated_capabilities": [
+    "checkpoint-resume",
+    "deterministic-export",
+    "minimal-successful-repair",
+    "project-local-plugin",
+    "retained-failed-candidate"
+  ],
+  "description": "A policy-rejected project plugin retained before a one-file passing repair and checkpoint.",
+  "expected": {
+    "accepted_source_content_hash": "dc20dcd52a1b05790e382e40ae803af04d3973c9aba6d2b0a85f60aefe17548b",
+    "accepted_source_revision": "revision-b9827f291b98ef840f1bb1d8",
+    "checkpoint_ids": {
+      "post-plugin-acceptance": "checkpoint-1528691287d27701971ec641"
+    },
+    "export_sha256": "3087ea474226cc16ea2fdcebae5e00fba96435e091a3f5fd6259a70ac75c04ce",
+    "failed_source_revisions": [
+      "revision-94c4a024d9a0514c6b063304"
+    ],
+    "important_artifact_hashes": {
+      "plugin-manifest-record": "f6ab1b81e6b3703e3044853ce4c40c6ab97ec7311eafc65c0ec1de76e407efed",
+      "plugin-measurement-report": "07b77223375032692bf84eb9b2f2c9762be155332afa361664ffed7768cc312f",
+      "plugin-policy-diagnostic": "ec5d55c7511d819f344e68d586e822371f58d5e079383ace4182783b6356a9ce",
+      "plugin-produced-profile": "8ccfbe5315b5e19251c4af8f68e6196d27e1e93c360920af065acdb5e4a9e800",
+      "plugin-test-report": "117922a6f1eb46ccf345ad516883ad940e4b07a572cb0c49aa8ad959f36ad43f"
+    },
+    "root_content_hash": "ac4812de6ef0a4364a2ebdbb874e18f8346df3f743939c973027d9ee5c189947"
+  },
+  "sample_id": "plugin-repair-and-resume",
+  "schema": "lattice.generated-engineering-sample/v1",
+  "workspace": {
+    "created_at": "2026-07-26T16:00:00Z",
+    "design_state": {
+      "generated_plugins": [
+        {
+          "capability": "profile-x-offset",
+          "entry_point": "source/plugins/profile_offset.py:offset_profile",
+          "id": "project-profile-offset",
+          "network": "denied",
+          "permissions": [],
+          "scope": "workspace",
+          "sdk_version": "1.0.0",
+          "version": "1.0.0"
+        }
+      ],
+      "parameters": [
+        {
+          "id": "profile-offset-distance",
+          "maximum": 10.0,
+          "minimum": -10.0,
+          "unit": "mm",
+          "value": 2.0
+        }
+      ],
+      "requirements": [
+        {
+          "id": "REQ-PLUGIN-OFFSET-001",
+          "statement": "The project-local operation shall translate every ordered profile point by exactly 2.0 mm along +X.",
+          "verification_method": "test"
+        }
+      ],
+      "revision": "design-plugin-repair-001",
+      "schema": "lattice.sample-design-state/v1"
+    },
+    "model_routes": {
+      "compiler-repair": {
+        "model": "gpt-oss-120b",
+        "provider": "cerebras",
+        "route_version": "1.0.0"
+      },
+      "engineering_author": {
+        "model": "gpt-oss-120b",
+        "provider": "cerebras",
+        "route_version": "1.0.0"
+      }
+    },
+    "project_id": "project-plugin-composition",
+    "prompt_versions": {
+      "compiler-repair": "1.0.0",
+      "initial-implementation": "1.0.0"
+    },
+    "toolchain": {
+      "artifact_canonicalization": "json-v1",
+      "plugin_sdk": "1.0.0",
+      "python": "3.12",
+      "revision": "sample-toolchain-001"
+    },
+    "workspace_id": "workspace-sample-plugin-repair"
+  }
+}

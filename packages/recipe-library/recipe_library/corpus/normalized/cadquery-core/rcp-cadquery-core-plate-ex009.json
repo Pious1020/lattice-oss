@@ -1,0 +1,93 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "cadquery_core_example",
+    "planar_mount",
+    "plate",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "cadquery_core_example",
+      "plate"
+    ],
+    "interface_kinds": [
+      "planar_mount"
+    ],
+    "part_family": "plate",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Ex009 Polylines",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "26e2de77c62facfa936f62cea539a80d72fb126a83420ee62ae077d955674a0f",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 1,
+    "marker": "import cadquery as cq",
+    "numeric_literals_seen": 20,
+    "top_level_assignments_seen": 3
+  },
+  "parameters": [
+    {
+      "default": 4.0,
+      "key": "hole_diameter_mm",
+      "kind": "number",
+      "maximum": 20.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 17.28,
+      "key": "hole_spacing_mm",
+      "kind": "number",
+      "maximum": 100.0,
+      "minimum": 4.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 64.8,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 400.0,
+      "minimum": 10.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 4.0,
+      "key": "thickness_mm",
+      "kind": "number",
+      "maximum": 30.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 43.2,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 400.0,
+      "minimum": 10.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/Ex009_Polylines.py",
+  "raw_sha256": "c8a2915ddd9e2cbea16ea28e599ffc2b7798eac6a236d3a3c44e068b64d126c5",
+  "recipe_id": "rcp-cadquery-core-plate-ex009",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cadquery-core",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "3e34909cee8e595b4ff69b5350a0f90f9e6466c4",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

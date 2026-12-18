@@ -1,0 +1,94 @@
+{
+  "schema_version": "contextfish-shadow-hash-vector.v1",
+  "snapshot": {
+    "attachment_hashes": [
+      {
+        "media_type": "application/json",
+        "sha256": "31c233ca89b6adb8a0dcf631fe0fe25d819db8767dcd0c56942a479791a56325",
+        "size_bytes": 17
+      },
+      {
+        "media_type": "model/step",
+        "sha256": "443fa6adb700482b23f6e37ccc7c0fdca0e95e8ebc2d94535cc84bdc866e64d8",
+        "size_bytes": 512
+      }
+    ],
+    "descriptors": [
+      {
+        "action_id": "alpha.inspect",
+        "approval_required": false,
+        "category": "inspection",
+        "produced_artifact_types": [
+          "metadata"
+        ],
+        "provider_id": "provider.local",
+        "required_capabilities": [],
+        "required_containment": "contained",
+        "required_evidence": [
+          "inspection"
+        ],
+        "risk_class": "low",
+        "timeout_milliseconds": 1250,
+        "tool_id": "alpha.inspect",
+        "tool_version": "1.2.3"
+      },
+      {
+        "action_id": "zeta.verify",
+        "approval_required": true,
+        "category": "validation",
+        "produced_artifact_types": [
+          "evidence",
+          "report"
+        ],
+        "provider_id": "provider.validation",
+        "required_capabilities": [
+          "filesystem",
+          "network"
+        ],
+        "required_containment": "strong",
+        "required_evidence": [
+          "provenance",
+          "validity"
+        ],
+        "risk_class": "high",
+        "timeout_milliseconds": 12345,
+        "tool_id": "zeta.verify",
+        "tool_version": "2.0.0"
+      }
+    ],
+    "facts": [
+      {
+        "fact_sha256": "346585f8b5a80c0d1d654ae5bc5e784b140973fd9c3e65b6ebf2692a5c228997",
+        "item_count": 1,
+        "value_kind": "boolean"
+      },
+      {
+        "fact_sha256": "dc02b15374531c218e1662cb12ee904888f442879ffacd50ebd79d86de4f1532",
+        "item_count": 3,
+        "value_kind": "array"
+      }
+    ],
+    "policy_version": "contextfish-policy@1",
+    "registry_fingerprint": "5e853635e4a7bd04e3b6250c4940bcec9a10b7293e91612b45fa8d24d90edecd",
+    "request_sha256": "c22abca8353dbed8fe82ab246184e28e1f2e3f4a69ff9980732866762bea6c67",
+    "requirements": [
+      {
+        "kind": "owner",
+        "requirement_id": "req-alpha",
+        "source_sha256": "79296ad0adb6a242f9d900edfb2825be69affab0c65f535c822af5b3e79fe73c",
+        "status": "locked",
+        "text_sha256": "4f816f02c875d483cdc223960f86b76f2fa78521d4e95ea27bc94a24b876f94a"
+      },
+      {
+        "kind": "safety",
+        "requirement_id": "req-zeta",
+        "source_sha256": "f0a624961fb9ae6ccda4b414c1aa8893d72eaddabfb221c4d7bfff5098836c0f",
+        "status": "active",
+        "text_sha256": "90805e3ff6643178a71dae571ad851f2869ec12d1ee4fa050d2d841bbed1ca8e"
+      }
+    ],
+    "schema_version": "contextfish-shadow-request.v1"
+  },
+  "expected_world_sha256": "e7c852db6b184ada669596b383d59e12b879abbe9e205de9627ee67671dd1c69",
+  "expected_policy_sha256": "f5388c5ccbc9c0e1f70f0bc83bfe9adea37188831ad100de748ae13edffeb18e"
+}

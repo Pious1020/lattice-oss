@@ -1,0 +1,27 @@
+LATTICE WINDOWS DEVELOPER PACKAGE PREREQUISITES
+
+To run:
+- A fully updated 64-bit Windows 11 system on x64 hardware.
+- The Microsoft Visual C++ Redistributable for Visual Studio 2015-2022 (x64).
+- A current vendor GPU driver with Direct3D 12 support.
+- Enough local space for project files, imported STL data, and saved artifacts.
+- For connected work, a separately managed Lattice API reachable at the
+  address configured in the app (http://127.0.0.1:8000 by default).
+
+Rust, Visual Studio, Git, uv, and Python are not needed merely to run the
+packaged executable. Python is not needed for offline STL import.
+
+To build from source:
+- Git.
+- Visual Studio 2022 Build Tools with "Desktop development with C++", the
+  x64 MSVC toolset, and a Windows 11 SDK.
+- rustup with Rust 1.88.0 for x86_64-pc-windows-msvc, including rustfmt and
+  Clippy. Use the repository lockfiles; do not update dependencies to build.
+
+Known limitation: repository-local API startup is not native-Windows capable
+yet because Python history locking uses fcntl and worker containment uses POSIX
+process groups. WSL, a container, or another POSIX host may run the API only as
+an explicitly external service. The app does not own or terminate that service.
+
+Backend credentials belong to the separately managed backend. Do not put any
+credential in this package, a .latticewin project, screenshots, or test logs.

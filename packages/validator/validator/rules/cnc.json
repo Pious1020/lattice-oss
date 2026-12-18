@@ -1,0 +1,9 @@
+{
+  "process": "CNC",
+  "min_wall_mm": 1.0,
+  "min_hole_dia_mm": 2.0,
+  "max_overhang_deg": null,
+  "min_internal_radius_mm": 2.0,
+  "min_feature_mm": 1.0,
+  "notes": "CNC Milling radius-driven standard rules"
+}

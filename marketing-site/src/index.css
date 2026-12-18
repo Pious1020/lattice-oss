@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+/* Pairing switched to Sui's typography system (2026-07): Sui's real face is
+   TWK Everett (commercial); Sui's own brand guide prescribes Inter as the
+   substitute and DM Mono for monospace — that substitution is what ships
+   here. Everett typesetting rules applied site-wide: Regular (400) as the
+   primary weight (hierarchy via size/space; Medium only where size alone
+   fails, e.g. small buttons), headline tracking ~-0.05em (looser -0.02em at
+   body sizes), display leading 96–100%, body leading 140%. */
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/dm-mono/400.css";
+@import "@fontsource/dm-mono/500.css";
+
+/* Machined Warm Neutral — locked palette, see
+   "Lattice Website - Fable 5 Master Prompt.md" Part A. */
+:root {
+  --base: #F7F5F2;
+  --base-dark: #14120F;
+  --accent: #B5651D;
+  --mid-dark: #3B3530;
+  --mid-warm: #8A8175;
+
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'DM Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Everett typesetting tokens (Sui brand-guide rules) */
+  --track-display: -0.05em; /* headlines / display sizes */
+  --track-body: -0.02em;    /* body sizes */
+  --leading-display: 0.98;  /* display leading 96–100% */
+  --leading-body: 1.4;      /* body leading 140% */
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { min-height: 100%; }
+
+/* Lenis owns smooth scrolling — keep the browser's out of the way. */
+html { scroll-behavior: auto; }
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+
+body {
+  margin: 0;
+  background: var(--base);
+  color: var(--base-dark);
+  font-family: var(--font-sans);
+  /* Everett body rules: 140% leading, -0.02em tracking at body sizes. */
+  letter-spacing: var(--track-body);
+  line-height: var(--leading-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Display type — Everett rules: Regular weight, ~-0.05em tracking,
+   96–100% leading. Size/space carry hierarchy, not weight. */
+.type-display {
+  font-weight: 400;
+  letter-spacing: var(--track-display);
+  line-height: var(--leading-display);
+}
+
+/* Body type — Everett rules at body sizes. Needed as a class (not just the
+   body-element default) because Tailwind's text-* utilities set their own
+   line-height; this unlayered rule wins the cascade over @layer utilities. */
+.type-body {
+  letter-spacing: var(--track-body);
+  line-height: var(--leading-body);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: normal; /* mono readouts set their own tracking */
+}
+
+::selection { background: var(--accent); color: var(--base); }
+
+/* Element resets live in the base layer so Tailwind utilities (layered
+   higher) can still override them — unlayered rules would beat every
+   utility class in v4's cascade-layer order. */
+@layer base {
+  a { color: inherit; }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+}
+
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* Precise underline-wipe for text links (spec: never a color change alone). */
+.link-wipe {
+  position: relative;
+  cursor: pointer;
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.35s ease;
+  padding-bottom: 2px;
+}
+.link-wipe:hover,
+.link-wipe:focus-visible { background-size: 100% 1px; }
+@media (prefers-reduced-motion: reduce) {
+  .link-wipe { transition: none; }
+}
+
+/* Blinking block cursor for TypeText — opacity keyframe only (GPU-cheap),
+   steps() so it blinks like a real terminal caret rather than fading. */
+.type-cursor {
+  display: inline-block;
+  width: 0.55em;
+  height: 1em;
+  margin-left: 0.12em;
+  vertical-align: text-bottom;
+  background: currentColor;
+  animation: cursor-blink 1.06s steps(2, jump-none) infinite;
+}
+@keyframes cursor-blink {
+  0% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .type-cursor { animation: none; opacity: 1; }
+}
+
+/* Glare sweep on hover — inspired by react-bits' GlareHover, reimplemented
+   as a TRANSFORM-only skewed strip (the original animates background-position,
+   which repaints per frame; transforms composite on the GPU — this machine
+   needs that). Functional feedback only: runs once per hover, no ambient loop. */
+.glare-card {
+  position: relative;
+  overflow: hidden;
+}
+.glare-card::after {
+  content: "";
+  position: absolute;
+  inset: -20% auto -20% 0;
+  width: 45%;
+  background: linear-gradient(
+    100deg,
+    transparent 0%,
+    rgba(181, 101, 29, 0.10) 45%,
+    rgba(247, 245, 242, 0.16) 50%,
+    rgba(181, 101, 29, 0.10) 55%,
+    transparent 100%
+  );
+  transform: translateX(-140%) skewX(-14deg);
+  pointer-events: none;
+  transition: none;
+}
+.glare-card:hover::after {
+  transform: translateX(340%) skewX(-14deg);
+  transition: transform 0.85s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .glare-card::after { display: none; }
+}
+
+/* Fine static grain over dark sections (bymonolog.com pattern) — texture,
+   not motion; costs nothing against the one-signature-moment budget. */
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.05;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Timeline glyph stroke draw-in: every path/ellipse is normalized to
+   pathLength=1 (set in Glyph), so dashoffset 1 -> 0 draws the full stroke.
+   Staggered slightly per shape via nth-of-type for a hand-drawn feel. */
+.glyph-draw path,
+.glyph-draw ellipse {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 0.9s ease 0.1s;
+}
+.glyph-draw path:nth-of-type(2), .glyph-draw ellipse:nth-of-type(2) { transition-delay: 0.3s; }
+.glyph-draw path:nth-of-type(3), .glyph-draw ellipse:nth-of-type(3) { transition-delay: 0.5s; }
+.glyph-draw path:nth-of-type(4), .glyph-draw ellipse:nth-of-type(4) { transition-delay: 0.7s; }
+.glyph-draw.drawn path,
+.glyph-draw.drawn ellipse {
+  stroke-dashoffset: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .glyph-draw path, .glyph-draw ellipse { transition: none; stroke-dashoffset: 0; }
+}

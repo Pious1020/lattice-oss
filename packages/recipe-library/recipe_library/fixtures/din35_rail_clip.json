@@ -1,0 +1,27 @@
+{
+  "recipe_id": "fixture.din35_rail_clip",
+  "name": "DIN-35 Rail Clip",
+  "description": "DIN-35 top-hat rail clip with a rigid hook, segmented cantilever catches, and snap-fit lead-ins.",
+  "category": "fixtures/rail_adapters",
+  "module": "din35_rail_clip",
+  "function": "build",
+  "parameters": {
+    "clip_length": {"type": "number", "default": 45.0, "minimum": 15.0, "maximum": 180.0, "unit": "mm"},
+    "plate_thickness": {"type": "number", "default": 4.0, "minimum": 2.0, "maximum": 12.0, "unit": "mm"},
+    "rail_width": {"type": "number", "default": 35.0, "minimum": 34.5, "maximum": 35.5, "unit": "mm"},
+    "rail_height": {"type": "number", "default": 7.5, "minimum": 5.0, "maximum": 16.0, "unit": "mm"},
+    "rail_clearance": {"type": "number", "default": 0.4, "minimum": 0.15, "maximum": 1.5, "unit": "mm"},
+    "wall_thickness": {"type": "number", "default": 2.2, "minimum": 1.2, "maximum": 5.0, "unit": "mm"},
+    "hook_depth": {"type": "number", "default": 9.0, "minimum": 5.8, "maximum": 24.0, "unit": "mm"},
+    "fixed_hook_engagement": {"type": "number", "default": 2.0, "minimum": 0.5, "maximum": 5.0, "unit": "mm"},
+    "catch_engagement": {"type": "number", "default": 2.0, "minimum": 0.5, "maximum": 5.0, "unit": "mm"},
+    "catch_thickness": {"type": "number", "default": 1.4, "minimum": 0.8, "maximum": 5.0, "unit": "mm"},
+    "catch_tab_count": {"type": "integer", "default": 2, "minimum": 1, "maximum": 6},
+    "catch_tab_width": {"type": "number", "default": 10.0, "minimum": 4.0, "maximum": 160.0, "unit": "mm"},
+    "tab_relief": {"type": "number", "default": 2.0, "minimum": 0.8, "maximum": 8.0, "unit": "mm"},
+    "side_overhang": {"type": "number", "default": 3.0, "minimum": 0.0, "maximum": 20.0, "unit": "mm"}
+  },
+  "validation": {"policy": "coerce_and_clamp", "standard_interface": "DIN35"},
+  "feature_tags": ["adapter_mounting_face", "din35_interface_faces", "fixed_hook_faces", "flexible_catch_tabs"],
+  "tags": ["din-rail", "din35", "snap-fit", "clip", "catch-tab", "parametric"]
+}

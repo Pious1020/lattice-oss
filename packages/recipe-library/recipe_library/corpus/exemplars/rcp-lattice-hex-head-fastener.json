@@ -1,0 +1,50 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "bolt",
+    "fastener",
+    "flanged",
+    "head",
+    "hex",
+    "hexagonal",
+    "pin",
+    "screw",
+    "shaft",
+    "stud"
+  ],
+  "compatibility": {
+    "features": [
+      "bolt",
+      "fastener",
+      "flanged",
+      "head",
+      "hex",
+      "hexagonal",
+      "pin",
+      "screw",
+      "shaft",
+      "stud"
+    ],
+    "interface_kinds": [],
+    "part_family": "hex",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Hex Head Fastener With Shank",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "727db35c7b7bc7fc78365708c2bc4ab9128417ad296fc12c04b6039f5d6b6dad",
+  "parameters": [],
+  "raw_path": "lattice-authored/rcp-lattice-hex-head-fastener.py",
+  "raw_sha256": "727db35c7b7bc7fc78365708c2bc4ab9128417ad296fc12c04b6039f5d6b6dad",
+  "recipe_id": "rcp-lattice-hex-head-fastener",
+  "retrieval_date": "2026-08-06",
+  "source_name": "lattice-rich",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "n/a",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

@@ -1,0 +1,19 @@
+{
+  "key": "extrusion-2020-v1",
+  "name": "2020 Aluminum Extrusion",
+  "kind": "standard",
+  "bbox_mm": [20.0, 20.0, 1000.0],
+  "mass_g": 500.0,
+  "datasheet_url": "https://www.misumi-ec.com/vona2/detail/110300466140/",
+  "interfaces": [
+    {
+      "name": "face",
+      "kind": "plane_contact",
+      "spec": {
+        "origin_in_frame": [0.0, 0.0, 0.0],
+        "normal": [0.0, 0.0, 1.0]
+      },
+      "mates_with_kinds": ["plane_contact"]
+    }
+  ]
+}

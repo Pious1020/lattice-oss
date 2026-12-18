@@ -1,0 +1,42 @@
+rules:
+  - id: design-intent-mil-finger-access
+    principle: "A push-button access opening admits a finger to the first joint."
+    operator: variant_minimum
+    fact: ergonomic_clearances
+    item_kind: finger_access
+    variant_field: handwear
+    default_variant: bare
+    value_field: diameter_mm
+    thresholds:
+      bare: 32
+      gloved: 38
+    severity: hard
+    suggested_fix: "Increase the access diameter for the intended handwear condition."
+    citation: "MIL-STD-1472H figure 57, local extract data/references/MIL-STD-1472H-ergonomic-clearance-sections.pdf; source: https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=36903"
+  - id: design-intent-mil-test-point-clearance
+    principle: "A maintenance test point has clearance for the intended hand condition."
+    operator: variant_minimum
+    fact: ergonomic_clearances
+    item_kind: test_point
+    variant_field: handwear
+    default_variant: bare
+    value_field: clearance_mm
+    thresholds:
+      bare: 19
+      gloved: 75
+    severity: hard
+    suggested_fix: "Move the test point or enlarge the surrounding service volume."
+    citation: "MIL-STD-1472H section 5.9.17.6, local extract data/references/MIL-STD-1472H-ergonomic-clearance-sections.pdf; source: https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=36903"
+  - id: design-intent-mil-handle-clearance
+    principle: "A carrying handle or grasp area clears nearby obstructions during handling."
+    operator: variant_minimum
+    fact: ergonomic_clearances
+    item_kind: handle_obstruction
+    variant_field: condition
+    default_variant: handling
+    value_field: clearance_mm
+    thresholds:
+      handling: 50
+    severity: hard
+    suggested_fix: "Relocate the handle or obstruction to provide 50 mm of handling clearance."
+    citation: "MIL-STD-1472H section 5.20.7.2.1, local extract data/references/MIL-STD-1472H-ergonomic-clearance-sections.pdf; source: https://quicksearch.dla.mil/qsDocDetails.aspx?ident_number=36903"

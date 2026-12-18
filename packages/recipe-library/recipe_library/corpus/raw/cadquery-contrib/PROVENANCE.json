@@ -1,0 +1,13 @@
+{
+  "commit": "06b5e50a87fcf6808859f33d84e224fce675f8d7",
+  "files": {
+    "examples/Involute_Gear.py": "c47cef91ff62ee11588fc02c801ba54dbca101caef2b90c99047f3fb66836668",
+    "examples/Parametric_Enclosure.py": "60c7eaf2a6952ce0ba79d6d3fb288ff08595f7bd56d2915fad3480bf7371d654",
+    "examples/cylindrical_gear.py": "56aa6fa5e2ee22b61ef30b40f1d7a18188b9dea3c7308c1dd81e4af3f49f4f98"
+  },
+  "license_file": "LICENSE",
+  "license_sha256": "0dd93e201cf91d40062fcddb15e8122f09acdc0b37ec06e75efbe9762ea8b713",
+  "license_spdx": "MIT",
+  "retrieval_date": "2026-07-14",
+  "upstream_url": "https://github.com/CadQuery/cadquery-contrib"
+}

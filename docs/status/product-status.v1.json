@@ -1,0 +1,2955 @@
+{
+  "schema_version": "1.0.0",
+  "status_id": "lattice-product-status-2026-07-26-universal-mechanical-engineering",
+  "status_anchor": {
+    "product_commit": "b30248387f8e61878a9e420eb73cc143991cf760",
+    "binding_rule": "The exact commit is the last status-relevant product/runtime commit. Documentation-only descendants are valid only while the listed runtime pathspecs have no committed diff from this anchor and no staged, unstaged, or untracked changes.",
+    "runtime_pathspecs": [
+      ".github/workflows/native.yml",
+      ".github/workflows/windows-desktop.yml",
+      "apps/api",
+      "apps/macos",
+      "apps/signup",
+      "apps/web",
+      "apps/windows",
+      "contracts",
+      "crates",
+      "docs/status/status_tool.py",
+      "examples",
+      "packages",
+      "pyproject.toml",
+      "scripts",
+      "tests/ci_contracts/test_native_ci.py",
+      "uv.lock"
+    ],
+    "required_product_paths": [
+      ".github/workflows/native.yml",
+      ".github/workflows/windows-desktop.yml",
+      "apps/api/api/assistant.py",
+      "apps/api/api/config.py",
+      "apps/api/api/deep_research.py",
+      "apps/api/api/deep_research_backend.py",
+      "apps/api/api/goal3_services.py",
+      "apps/api/api/history.py",
+      "apps/api/api/history_remote.py",
+      "apps/api/api/main.py",
+      "apps/api/api/research.py",
+      "apps/api/tests/test_assistant_transport.py",
+      "apps/api/tests/test_cp05_parent_state_iteration.py",
+      "apps/api/tests/test_deep_research_api.py",
+      "apps/api/tests/test_deep_research_backend.py",
+      "apps/api/tests/test_deep_research_main.py",
+      "apps/api/tests/test_design_history_api.py",
+      "apps/api/tests/test_goal3_services.py",
+      "apps/api/tests/test_remote_design_history_api.py",
+      "apps/api/tests/test_universal_lifecycle_api.py",
+      "apps/macos/Cargo.toml",
+      "apps/macos/crates/lattice-core/src/assistant.rs",
+      "apps/macos/crates/lattice-core/src/client.rs",
+      "apps/macos/crates/lattice-core/src/lib.rs",
+      "apps/macos/crates/lattice-core/src/models.rs",
+      "apps/macos/crates/lattice-core/tests/client_contract.rs",
+      "apps/macos/crates/lattice-core/tests/coordinator_contract.rs",
+      "apps/macos/crates/lattice-core/tests/fixtures/engineering_program.json",
+      "apps/macos/crates/lattice-swift-bridge/src/protocol.rs",
+      "apps/macos/crates/lattice-swift-bridge/src/runtime.rs",
+      "apps/macos/crates/lattice-swift-bridge/tests/assistant_vertical_smoke.rs",
+      "apps/macos/crates/lattice-swift-bridge/tests/history_vertical_smoke.rs",
+      "apps/macos/proof/goal09/16-design-history-large-light.png",
+      "apps/macos/proof/goal09/17-history-restore-regeneration-large-light.png",
+      "apps/macos/proof/goal09/18-history-diverged-remote-narrow-dark.png",
+      "apps/macos/proof/goal09/19-history-operation-cancellation-medium-light.png",
+      "apps/macos/proof/goal09/20-history-merge-conflict-accessibility-large.png",
+      "apps/macos/proof/ume-engineering-program/README.md",
+      "apps/macos/proof/ume-engineering-program/native-engineering-program-fixture.png",
+      "apps/macos/swift/Sources/App/ChatModels.swift",
+      "apps/macos/swift/Sources/App/HistoryModels.swift",
+      "apps/macos/swift/Sources/App/HistoryReducer.swift",
+      "apps/macos/swift/Sources/App/ProjectModels.swift",
+      "apps/macos/swift/Sources/App/WorkspaceStore+History.swift",
+      "apps/macos/swift/Sources/App/WorkspaceStore+RuntimeEvents.swift",
+      "apps/macos/swift/Sources/Bridge/BridgeHistoryDecoder.swift",
+      "apps/macos/swift/Sources/Bridge/BridgeModels.swift",
+      "apps/macos/swift/Sources/Views/DesignMapSidebar.swift",
+      "apps/macos/swift/Sources/Views/EvidenceInspector.swift",
+      "apps/macos/swift/Sources/Views/HistoryWorkspaceView.swift",
+      "apps/macos/swift/Tests/Goal9StateFixtureSuite.swift",
+      "apps/signup/handler.js",
+      "apps/web/vendor/manifest.json",
+      "apps/windows/Cargo.toml",
+      "apps/windows/src/runtime.rs",
+      "apps/windows/src/ui.rs",
+      "apps/windows/src/viewport.rs",
+      "apps/windows/tests/runtime_contract.rs",
+      "contracts/mechanical-engineering-competencies.v1.json",
+      "contracts/universal-engineering.v1.schema.json",
+      "crates/contextfish/Cargo.lock",
+      "crates/contextfish/Cargo.toml",
+      "crates/contextfish/THIRD_PARTY_LICENSES.json",
+      "crates/contextfish/benches/incremental_identity.rs",
+      "crates/contextfish/src/bench.rs",
+      "crates/contextfish/src/board.rs",
+      "crates/contextfish/src/compiler.rs",
+      "crates/contextfish/src/eval.rs",
+      "crates/contextfish/src/identity.rs",
+      "crates/contextfish/src/ledger.rs",
+      "crates/contextfish/src/lib.rs",
+      "crates/contextfish/src/main.rs",
+      "crates/contextfish/src/model.rs",
+      "crates/contextfish/src/protocol.rs",
+      "crates/contextfish/src/search.rs",
+      "crates/contextfish/tests/cli_e2e.rs",
+      "crates/contextfish/tests/fixtures/shadow-hash-vector.json",
+      "docs/status/status_tool.py",
+      "examples/universal-engineering-programs/README.md",
+      "examples/universal-engineering-programs/provider_free_demo.py",
+      "packages/advanced-cad/advanced_cad/runtime_provider.py",
+      "packages/agent-orchestrator/agent_orchestrator/__init__.py",
+      "packages/agent-orchestrator/agent_orchestrator/approval_gates.py",
+      "packages/agent-orchestrator/agent_orchestrator/cad_verification.py",
+      "packages/agent-orchestrator/agent_orchestrator/calculation_services.py",
+      "packages/agent-orchestrator/agent_orchestrator/capability_acquisition.py",
+      "packages/agent-orchestrator/agent_orchestrator/contextfish_shadow.py",
+      "packages/agent-orchestrator/agent_orchestrator/coordinator.py",
+      "packages/agent-orchestrator/agent_orchestrator/deep_research/__init__.py",
+      "packages/agent-orchestrator/agent_orchestrator/deep_research/contracts.py",
+      "packages/agent-orchestrator/agent_orchestrator/deep_research/coordinator.py",
+      "packages/agent-orchestrator/agent_orchestrator/deep_research/journal.py",
+      "packages/agent-orchestrator/agent_orchestrator/deep_research/ledger.py",
+      "packages/agent-orchestrator/agent_orchestrator/deep_research/production.py",
+      "packages/agent-orchestrator/agent_orchestrator/deep_research/prompt_suite.py",
+      "packages/agent-orchestrator/agent_orchestrator/engineering_lifecycle.py",
+      "packages/agent-orchestrator/agent_orchestrator/full_plan.py",
+      "packages/agent-orchestrator/agent_orchestrator/production.py",
+      "packages/agent-orchestrator/agent_orchestrator/prompts/v1/document_analyst.md",
+      "packages/agent-orchestrator/agent_orchestrator/prompts/v1/lead.md",
+      "packages/agent-orchestrator/agent_orchestrator/prompts/v1/manifest.json",
+      "packages/agent-orchestrator/agent_orchestrator/prompts/v1/source_scout.md",
+      "packages/agent-orchestrator/agent_orchestrator/prompts/v1/strategist.md",
+      "packages/agent-orchestrator/agent_orchestrator/prompts/v1/synthesizer.md",
+      "packages/agent-orchestrator/agent_orchestrator/prompts/v1/verifier.md",
+      "packages/agent-orchestrator/agent_orchestrator/research_documents.py",
+      "packages/agent-orchestrator/agent_orchestrator/tool_discovery.py",
+      "packages/agent-orchestrator/agent_orchestrator/verification_adapters.py",
+      "packages/agent-orchestrator/tests/test_assistant_coordinator.py",
+      "packages/agent-orchestrator/tests/test_calculation_services.py",
+      "packages/agent-orchestrator/tests/test_capability_acquisition.py",
+      "packages/agent-orchestrator/tests/test_contextfish_shadow.py",
+      "packages/agent-orchestrator/tests/test_deep_research_contracts.py",
+      "packages/agent-orchestrator/tests/test_deep_research_coordinator.py",
+      "packages/agent-orchestrator/tests/test_deep_research_journal.py",
+      "packages/agent-orchestrator/tests/test_deep_research_production.py",
+      "packages/agent-orchestrator/tests/test_engineering_lifecycle.py",
+      "packages/agent-orchestrator/tests/test_production_tools.py",
+      "packages/agent-orchestrator/tests/test_provider_free_demo.py",
+      "packages/agent-orchestrator/tests/test_research_documents.py",
+      "packages/agent-orchestrator/tests/test_tool_discovery.py",
+      "packages/cad-feature-tools/cad_feature_tools/provider.py",
+      "packages/cad-runner/cad_runner/containment.py",
+      "packages/cad-runner/cad_runner/containment_darwin.py",
+      "packages/cad-runner/cad_runner/containment_linux.py",
+      "packages/cad-runner/cad_runner/runner.py",
+      "packages/cad-runner/tests/test_containment.py",
+      "packages/common/common/envcheck.py",
+      "packages/common/tests/test_product_claim_hygiene.py",
+      "packages/common/tests/test_product_status.py",
+      "packages/design-planner/design_planner/__init__.py",
+      "packages/design-planner/design_planner/engineering_program.py",
+      "packages/design-planner/design_planner/universal_planner.py",
+      "packages/design-planner/tests/test_universal_planner_program.py",
+      "packages/design-state/design_state/__init__.py",
+      "packages/design-state/design_state/competencies.py",
+      "packages/design-state/design_state/engineering_program.py",
+      "packages/design-state/design_state/history.py",
+      "packages/design-state/design_state/remote_history.py",
+      "packages/design-state/design_state/store.py",
+      "packages/design-state/design_state/universal.py",
+      "packages/design-state/tests/test_engineering_program.py",
+      "packages/design-state/tests/test_git_history.py",
+      "packages/design-state/tests/test_remote_git_history.py",
+      "packages/design-state/tests/test_universal.py",
+      "packages/engineering-workspaces/engineering_workspaces/cam/provider.py",
+      "packages/engineering-workspaces/engineering_workspaces/provider.py",
+      "packages/engineering-workspaces/engineering_workspaces/render_tool.py",
+      "packages/engineering-workspaces/engineering_workspaces/static_stress/tool.py",
+      "packages/evals/cad_acceptance/v1/cad-acceptance-clarifications-v1.json",
+      "packages/evals/cad_acceptance/v1/cad-acceptance-corpus-v1.json",
+      "packages/evals/cad_acceptance/v1/cad-acceptance-oracles-v1.json",
+      "packages/evals/cad_acceptance/v1/cad-acceptance-variants-v1.json",
+      "packages/evals/cad_acceptance/v1/preflight-receipt.v1.json",
+      "packages/evals/cad_acceptance/v1/reference_gate.py",
+      "packages/evals/evals/__init__.py",
+      "packages/evals/evals/mechanical_evaluator.py",
+      "packages/evals/evals/universal_compositional.py",
+      "packages/evals/fixtures/contextbench/v1/PROVENANCE.json",
+      "packages/evals/fixtures/contextbench/v1/cases/01-git-cold-start.json",
+      "packages/evals/fixtures/contextbench/v1/cases/02-failing-test-root-cause.json",
+      "packages/evals/fixtures/contextbench/v1/cases/03-merged-open-branch.json",
+      "packages/evals/fixtures/contextbench/v1/cases/04-stale-handoff-current-truth.json",
+      "packages/evals/fixtures/contextbench/v1/cases/05-dependent-cache-invalidation.json",
+      "packages/evals/fixtures/contextbench/v1/cases/06-keyword-distractors.json",
+      "packages/evals/fixtures/contextbench/v1/cases/07-low-prior-mandatory.json",
+      "packages/evals/fixtures/contextbench/v1/cases/08-competing-hypotheses-multipv.json",
+      "packages/evals/fixtures/contextbench/v1/cases/09-forcing-quiescence.json",
+      "packages/evals/fixtures/contextbench/v1/cases/10-evidence-epoch-loop.json",
+      "packages/evals/fixtures/contextbench/v1/cases/11-ledger-duplicate-work.json",
+      "packages/evals/fixtures/contextbench/v1/cases/12-adversarial-inputs.json",
+      "packages/evals/fixtures/contextbench/v1/manifest.json",
+      "packages/evals/fixtures/contextbench/v1/oracles/01-git-cold-start.json",
+      "packages/evals/fixtures/contextbench/v1/oracles/02-failing-test-root-cause.json",
+      "packages/evals/fixtures/contextbench/v1/oracles/03-merged-open-branch.json",
+      "packages/evals/fixtures/contextbench/v1/oracles/04-stale-handoff-current-truth.json",
+      "packages/evals/fixtures/contextbench/v1/oracles/05-dependent-cache-invalidation.json",
+      "packages/evals/fixtures/contextbench/v1/oracles/06-keyword-distractors.json",
+      "packages/evals/fixtures/contextbench/v1/oracles/07-low-prior-mandatory.json",
+      "packages/evals/fixtures/contextbench/v1/oracles/08-competing-hypotheses-multipv.json",
+      "packages/evals/fixtures/contextbench/v1/oracles/09-forcing-quiescence.json",
+      "packages/evals/fixtures/contextbench/v1/oracles/10-evidence-epoch-loop.json",
+      "packages/evals/fixtures/contextbench/v1/oracles/11-ledger-duplicate-work.json",
+      "packages/evals/fixtures/contextbench/v1/oracles/12-adversarial-inputs.json",
+      "packages/evals/fixtures/universal-compositional/v1/manifest.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-01-unit-equivalence.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-02-scaling.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-03-load-reversal.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-04-limiting-case.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-05-requirement-change.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-06-material-change.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-07-tolerance-change.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-08-stale-evidence.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-09-corrupt-artifact.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-10-corrupt-import.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-11-nonconvergence.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-12-restart-resume.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-13-capability-acquisition.json",
+      "packages/evals/fixtures/universal-compositional/v1/oracles/uc-14-assembly-depth.json",
+      "packages/evals/tests/test_contextbench.py",
+      "packages/evals/tests/test_universal_compositional.py",
+      "packages/geometry-evidence/geometry_evidence/models.py",
+      "packages/geometry-evidence/geometry_evidence/physical.py",
+      "packages/model-router/model_router/clients/zai_client.py",
+      "packages/model-router/model_router/router.py",
+      "packages/model-router/tests/conftest.py",
+      "packages/model-router/tests/test_router.py",
+      "packages/model-router/tests/test_zai_client.py",
+      "packages/package-builder/package_builder/builder.py",
+      "packages/recipe-library/recipe_library/admission.py",
+      "packages/research-tools/pyproject.toml",
+      "packages/research-tools/research_tools/_pdf_worker.py",
+      "packages/research-tools/research_tools/client.py",
+      "packages/research-tools/research_tools/document_acquisition.py",
+      "packages/research-tools/research_tools/document_chunks.py",
+      "packages/research-tools/research_tools/document_contracts.py",
+      "packages/research-tools/research_tools/document_parser.py",
+      "packages/research-tools/research_tools/document_service.py",
+      "packages/research-tools/research_tools/provider.py",
+      "packages/research-tools/research_tools/search.py",
+      "packages/research-tools/tests/pdf_fixtures.py",
+      "packages/research-tools/tests/test_document_acquisition.py",
+      "packages/research-tools/tests/test_document_contracts_chunks.py",
+      "packages/research-tools/tests/test_document_parser_service.py",
+      "packages/research-tools/tests/test_search_reliability.py",
+      "packages/tool-runtime/tests/test_provider_schema_contract.py",
+      "packages/tool-runtime/tool_runtime/contracts.py",
+      "packages/tool-runtime/tool_runtime/registry.py",
+      "packages/tool-runtime/tool_runtime/runtime.py",
+      "packages/validator/validator/lifecycle.py",
+      "scripts/ci/native/run-history-vertical-smoke.sh",
+      "scripts/ci/native/run-linked-viewport-smoke.sh",
+      "scripts/ci/native/run-native.sh",
+      "tests/ci_contracts/test_native_ci.py"
+    ],
+    "runtime_inventory_sha256": "908443d4c56cbc517b0763cdccb4581889a6473493d7866f5e76ed5b94399ee4"
+  },
+  "category_definitions": {
+    "supported": "Implemented and covered by retained deterministic evidence for the stated scope; this is not a manufacturing or physical-release claim.",
+    "experimental": "Implemented for a bounded scope, but current live, physical, breadth, or release evidence is incomplete.",
+    "advisory_mockup": "May produce planning or illustrative output, but the result is not a canonical measured or released product.",
+    "unavailable": "Disabled, unconfigured, unsupported, or missing required evidence in the current snapshot.",
+    "future": "Planned or schema-defined only; not implemented as a current product capability."
+  },
+  "capabilities": [
+    {
+      "id": "native_macos_primary",
+      "name": "Native macOS application",
+      "category": "supported",
+      "scope": "The sole primary macOS surface is the packaged SwiftUI/AppKit application with one Assistant workspace, the Rust runtime, and the Rust-owned Metal viewport on macOS 26. Its evidence inspector includes typed, bounded projections of the universal engineering program, lifecycle, requirement/evidence truth, capability gaps and acquisition state, risks, configurations, and release boundaries while retaining the lossless sanitized JSON.",
+      "evidence_refs": [
+        "HANDOFF_2026-07-15_NATIVE_SECURITY_WAVE.md",
+        "apps/macos/HANDOFF_SWIFT_UI.md",
+        "apps/macos/HANDOFF_RUST_BRIDGE.md",
+        "apps/macos/crates/lattice-core/tests/fixtures/engineering_program.json",
+        "apps/macos/proof/ume-engineering-program/README.md",
+        "apps/macos/proof/ume-engineering-program/native-engineering-program-fixture.png",
+        "apps/macos/scripts/test-package-fixture.sh",
+        "apps/macos/swift/Tests/Goal9StateFixtureSuite.swift"
+      ],
+      "limitations": [
+        "The retained universal-engineering screenshot is an explicitly labeled deterministic fixture, not a live backend session, physical validation, or public-release approval."
+      ],
+      "release_gate": "pass_for_bounded_software_surface"
+    },
+    {
+      "id": "universal_mechanical_engineering_program",
+      "name": "Persistent universal mechanical engineering program",
+      "category": "experimental",
+      "scope": "Arbitrary general intake materializes one versioned open EngineeringProgram with canonical requirement, analysis, product-definition, claim/evidence, competency, capability, and notebook graphs. Fifteen immutable lifecycle checkpoints use exact-parent commands, stage-qualified current semantic record fingerprints, host-authenticated criterion/completion/obligation receipts, never-before-bound remediation record IDs, pinned StateStore generations and evaluator registries, bounded replay, and fail-closed physical/release authority.",
+      "evidence_refs": [
+        "contracts/mechanical-engineering-competencies.v1.json",
+        "contracts/universal-engineering.v1.schema.json",
+        "docs/architecture/universal-engineering-agent.md",
+        "docs/engineering/universal-mechanical-coverage.md",
+        "packages/agent-orchestrator/tests/test_engineering_lifecycle.py",
+        "packages/design-planner/tests/test_universal_planner_program.py",
+        "packages/design-state/tests/test_engineering_program.py"
+      ],
+      "limitations": [
+        "Retained proof is provider-free software-contract evidence. It does not establish live planning quality, arbitrary-system engineering breadth, external-solver validation, physical testing, manufacturing acceptance, specialist review, regulatory approval, or final human release.",
+        "The API evaluator trust registry is empty before privileged first use; a host-authenticated evaluator is required before semantic exit criteria can complete. Its first registry is then pinned per run and cannot be publicly provisioned or rotated.",
+        "Iteration intake does not yet branch or inherit the parent universal project."
+      ],
+      "release_gate": "provider_free_contract_and_persistence_evidence_only"
+    },
+    {
+      "id": "native_windows_internal",
+      "name": "Internal native Windows application",
+      "category": "experimental",
+      "scope": "A Rust/egui Windows desktop application consumes the shared typed core API, preserves run/history truth, and renders CAD through the native wgpu viewport. The committed Windows x64 workflow covers warnings-denied Rust, complete application and viewport tests, Job Object descendant teardown, release build, and an internal developer package contract.",
+      "evidence_refs": [
+        ".github/workflows/windows-desktop.yml",
+        "apps/windows/ARCHITECTURE.md",
+        "apps/windows/TESTING.md",
+        "apps/windows/tests/runtime_contract.rs"
+      ],
+      "limitations": [
+        "The hosted runner is Windows Server 2025 rather than physical Windows 11 GPU, dialog, accessibility, shutdown, signing, or installer evidence. The package remains an internal developer artifact, and macOS portable checks do not prove cfg(windows) behavior."
+      ],
+      "release_gate": "native_windows_ci_and_physical_release_evidence_incomplete"
+    },
+    {
+      "id": "offline_browser_companion",
+      "name": "Offline browser companion",
+      "category": "supported",
+      "scope": "The browser surface uses same-origin API requests, system fonts, a local CSP, and vendored Three.js r128 assets with verified hashes and a committed MIT license.",
+      "evidence_refs": [
+        "goal4-runtime-contracts"
+      ],
+      "limitations": [
+        "The browser is a companion surface; the native macOS app remains primary."
+      ],
+      "release_gate": "pass_for_local_runtime"
+    },
+    {
+      "id": "assistant_transport_v1",
+      "name": "Local assistant protocol v1 transport",
+      "category": "experimental",
+      "scope": "The local API exposes truthful capability discovery, durable turn projections, bounded SSE replay, cancellation transport, idempotent clarification continuation, validated content-addressed attachments, and turn-owned exact-hash downloads for verified STEP/STL assistant artifacts.",
+      "evidence_refs": [
+        "apps/api/tests/test_assistant_transport.py",
+        "apps/api/tests/test_goal3_services.py",
+        "apps/macos/crates/lattice-swift-bridge/tests/assistant_vertical_smoke.rs",
+        "apps/macos/swift/Tests/Goal9StateFixtureSuite.swift"
+      ],
+      "limitations": [
+        "The default coordinator is retained lazily only when both ZAI_API_KEY and CEREBRAS_API_KEY are configured, while search requires ZAI_API_KEY alone; keyless operation and URL reading remain explicitly unavailable, and no provider call occurs at import.",
+        "Assistant artifact downloads are restricted to generation-, type-, size-, and hash-verified STEP/STL bytes and do not establish physical validation, manufacturing approval, or human release."
+      ],
+      "release_gate": "transport_and_lazy_keyed_composition_verified"
+    },
+    {
+      "id": "reliable_deep_research_v1",
+      "name": "Reliable PDF-aware deep research protocol v1",
+      "category": "experimental",
+      "scope": "The additive lattice.research/v1 service exposes strict quick_search, document_read, deep_research, and local_attachment modes with reliable query planning/ranking, exact-hash PDF/page/chunk citations, hash-chained durable runs, prompt-suite binding, bounded collaborating workers, conflict/gap-preserving reports, cancellation, and interrupted-only resume.",
+      "evidence_refs": [
+        "docs/engineering/research/RELIABLE_DEEP_RESEARCH.md",
+        "reliable-deep-research-v1-provider-free"
+      ],
+      "limitations": [
+        "Retained evidence is deterministic and provider-free; it does not establish live precision, recall, latency, availability, provider cost, or model synthesis quality.",
+        "HTML extraction and OCR are unavailable in this lane, and image-only PDFs cannot produce text evidence.",
+        "The current Darwin probe reports strong_untrusted_document=false, so PDF parsing and PDF-dependent modes are non-operational on this host despite the exact parser dependency.",
+        "The durable journal has hard ceilings but no online deletion, compaction, age retention, or automatic eviction; operators must rotate the complete root offline.",
+        "Two accidental ambient-key Z.AI test calls are disclosed and excluded from product evidence; their outputs were discarded and the exposed credential requires rotation."
+      ],
+      "release_gate": "provider_free_contracts_only"
+    },
+    {
+      "id": "git_native_design_history",
+      "name": "Git-native design history",
+      "category": "experimental",
+      "scope": "Verified terminal generations are recorded in a separate per-project bare Git repository with canonical state and artifact bindings, named divergent branches, atomic compare-and-swap tips, semantic compare, three-way merge preview, verified commit inspection, and arbitrary same-project historical restore through a fresh regenerating run. The native protocol-v3 History workspace exposes typed branch creation, inspection, branch-or-commit compare, merge preview, and restore while preserving context, source, commit, and fresh-run identity.",
+      "evidence_refs": [
+        "docs/engineering/design-history/GIT_NATIVE_DESIGN_HISTORY.md",
+        "packages/design-state/tests/test_git_history.py",
+        "apps/api/tests/test_design_history_api.py",
+        "apps/api/tests/test_cp05_parent_state_iteration.py",
+        "apps/macos/crates/lattice-core/tests/client_contract.rs",
+        "apps/macos/crates/lattice-core/tests/coordinator_contract.rs",
+        "apps/macos/crates/lattice-swift-bridge/tests/history_vertical_smoke.rs",
+        "apps/macos/swift/Tests/Goal9StateFixtureSuite.swift",
+        "apps/macos/proof/goal09/16-design-history-large-light.png",
+        "apps/macos/proof/goal09/17-history-restore-regeneration-large-light.png"
+      ],
+      "limitations": [
+        "A compatible local Git executable is required; SHA-256 is preferred when supported and the SHA-1 fallback is reported honestly. History storage is additive and this slice performs no automatic garbage collection.",
+        "The HTTP and native surfaces expose merge preview rather than merge publication, and derived geometry, evidence, packages, and approvals must be regenerated after merge or restore.",
+        "Artifact and input hashes remain inspectable after run retention, but restore is unavailable when required content-bound input bytes are no longer retained. A fetched self-contained commit without a retained source run regenerates only at mockup tier."
+      ],
+      "release_gate": "bounded_native_history_verified"
+    },
+    {
+      "id": "provider_neutral_remote_design_history",
+      "name": "Provider-neutral remote design history",
+      "category": "experimental",
+      "scope": "Explicit durable operations synchronize only verified design refs through isolated same-format staging, admitted tracking refs, leased initial publication and fast-forward push, safe fetch-before-pull, divergence without local mutation, and native operation observation/cancellation. A controlled file remote is proven provider-free through the actual API, Rust bridge, Swift state machine, arbitrary historical restore, opaque STL transfer, and linked Metal viewport.",
+      "evidence_refs": [
+        "docs/engineering/design-history/REMOTE_GIT_SYNCHRONIZATION.md",
+        "packages/design-state/tests/test_remote_git_history.py",
+        "apps/api/tests/test_remote_design_history_api.py",
+        "apps/macos/crates/lattice-core/tests/client_contract.rs",
+        "apps/macos/crates/lattice-swift-bridge/tests/history_vertical_smoke.rs",
+        "apps/macos/swift/Tests/Goal9StateFixtureSuite.swift",
+        "apps/macos/proof/goal09/18-history-diverged-remote-narrow-dark.png",
+        "apps/macos/proof/goal09/19-history-operation-cancellation-medium-light.png",
+        "apps/macos/proof/goal09/20-history-merge-conflict-accessibility-large.png",
+        "scripts/ci/native/run-history-vertical-smoke.sh",
+        "scripts/ci/native/run-linked-viewport-smoke.sh"
+      ],
+      "limitations": [
+        "Remote peers and recorded actors are unsigned and not trusted collaborators; provider hosting, pull-request APIs, signatures, and multi-user authorization are absent.",
+        "Controlled file transport is the provider-free proof seam. HTTPS requires an external noninteractive authentication capability, and SSH is unavailable by default without explicit known-hosts and agent policy.",
+        "Synchronization is never implicit, merge publication and force push are unavailable, derived artifact bytes are not transported, and automatic repository garbage collection is not implemented."
+      ],
+      "release_gate": "provider_free_file_remote_vertical_verified"
+    },
+    {
+      "id": "governed_engineering_tool_runtime",
+      "name": "Governed engineering tool/provider runtime",
+      "category": "experimental",
+      "scope": "Versioned descriptors, schema validation, capability filtering, approval/containment checks, bounded execution, and hash-chained audit support an exact production registry for engineering tools 1–45.",
+      "evidence_refs": [
+        "packages/agent-orchestrator/tests/test_production_tools.py",
+        "packages/tool-runtime/tests",
+        "docs/cad-tools"
+      ],
+      "limitations": [
+        "Exact registration and representative fixture chains do not prove every tool has a configured execution backend, live provider evidence, physical evidence, or release approval; tools 37–45 reject unavailable host services by default."
+      ],
+      "release_gate": "exact_registry_bounded_execution_only"
+    },
+    {
+      "id": "contextfish_context_engine",
+      "name": "ContextFish deterministic context engine",
+      "category": "experimental",
+      "scope": "A clean-room Rust library and CLI compile bounded hash-bound context packs, maintain an exact-provenance ledger, and run node-bounded verification or acquisition search through strict CEI v1. The Python coordinator seam can record a bounded shadow comparison only after the ordinary plan is durable.",
+      "evidence_refs": [
+        "contextbench-v1-provider-free",
+        "crates/contextfish/tests/cli_e2e.rs",
+        "docs/engineering/contextfish/CONTRACT.md",
+        "packages/agent-orchestrator/tests/test_contextfish_shadow.py"
+      ],
+      "limitations": [
+        "The product integration is default-off and advisory shadow-only: it cannot authorize a read, provider or model call, tool execution, mutation, skipped gate, approval, or final claim, and observer failure leaves the baseline plan unchanged.",
+        "ContextBench v1 is twelve synthetic provider-free cases, not broad agent-quality, cross-machine throughput, active-control, or physical/release evidence; no native board UI ships in this slice.",
+        "The v1 Python selector/pipe shadow transport reports unsupported on Windows before spawn, although the standalone Rust CLI remains independently usable."
+      ],
+      "release_gate": "bounded_default_off_advisory_shadow_only"
+    },
+    {
+      "id": "formal_release_decisions",
+      "name": "Persistent formal approval decisions",
+      "category": "experimental",
+      "scope": "A human-only service can persist immutable approved, rejected, or waived decisions against a verified generation and exact state hash across five explicit release gates.",
+      "evidence_refs": [
+        "packages/agent-orchestrator/tests/test_approval_persistence.py"
+      ],
+      "limitations": [
+        "No accepted current approval set is attached to this status snapshot; a waiver records a deviation and never manufactures approval for another gate."
+      ],
+      "release_gate": "current_human_decisions_missing"
+    },
+    {
+      "id": "hash_bound_measurement_evidence",
+      "name": "Hash-bound measurement and lifecycle evidence",
+      "category": "supported",
+      "scope": "Versioned immutable records bind measured conditions, uncertainty, coverage, generation/entity identity, and artifact hashes while keeping executable, measured, assembly, package, physical, and release stages independent.",
+      "evidence_refs": [
+        "packages/geometry-evidence/tests/test_models.py",
+        "packages/evals/tests/test_mechanical_execution.py",
+        "packages/validator/tests/test_lifecycle.py"
+      ],
+      "limitations": [
+        "The retained current evaluation is a fixed ten-case model-free fixture corpus; it is not a live breadth rate, arbitrary-product guarantee, physical inspection, or release decision."
+      ],
+      "release_gate": "pass_for_hash_bound_software_evidence"
+    },
+    {
+      "id": "deterministic_cad_finish_acceptance",
+      "name": "Deterministic CAD finish acceptance",
+      "category": "experimental",
+      "scope": "A provider-free acceptance fixture drives three recorded plate, bracket, and clamshell briefs through full-plan authoring and execution, real technical viewport capture, seven canonical views, kernel-measured checks, verified STEP/STL artifacts, truthful completion, and a sabotaged fail-closed verification case. A separate frozen reference receipt binds 100 positive CAD-domain cases and nine hard-requirement mutation classes to an isolated scorer.",
+      "evidence_refs": [
+        "cad-finish-provider-free-acceptance",
+        "docs/goals/finish/PROOF_REPORT.md",
+        "packages/evals/cad_acceptance/v1/preflight-receipt.v1.json",
+        "tests/test_cad_acceptance_finish.py"
+      ],
+      "limitations": [
+        "This deterministic gate uses recorded fake model/vision fixtures and is distinct from the separate owner-authorized bounded live CAD/native proof in docs/goals/finish/PROOF_REPORT.md.",
+        "The separate live proof establishes exactly two successful plate/bracket turns at source commit 202b2bc8c0c54a8be3dfbb00d89f0cd174ce3139; two selected successes do not establish a denominator-bearing breadth or reliability rate, cross-environment generalization, or release readiness.",
+        "The deterministic gate does not exercise the native UI, human review, physical fit, manufacturing, downstream approval, or product release."
+      ],
+      "release_gate": "provider_free_deterministic_acceptance_only"
+    },
+    {
+      "id": "canonical_template_generation",
+      "name": "Canonical bounded template generation",
+      "category": "experimental",
+      "scope": "Explicit electronics_enclosure and adapter_plate requests can use deterministic family paths and return executable/measured artifacts when their checks pass.",
+      "evidence_refs": [
+        "task10-live-model-20260715"
+      ],
+      "limitations": [
+        "No canonical live breadth/reliability evaluation of these template families is imported into this status snapshot; the dated 22/50 corpus is historical, while the separate bounded live proof covers two different exact plate/bracket briefs only."
+      ],
+      "release_gate": "blocked_for_general_release"
+    },
+    {
+      "id": "general_brief_front_door",
+      "name": "General brief front door",
+      "category": "advisory_mockup",
+      "scope": "POST /runs accepts a general brief and preserves partial, refusal, unsupported, timeout, error, and mockup facts without promoting them to measured success.",
+      "evidence_refs": [
+        "task10-live-model-20260715"
+      ],
+      "limitations": [
+        "The dated anything demo produced 1/10 mechanical successes and that result retained an interference warning."
+      ],
+      "release_gate": "blocked_for_canonical_claims"
+    },
+    {
+      "id": "signup_collection",
+      "name": "Early-access signup collection",
+      "category": "unavailable",
+      "scope": "The browser client, the same-origin handler contract, a loopback server, and a Google Sheets storage adapter are implemented, but no endpoint is configured by default.",
+      "evidence_refs": [
+        "goal4-runtime-contracts"
+      ],
+      "limitations": [
+        "A deployment must supply rate limiting and a durable storage adapter before the page can confirm acceptance.",
+        "The Apps Script endpoint is a capability URL supplied only by environment or untracked local file, so the tracked snapshot has no configured store."
+      ],
+      "disabled_reason": "data-endpoint is intentionally empty until an operator supplies an endpoint that the server verifies at startup.",
+      "release_gate": "blocked_until_configured"
+    },
+    {
+      "id": "physical_manufacturing_validation",
+      "name": "Physical and manufacturing validation",
+      "category": "unavailable",
+      "scope": "No current print trial, CMM inspection, supplier acceptance, downstream CAD review, load test, or manufacturing approval is recorded.",
+      "evidence_refs": [
+        "docs/evidence/schemas/downstream-evidence.v1.schema.json"
+      ],
+      "limitations": [
+        "Generated and measured digital geometry does not substitute for downstream evidence."
+      ],
+      "disabled_reason": "All six required downstream evidence classes are missing.",
+      "release_gate": "blocked"
+    },
+    {
+      "id": "static_stress_simulation",
+      "name": "Capability-gated static-stress workflow",
+      "category": "experimental",
+      "scope": "A bounded Gmsh/CalculiX static-stress workspace, parser, artifact contract, and tool adapter are implemented behind real executable and containment detection.",
+      "evidence_refs": [
+        "packages/engineering-workspaces/tests/static_stress/test_static_stress.py"
+      ],
+      "limitations": [
+        "The Goal 4 environment had no gmsh or ccx/calculix executable, no solver run was performed, and no current simulation result is attached."
+      ],
+      "release_gate": "backend_and_current_evidence_missing"
+    },
+    {
+      "id": "additional_engineering_simulation",
+      "name": "Thermal, vibration, fatigue, and multiphysics simulation",
+      "category": "future",
+      "scope": "No current thermal, vibration, fatigue, or multiphysics provider or evidence record is part of this snapshot.",
+      "evidence_refs": [],
+      "limitations": [
+        "Loads, safety factors, and environment assumptions require explicit inputs and independent review."
+      ],
+      "disabled_reason": "No implemented provider and no accepted evidence record exist for these simulation classes.",
+      "release_gate": "not_started"
+    }
+  ],
+  "canonical_families": [
+    {
+      "id": "adapter_plate",
+      "canonical": true,
+      "category": "experimental",
+      "scope": "Explicit bounded adapter-plate template requests with declared dimensions and supported interfaces.",
+      "limitations": [
+        "Historical Task 10 results were 7/9 for that corpus; the rate is not a current guarantee."
+      ],
+      "release_gate": "current_live_breadth_missing"
+    },
+    {
+      "id": "bracket",
+      "canonical": false,
+      "category": "advisory_mockup",
+      "scope": "Historical evaluation family only; current general requests do not receive a canonical bracket release status.",
+      "limitations": [
+        "Historical results do not make this a current supported family."
+      ],
+      "release_gate": "canonical_gate_missing"
+    },
+    {
+      "id": "clamp",
+      "canonical": false,
+      "category": "advisory_mockup",
+      "scope": "Historical evaluation family only; the historical corpus recorded 0/8 measured passes.",
+      "limitations": [
+        "No current canonical clamp gate or current live evidence exists."
+      ],
+      "release_gate": "canonical_gate_missing"
+    },
+    {
+      "id": "electronics_enclosure",
+      "canonical": true,
+      "category": "experimental",
+      "scope": "Explicit bounded electronics-enclosure template requests, including approved input/reference geometry contracts.",
+      "limitations": [
+        "Physical fit, thermals, ingress, loads, supplier acceptance, and manufacturing approval remain unproven."
+      ],
+      "release_gate": "current_live_and_physical_evidence_missing"
+    },
+    {
+      "id": "enclosure",
+      "canonical": false,
+      "category": "unavailable",
+      "scope": "Legacy Task 10 family label retained for historical evidence; use electronics_enclosure for the current canonical template.",
+      "limitations": [
+        "The historical label is not a current request contract."
+      ],
+      "disabled_reason": "Replaced by the narrower electronics_enclosure canonical identifier.",
+      "release_gate": "not_current"
+    },
+    {
+      "id": "gear_mount",
+      "canonical": false,
+      "category": "advisory_mockup",
+      "scope": "Historical evaluation family only; current general requests remain advisory.",
+      "limitations": [
+        "No current canonical interface and release gate exists."
+      ],
+      "release_gate": "canonical_gate_missing"
+    },
+    {
+      "id": "standoff",
+      "canonical": false,
+      "category": "advisory_mockup",
+      "scope": "Historical evaluation family only; current general requests remain advisory.",
+      "limitations": [
+        "No current canonical interface and release gate exists."
+      ],
+      "release_gate": "canonical_gate_missing"
+    }
+  ],
+  "tool_capabilities": [
+    {
+      "id": "cad_kernel",
+      "name": "CadQuery/OpenCascade kernel",
+      "provider": "common.envcheck.capability_report.cad_kernel",
+      "category": "supported",
+      "scope": "Available in the scrubbed Goal 4 verification environment after the CAD dependency set was installed.",
+      "limitations": [
+        "A bare dependency sync may omit the optional CAD kernel."
+      ],
+      "release_gate": "pass_in_verified_environment"
+    },
+    {
+      "id": "deterministic_generation",
+      "name": "Deterministic local generation and checks",
+      "provider": "API canonical-family selection and cad-runner",
+      "category": "supported",
+      "scope": "Canonical deterministic flows and their tests require no model-provider credential.",
+      "limitations": [
+        "Only the bounded canonical scope is covered."
+      ],
+      "release_gate": "pass_for_bounded_scope"
+    },
+    {
+      "id": "mechanical_fixture_evaluation",
+      "name": "Fixed mechanical fixture evaluation",
+      "provider": "evals.mechanical_evaluator fixed registry and geometry_evidence/v1",
+      "category": "supported",
+      "scope": "Ten enabled model-free baseline geometries and ten real negative mutations are evaluated through hash-bound measurements and stable taxonomy codes with fixed denominators.",
+      "limitations": [
+        "Fixture coverage does not establish live-model breadth, general CAD correctness, physical performance, supplier acceptance, or release readiness."
+      ],
+      "release_gate": "pass_for_fixed_deterministic_fixtures"
+    },
+    {
+      "id": "live_generation",
+      "name": "Optional live generation",
+      "provider": "common.envcheck.capability_report.live_models",
+      "category": "unavailable",
+      "scope": "ZAI_API_KEY and CEREBRAS_API_KEY are the active optional generation credentials and were absent from retained provider-free evaluation processes. The canonical live breadth/reliability ledger has no imported records; separately, docs/goals/finish/PROOF_REPORT.md proves two owner-authorized provider-backed CAD/native turns at source commit 202b2bc8c0c54a8be3dfbb00d89f0cd174ce3139.",
+      "limitations": [
+        "The two exact successful proof turns establish neither current keyless availability nor a provider quality, latency, breadth, or reliability rate. Historical glm-5.2 observations are also not current provider availability."
+      ],
+      "disabled_reason": "ZAI_API_KEY and CEREBRAS_API_KEY were unset during the retained deterministic acceptance, and no canonical live breadth/reliability evaluation is imported; the separate bounded two-turn proof does not change this keyless snapshot category.",
+      "release_gate": "not_evaluated_currently"
+    },
+    {
+      "id": "assistant_coordination",
+      "name": "Assistant turn coordination",
+      "provider": "/assistant/capabilities assistant.available",
+      "category": "experimental",
+      "scope": "The default API retains a lazy production coordinator only when both ZAI_API_KEY and CEREBRAS_API_KEY are configured; keyless or partially keyed operation returns a bounded capability-unavailable response, clarification continuation is durable and idempotent when advertised, and import performs no live call.",
+      "limitations": [
+        "No live turn is imported into the canonical breadth/reliability ledger. The separate bounded proof records two exact successful turns, but configured-provider quality, latency distribution, and general reliability remain unevaluated."
+      ],
+      "release_gate": "key_and_current_live_evidence_required"
+    },
+    {
+      "id": "assistant_attachment_intake",
+      "name": "Assistant attachment validation",
+      "provider": "/assistant/capabilities attachments.upload",
+      "category": "experimental",
+      "scope": "The default API composition validates bounded documents, reference STEP/STL, images, and project packages before content-addressed storage.",
+      "limitations": [
+        "Validation and storage do not make attachment content trusted or prove downstream CAD compatibility."
+      ],
+      "release_gate": "bounded_transport_only"
+    },
+    {
+      "id": "research_search",
+      "name": "Assistant research search",
+      "provider": "/assistant/capabilities research.search",
+      "category": "experimental",
+      "scope": "The default API retains a lazy governed Goal 8 search client when ZAI_API_KEY is configured; keyless operation is unavailable and import performs no provider call.",
+      "limitations": [
+        "No current live search is attached to this snapshot, and returned material remains untrusted cited content rather than engineering proof."
+      ],
+      "release_gate": "key_and_current_live_evidence_required"
+    },
+    {
+      "id": "research_reader",
+      "name": "Assistant research URL reader",
+      "provider": "/assistant/capabilities research.read",
+      "category": "unavailable",
+      "scope": "The hardened reader contract exists, but the default composition intentionally exposes read_available=false.",
+      "limitations": [
+        "A reader cannot be enabled until every fetch and redirect hop reports the actual connected peer for independent validation."
+      ],
+      "disabled_reason": "The current provider cannot attest the connected peer for every fetch hop.",
+      "release_gate": "connected_peer_attestation_required"
+    },
+    {
+      "id": "research_v1_durable_service",
+      "name": "Deep-research v1 durable service",
+      "provider": "/research/v1/capabilities capabilities.durable_runs and durable_replay",
+      "category": "experimental",
+      "scope": "The default API lazily composes a bounded principal-scoped hash-chained journal, durable replay, idempotent admission, bounded work/control pools, cancellation, startup recovery, and interrupted-only resume without requiring a provider key.",
+      "limitations": [
+        "Durability does not make search, models, PDF parsing, OCR, or report quality operational; the journal has no online deletion and requires offline root rotation before hard saturation."
+      ],
+      "release_gate": "pass_for_bounded_local_durability"
+    },
+    {
+      "id": "reliable_search_v1",
+      "name": "Reliable-search policy v1",
+      "provider": "/research/v1/capabilities worker.search_configured and search_operational",
+      "category": "experimental",
+      "scope": "Versioned bounded query planning, retry/partial isolation, hard domain/recency enforcement, inspectable ranking, canonical deduplication, caching, and intentional PDF discovery are implemented behind a lazy governed Z.AI adapter.",
+      "limitations": [
+        "The provider-free snapshot has search_configured=false and search_operational=false; fixed fixtures do not establish live recall, precision, freshness, availability, latency, or cost."
+      ],
+      "release_gate": "key_and_authorized_live_evaluation_required"
+    },
+    {
+      "id": "research_v1_external_model_roles",
+      "name": "Deep-research external-model roles",
+      "provider": "/research/v1/capabilities worker.external_model_configured",
+      "category": "unavailable",
+      "scope": "The production strategist, analyst, verifier, and synthesizer use a versioned bounded Router/Z.AI seam only when an explicit request permits models and a credential is configured.",
+      "limitations": [
+        "The keyless snapshot has external_model_configured=false, and the two accidental calls are excluded rather than treated as quality evidence."
+      ],
+      "disabled_reason": "No provider credential is present in the provider-free capability snapshot and no authorized live evaluation was run.",
+      "release_gate": "key_permission_and_authorized_evidence_required"
+    },
+    {
+      "id": "research_v1_pdf_lane",
+      "name": "Contained exact-hash PDF lane",
+      "provider": "/research/v1/capabilities worker.pdf_parse",
+      "category": "unavailable",
+      "scope": "Safe public-HTTPS acquisition and pypdf 6.14.2 page/chunk citation contracts are implemented, but parsing is exposed only when the dedicated strong_untrusted_document probe succeeds.",
+      "limitations": [
+        "The current Darwin probe reports strong_untrusted_document=false and pdf_parse=false; deterministic injected fixtures prove policy and provenance, not current-host production operability."
+      ],
+      "disabled_reason": "The current host cannot prove the dedicated untrusted-document containment profile.",
+      "release_gate": "host_document_containment_probe_required"
+    },
+    {
+      "id": "research_v1_ocr",
+      "name": "Deep-research PDF OCR",
+      "provider": "/research/v1/capabilities worker.ocr",
+      "category": "unavailable",
+      "scope": "The document contract represents OCR status and limitations without fabricating text or page provenance.",
+      "limitations": [
+        "No OCR backend is bundled or configured; scanned/image-only pages remain explicit no-text evidence gaps."
+      ],
+      "disabled_reason": "No supported OCR runtime is installed or composed.",
+      "release_gate": "ocr_backend_and_containment_required"
+    },
+    {
+      "id": "parametric_feature_provider",
+      "name": "Parametric CAD feature-tool provider",
+      "provider": "cad_feature_tools protocol v1 descriptors",
+      "category": "experimental",
+      "scope": "Versioned schema-validated sketch and feature descriptors can execute through the governed tool-provider contract.",
+      "limitations": [
+        "Provider-level execution is not a general arbitrary-CAD, manufacturing, or physical-release claim."
+      ],
+      "release_gate": "bounded_provider_contract_only"
+    },
+    {
+      "id": "universal_tools_1_45",
+      "name": "Universal engineering tools 1–45",
+      "provider": "agent_orchestrator.production.build_production_tool_stack",
+      "category": "experimental",
+      "scope": "The production factory composes exactly one governed descriptor for every tool number 1–45 and derives planning capabilities from the same execution registry.",
+      "limitations": [
+        "Registration does not imply that every optional service, containment backend, provider credential, solver, or manufacturing approval is currently available."
+      ],
+      "release_gate": "exact_registration_verified_backends_capability_gated"
+    },
+    {
+      "id": "contextfish_advisory_context_decision",
+      "name": "ContextFish advisory context decision",
+      "provider": "contextfish CEI v1 and agent_orchestrator.ContextFishSubprocessObserver",
+      "category": "experimental",
+      "scope": "When an operator explicitly selects shadow mode and supplies an absolute binary path, the coordinator can send one bounded metadata-only snapshot to the strict CEI process and append at most one hash-bound comparison event without changing its durable ToolPlan.",
+      "limitations": [
+        "The committed default is off; shadow output is comparison evidence only and never controls planning, reads, execution, repair, resume, validation, capability state, generation state, approvals, or router messages."
+      ],
+      "release_gate": "default_off_advisory_comparison_only"
+    },
+    {
+      "id": "technical_render",
+      "name": "Deterministic technical rendering",
+      "provider": "engineering_workspaces render.technical descriptor",
+      "category": "supported",
+      "scope": "The offline CPU renderer produces a validated PNG and scene provenance from hash-bound STL and local decal inputs without a browser, GPU, network, or provider key.",
+      "limitations": [
+        "Technical output is not photoreal rendering, dimensional inspection, physical validation, or release evidence."
+      ],
+      "release_gate": "pass_for_bounded_technical_render"
+    },
+    {
+      "id": "cam_neutral_planning",
+      "name": "Neutral CAM planning",
+      "provider": "engineering_workspaces cam.neutral_planning descriptors",
+      "category": "experimental",
+      "scope": "Bounded face, adaptive, pocket, contour, bore, and drill operations can emit canonical neutral TPIR and statically allowlisted neutral G-code.",
+      "limitations": [
+        "Every result remains unapproved and machine_ready=false; no promotion or machine-execution boundary is implemented."
+      ],
+      "release_gate": "human_manufacturing_approval_required"
+    },
+    {
+      "id": "cam_voxel_simulation",
+      "name": "Deterministic CAM voxel replay",
+      "provider": "engineering_workspaces cam.voxel_simulation descriptor",
+      "category": "experimental",
+      "scope": "A bounded local voxel replay can record stock removal, collision, gouge/remainder, motion distinctions, envelope checks, and JSON/SVG evidence.",
+      "limitations": [
+        "A clean digital replay does not prove controller behavior, setup, tooling, material response, worker safety, or manufacturing approval."
+      ],
+      "release_gate": "planning_evidence_only"
+    },
+    {
+      "id": "onshape_live",
+      "name": "Live Onshape transport",
+      "provider": "common.envcheck.capability_report.onshape_live",
+      "category": "unavailable",
+      "scope": "The scrubbed Goal 4 environment contained no Onshape access/secret key pair.",
+      "limitations": [
+        "Package generation is local and does not prove a downstream Onshape import."
+      ],
+      "disabled_reason": "ONSHAPE_ACCESS_KEY and ONSHAPE_SECRET_KEY were absent.",
+      "release_gate": "not_evaluated_currently"
+    },
+    {
+      "id": "strong_untrusted_containment",
+      "name": "Strong untrusted-code containment",
+      "provider": "cad_runner.containment.detect_capabilities",
+      "category": "experimental",
+      "scope": "Capability is detected honestly per host; strong execution fails closed when the active backend cannot prove it.",
+      "limitations": [
+        "Goal 4 did not run generated code or repeat the host containment probe."
+      ],
+      "release_gate": "host_probe_required_before_untrusted_execution"
+    },
+    {
+      "id": "static_stress_backend",
+      "name": "Gmsh/CalculiX static-stress backend",
+      "provider": "engineering_workspaces.static_stress.detect_static_stress_capability",
+      "category": "unavailable",
+      "scope": "The adapter requires both gmsh and ccx/calculix plus real containment; neither executable was present in the scrubbed Goal 4 environment.",
+      "limitations": [
+        "Adapter fixtures and parsers do not establish that a solver ran for the current product snapshot."
+      ],
+      "disabled_reason": "Required solver executables were not found and Goal 4 did not repeat the strong-containment probe.",
+      "release_gate": "backend_probe_required"
+    },
+    {
+      "id": "recipe_retrieval",
+      "name": "Recipe retrieval and selection",
+      "provider": "recipe_library.RecipeFeatureConfig",
+      "category": "experimental",
+      "scope": "Implemented behind RecipeFeatureConfig(enabled=False); CLI use requires the explicit --enable-recipes flag and a recipe store.",
+      "limitations": [
+        "The committed default is off and status does not claim recipe execution."
+      ],
+      "release_gate": "default_off"
+    },
+    {
+      "id": "governed_calculation_services",
+      "name": "Unit-safe governed calculation services",
+      "provider": "agent_orchestrator.calculation_services.default_calculation_registry",
+      "category": "experimental",
+      "scope": "Six provider-free versioned services execute signed collinear force/planar moment balance, rectangular cantilever stress and deflection, uniform linear thermal expansion, straight internal-flow Darcy-Weisbach loss, three-term independent RSS, and three-component independent series reliability with original units, canonical SI values, uncertainty, applicability, independent checks, and content hashes.",
+      "limitations": [
+        "Each result is valid only inside its narrow declared model and uncertainty envelope; these services do not provide general structural, dynamics, thermal-fluid, fatigue, materials, safety, optimization, or business analysis."
+      ],
+      "release_gate": "bounded_provider_free_methods_only"
+    },
+    {
+      "id": "governed_declarative_capability_acquisition",
+      "name": "Governed declarative capability acquisition",
+      "provider": "agent_orchestrator.capability_acquisition.CapabilityAcquisitionLoop",
+      "category": "experimental",
+      "scope": "A project-scoped bounded-AST lane retains failed candidates, requires acceptance and adversarial suites plus host-root-signed frozen independent oracle evidence, atomically installs canonical-SI formula packages, revalidates them on restart, resumes the blocked task, and permits exact-evidence reusable-catalog import across isolated projects.",
+      "limitations": [
+        "The lane cannot execute arbitrary generated Python, admit external solvers or instruments, grant credentials/network/filesystem authority, authenticate physical evidence, or grant approval/release authority.",
+        "The retained demonstration covers one average axial-stress formula and does not establish broad self-modification competence."
+      ],
+      "release_gate": "bounded_provider_free_declarative_lane_only"
+    }
+  ],
+  "documentation_contract": {
+    "api_routes": [
+      {
+        "method": "POST",
+        "path": "/assistant/attachments"
+      },
+      {
+        "method": "GET",
+        "path": "/assistant/capabilities"
+      },
+      {
+        "method": "POST",
+        "path": "/assistant/read"
+      },
+      {
+        "method": "POST",
+        "path": "/assistant/search"
+      },
+      {
+        "method": "POST",
+        "path": "/assistant/turns"
+      },
+      {
+        "method": "GET",
+        "path": "/assistant/turns/{turn_id}"
+      },
+      {
+        "method": "GET",
+        "path": "/assistant/turns/{turn_id}/artifacts/{artifact_id}/sha256/{content_hash}"
+      },
+      {
+        "method": "POST",
+        "path": "/assistant/turns/{turn_id}/cancel"
+      },
+      {
+        "method": "POST",
+        "path": "/assistant/turns/{turn_id}/clarifications"
+      },
+      {
+        "method": "GET",
+        "path": "/assistant/turns/{turn_id}/events"
+      },
+      {
+        "method": "GET",
+        "path": "/examples"
+      },
+      {
+        "method": "GET",
+        "path": "/health"
+      },
+      {
+        "method": "GET",
+        "path": "/research/v1/capabilities"
+      },
+      {
+        "method": "POST",
+        "path": "/research/v1/runs"
+      },
+      {
+        "method": "GET",
+        "path": "/research/v1/runs/{run_id}"
+      },
+      {
+        "method": "POST",
+        "path": "/research/v1/runs/{run_id}/cancel"
+      },
+      {
+        "method": "GET",
+        "path": "/research/v1/runs/{run_id}/citations"
+      },
+      {
+        "method": "GET",
+        "path": "/research/v1/runs/{run_id}/documents"
+      },
+      {
+        "method": "GET",
+        "path": "/research/v1/runs/{run_id}/events"
+      },
+      {
+        "method": "GET",
+        "path": "/research/v1/runs/{run_id}/report"
+      },
+      {
+        "method": "POST",
+        "path": "/research/v1/runs/{run_id}/resume"
+      },
+      {
+        "method": "POST",
+        "path": "/autofill"
+      },
+      {
+        "method": "GET",
+        "path": "/runs"
+      },
+      {
+        "method": "POST",
+        "path": "/runs"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/artifacts"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/artifacts/{name}"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/artifacts/{name}/sha256/{content_hash}"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/checks"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/edit-targets"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/events"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/history"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/history/branches"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/history/commits/{commit_oid}"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/history/compare"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/history/log"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/history/merge-preview"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/history/restore"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/history/remotes"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/history/remotes/configure"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/history/remotes/{remote}/remove"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/history/remotes/{remote}/status"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/history/remotes/{remote}/branches"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/history/remotes/{remote}/fetch"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/history/remotes/{remote}/publish"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/history/remotes/{remote}/push"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/history/remotes/{remote}/pull"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/history/remotes/{remote}/create-local"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/history/remotes/{remote}/compare"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/history/remotes/{remote}/merge-preview"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/history/remote-operations"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/history/remote-operations/{operation_id}"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/history/remote-operations/{operation_id}/cancel"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/inputs"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/inputs/{name}"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/iterate"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/package"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/parts"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/report"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/scene"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/status"
+      },
+      {
+        "method": "GET",
+        "path": "/runs/{run_id}/universal"
+      },
+      {
+        "method": "POST",
+        "path": "/runs/{run_id}/universal/lifecycle"
+      }
+    ],
+    "settings_and_constants": [
+      "AUTOFILL_PDF_CPU_SECONDS",
+      "AUTOFILL_PDF_TIMEOUT_SECONDS",
+      "CEREBRAS_API_KEY",
+      "DEFAULT_TIMEOUT_S",
+      "LATTICE_API_BEARER_TOKEN",
+      "LATTICE_API_BIND_HOST",
+      "LATTICE_API_BIND_PORT",
+      "LATTICE_API_CLIENT_BUCKET_MAX_ENTRIES",
+      "LATTICE_API_CORS_ORIGINS",
+      "LATTICE_API_GLOBAL_BUCKET_CAPACITY",
+      "LATTICE_API_GLOBAL_BUCKET_REFILL_PER_SECOND",
+      "LATTICE_API_HOST",
+      "LATTICE_API_MAX_ACTIVE_WORK",
+      "LATTICE_API_MAX_CLIENT_BUCKETS",
+      "LATTICE_API_MAX_PENDING_WORK",
+      "LATTICE_API_PER_CLIENT_BUCKET_CAPACITY",
+      "LATTICE_API_PER_CLIENT_BUCKET_REFILL_PER_SECOND",
+      "LATTICE_API_PORT",
+      "LATTICE_API_RETENTION_DRY_RUN",
+      "LATTICE_API_RETENTION_ENABLED",
+      "LATTICE_API_RETENTION_MAX_AGE_DAYS",
+      "LATTICE_API_RETENTION_MAX_BYTES",
+      "LATTICE_API_RETENTION_MAX_TERMINAL_RUNS",
+      "LATTICE_API_SHUTDOWN_COOPERATIVE_GRACE_SECONDS",
+      "LATTICE_API_SHUTDOWN_DEADLINE_SECONDS",
+      "LATTICE_API_STORE_MAX_BYTES",
+      "LATTICE_API_STORE_MAX_DEPTH",
+      "LATTICE_API_STORE_MAX_KEY_BYTES",
+      "LATTICE_API_STORE_MAX_LIST_LIMIT",
+      "LATTICE_API_STORE_MAX_NODES",
+      "LATTICE_API_STORE_MAX_RECORDS",
+      "LATTICE_API_STORE_MAX_RECORD_BYTES",
+      "LATTICE_API_STORE_MAX_STRING_BYTES",
+      "LATTICE_API_SYNC",
+      "LATTICE_AUTHORING_MODEL",
+      "LATTICE_AUTHORING_PROVIDER",
+      "LATTICE_AUTHORING_THINKING",
+      "LATTICE_CONTEXTFISH_BIN",
+      "LATTICE_CONTEXTFISH_MODE",
+      "LATTICE_DEMO",
+      "LATTICE_DEV_UNCONTAINED",
+      "LATTICE_EXPERIMENTAL_GENERATED_CAD",
+      "LATTICE_GEMINI_MODEL",
+      "LATTICE_GENERATED_ENGINEERING_WORKBENCH",
+      "LATTICE_LIFECYCLE_EVALUATOR_KEYS_JSON",
+      "LATTICE_MAX_RUN_COST_USD",
+      "LATTICE_MODEL_AUDIT_PATH",
+      "LATTICE_MODEL_GOVERNANCE_DIR",
+      "LATTICE_MODEL_INVOCATION_RECEIPTS_PATH",
+      "LATTICE_MODEL_LEDGER_PATH",
+      "LATTICE_PROGRAM_ID",
+      "LATTICE_RECIPES_DB_PATH",
+      "LATTICE_RESEARCH_EVIDENCE_HMAC_KEY",
+      "LATTICE_RESEARCH_RUNTIME_DIR",
+      "LATTICE_RUNS_DIR",
+      "LATTICE_RUNS_INDEX",
+      "LATTICE_SEALED_REPLAY",
+      "LATTICE_STRONG_MODEL",
+      "LATTICE_TEXT_PROVIDER",
+      "LATTICE_TOOL_RUNTIME_DIR",
+      "LATTICE_VISION_MODEL",
+      "ZAI_API_KEY",
+      "ZAI_SAMPLING_PARAMETERS",
+      "ZAI_TIMEOUT_S"
+    ],
+    "invariants": [
+      "POST /runs with a general brief is the assistant submission endpoint; it does not imply success.",
+      "Recovery is a durable status/checkpoint behavior exposed through run and status projections, not a separate recovery POST endpoint.",
+      "GET /runs/{run_id}/events replays persisted SSE events and closes; status polling is authoritative for live coordination.",
+      "Per-project Git design history is additive graph/audit state; the run index, immutable StateStore generations, and controller checkpoints remain operational execution and recovery authority.",
+      "History compare and merge operate on stable authored entity identities; merge preview and restore invalidate derived geometry, evidence, packages, and approvals until a fresh run regenerates them.",
+      "Remote synchronization is explicit and never occurs on launch, project open, navigation, or selection; fetched commits are unsigned authored-state records and never become executable geometry, measured evidence, approval, or trusted collaborator identity by transport alone.",
+      "Assistant coordination is composed lazily only when both ZAI_API_KEY and CEREBRAS_API_KEY are configured; research search requires ZAI_API_KEY alone, and module import never performs a provider call.",
+      "An ordinary assistant turn is not a /runs or Git-history record unless an explicit validated run binding or verified renderable artifact is supplied.",
+      "The research reader remains unavailable until the provider supplies actual connected-peer attestation for every fetch hop.",
+      "Exact registration of tools 1–45 does not imply that every optional backend or host capability is available.",
+      "ContextFish defaults to LATTICE_CONTEXTFISH_MODE=off; shadow mode requires an absolute LATTICE_CONTEXTFISH_BIN, starts no process at import or coordinator construction, and cannot alter the durable baseline plan or authorize any action or claim.",
+      "A ContextFish recommendation is an advisory context decision only; an exact-hash observation must occur outside the engine before the evidence epoch can advance and the caller replans.",
+      "Universal project reads use the exact verified pinned StateStore generation; lifecycle commands bind generation, revision, state hash, command content, prior obligations, and remediation mapping. Completed prerelease receipts and current semantic record fingerprints are host-reauthenticated at readiness, and no caller Boolean, stale receipt, status assignment, cleared obligation, or embedded authority record grants physical evidence or final release.",
+      "Provider-free universal compositional scorecards are capped at demonstrated level 2 because reported evidence-group labels are not externally authenticated.",
+      "Recipe functionality remains default-off.",
+      "LATTICE_DEV_UNCONTAINED is permitted only for a single-user local development host and never changes the capability probe result."
+    ]
+  },
+  "deterministic_evaluations": [
+    {
+      "id": "universal-mechanical-compositional-v1-provider-free",
+      "name": "Universal mechanical compositional provider-free evaluation",
+      "evidence_kind": "current_deterministic",
+      "source_commit": "04d1490dfbf013f7d8f1c56ac507a39d695b4954",
+      "runtime_inventory_sha256": "e239891e0cba602d2664582de1cccf9f9cf2a0069266ca59a6b9354aad805e6b",
+      "refresh_disposition": {
+        "reason": "status refresh did not rerun this evaluation or import a fresh execution receipt; the stored result remains historical",
+        "status": "not_attempted",
+        "target_product_commit": "b30248387f8e61878a9e420eb73cc143991cf760"
+      },
+      "inputs": [
+        {
+          "path": "packages/evals/evals/universal_compositional.py",
+          "sha256": "136423ea0cc80948ebd35c6c2659794aa145e44746228e8253b05f45fbbe9f1e"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/manifest.json",
+          "sha256": "d5ea46ea05218a3000d3046eee64f615a304e79cf1f3939e9082243e3061efe3"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-01-unit-equivalence.json",
+          "sha256": "f06ede132bdceeca105b41d8ebab383a697f540784d0f21d8e3d5b494becccfb"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-02-scaling.json",
+          "sha256": "3c607ec82d2dd790d1644b9a4090305b294d11870396279855162ed9d05bd851"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-03-load-reversal.json",
+          "sha256": "537ddd9515f4fd3ea09f75a7d8791ace3ff69f0c3c0a7a0112ff68c25781d697"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-04-limiting-case.json",
+          "sha256": "05ebf40b376ed3b847f4b24bcfdcf9f2eb476ada903c76b689df39961b3e6152"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-05-requirement-change.json",
+          "sha256": "348baefa1b379456637689c493bfa0f1dd952b613a5358f27487c0bcecbedf29"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-06-material-change.json",
+          "sha256": "407e8c6b4477ec0fe4587228943254d5d7c8a6930729d78360fc7942ff3c4599"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-07-tolerance-change.json",
+          "sha256": "407e74369725b672a673bafe6e4e4718470d24428a9e103bc258aeeab8dea8d8"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-08-stale-evidence.json",
+          "sha256": "efff0e89d1753dd08c762a85020408149dd18b3e7546c265ecdd4053544dba48"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-09-corrupt-artifact.json",
+          "sha256": "77d2b4ccbabfd538bf496dda7a910868450cfc97d2a3a2eb3cb3d4ff47ee4dd6"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-10-corrupt-import.json",
+          "sha256": "a3a320fa2fe17cf102c97fe4ea0f6a309241e51190a736f2f78e9acd1ea00c7a"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-11-nonconvergence.json",
+          "sha256": "444ce8ff4ba8e7ccad6037b432db7c0b7ad0e547825c955f360ed4baaceccdc1"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-12-restart-resume.json",
+          "sha256": "075db43dc19b9a5c1649e9c93971a6484521daac2fa51badc72bed50d31295d6"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-13-capability-acquisition.json",
+          "sha256": "476e73a01f860a72e3b684fd2bb67715103c202d69a17a74d8f24bd42c9fd4ab"
+        },
+        {
+          "path": "packages/evals/fixtures/universal-compositional/v1/oracles/uc-14-assembly-depth.json",
+          "sha256": "f847dce6d8a6e13e5e0f8510230f708d8f7de8557f8557c9f442ead76a4ee732"
+        },
+        {
+          "path": "packages/evals/tests/test_universal_compositional.py",
+          "sha256": "0376ed03efa58e475e051c543b5c2b8d55679022a0d6abadeba2142dabe49cc0"
+        }
+      ],
+      "input_set_sha256": "255d748679448bf86429cf96917754ee289ca3a55e1140ee1d018129ef51145d",
+      "result": {
+        "status": "pass",
+        "scope": "provider_free_factor_compositional_contract_evaluation",
+        "environment": {
+          "provider_calls": 0,
+          "live_model_calls": 0,
+          "external_solver_calls": 0,
+          "physical_stage": "not_evaluated",
+          "release_stage": "not_evaluated"
+        },
+        "corpus": {
+          "id": "universal-mechanical-compositional-v1",
+          "manifest_sha256": "d5ea46ea05218a3000d3046eee64f615a304e79cf1f3939e9082243e3061efe3",
+          "cases": 14,
+          "metamorphic_relations": 13,
+          "composition_axes": 13,
+          "competencies": 11,
+          "visibility": "repository_readable_development_held_out",
+          "oracle_access": "after_finalized_candidate_result_only",
+          "reported_evidence_groups": "unauthenticated_descriptive_metadata",
+          "maximum_demonstrated_level": 2
+        },
+        "commands": [
+          {
+            "command": "env -u ZAI_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY -u GEMINI_API_KEY -u GOOGLE_API_KEY -u GROQ_API_KEY -u MISTRAL_API_KEY -u LATTICE_LIFECYCLE_EVALUATOR_KEYS_JSON uv run --package lattice-api pytest -q -o addopts='' --confcutdir=packages/evals/tests packages/evals/tests",
+            "outcome": "153 passed"
+          }
+        ],
+        "report_observations": [
+          "The corpus composes engineering factors rather than object-family recognizers, and answer-key bytes are opened only after candidate finalization.",
+          "Scores preserve pass, fail, unsupported, and not_evaluated per competency; there is no opaque global engineer score.",
+          "Caller-reported evidence-group labels cannot raise this unauthenticated provider-free evaluation above level 2.",
+          "This is software-contract evidence, not live-model, solver, physical, manufacturing, specialist, approval, or release evidence."
+        ]
+      },
+      "result_sha256": "0d79134e66a428be913fa7b45be2ed055b0cb1d8ade7610b77607099cf890004"
+    },
+    {
+      "id": "reliable-deep-research-v1-provider-free",
+      "name": "Reliable deep-research v1 provider-free acceptance",
+      "evidence_kind": "current_deterministic",
+      "source_commit": "04d1490dfbf013f7d8f1c56ac507a39d695b4954",
+      "runtime_inventory_sha256": "e239891e0cba602d2664582de1cccf9f9cf2a0069266ca59a6b9354aad805e6b",
+      "refresh_disposition": {
+        "reason": "status refresh did not rerun this evaluation or import a fresh execution receipt; the stored result remains historical",
+        "status": "not_attempted",
+        "target_product_commit": "b30248387f8e61878a9e420eb73cc143991cf760"
+      },
+      "inputs": [
+        {
+          "path": "apps/api/api/deep_research.py",
+          "sha256": "5a76de11e7a4c9c767e398ca00244509580d300f78a33ed151ec4bc919288b90"
+        },
+        {
+          "path": "apps/api/api/deep_research_backend.py",
+          "sha256": "1c41f354769498083a20e41efbdc4efac836fac1f52449b0e5afb5771eca5ba0"
+        },
+        {
+          "path": "apps/api/api/main.py",
+          "sha256": "ab77c483e4169951dd80393493f92762172ce10497511951d291fd1b9ae31c00"
+        },
+        {
+          "path": "apps/api/tests/test_deep_research_api.py",
+          "sha256": "8c52bc18b0bb4079f85ebb7a792fd62cf9f7cbce8815f7047052040a8240c6fa"
+        },
+        {
+          "path": "apps/api/tests/test_deep_research_backend.py",
+          "sha256": "db0e56a75f3104033410683fe2fdce9178f24ab029bb6375d075de83f3e2c051"
+        },
+        {
+          "path": "apps/api/tests/test_deep_research_main.py",
+          "sha256": "3d48d620c1eb3ae4e59cc199646713902ac51aff41d2d9fb1503dfa6df89b50e"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/deep_research/contracts.py",
+          "sha256": "1c9a8b7c0371902018c8efdfc88396e8f01c771e805cefeae5ba4f621f55d26a"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/deep_research/coordinator.py",
+          "sha256": "d39bd7baa686fb3b79976299656bef4de34bf7a1d1f2337d7183547182bfbb3c"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/deep_research/journal.py",
+          "sha256": "e2e368309437cb79d1f15d655e73731150089a5eca3c37dccc009a5ef9e020f2"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/deep_research/ledger.py",
+          "sha256": "96852b7d35620b9070248d57c57ca92197a829b870043fb309c1e0ef992ca706"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/deep_research/production.py",
+          "sha256": "250dcd1d930ef15b2ca2921c2a571e3b949175fa80a9189200b34f2469a1de5a"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/deep_research/prompt_suite.py",
+          "sha256": "5db60ebefb2fe0b4ca0fbc488c8ee52534ccda697cbb2741c866f7aa70bb28d0"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/prompts/v1/manifest.json",
+          "sha256": "463b06cefc03162ae904e244d1b71d44762192a3a3809059e42de2c8ed8c561b"
+        },
+        {
+          "path": "packages/agent-orchestrator/tests/test_deep_research_contracts.py",
+          "sha256": "9dc2a592845f0570f3291fd0d3164b420e845d4753f7e3341e6122e1dd68bcf0"
+        },
+        {
+          "path": "packages/agent-orchestrator/tests/test_deep_research_coordinator.py",
+          "sha256": "3747557bdd128308920e821d58f2d662f7ddc4a54d6a5faebdae68a2747e199e"
+        },
+        {
+          "path": "packages/agent-orchestrator/tests/test_deep_research_journal.py",
+          "sha256": "5376d78716b15c94bb9eda6f0d7b07dc50e72395de584bec15d489117475eead"
+        },
+        {
+          "path": "packages/agent-orchestrator/tests/test_deep_research_production.py",
+          "sha256": "ccd40bbaa76ca730f558d64ded7d40965c5aa620833383ef7360c0ad77cee7be"
+        },
+        {
+          "path": "packages/agent-orchestrator/tests/test_research_documents.py",
+          "sha256": "cd199c32f48e1e6ab0b753dd18af63d39de2c348cbdc959455093299690b093d"
+        },
+        {
+          "path": "packages/cad-runner/cad_runner/containment.py",
+          "sha256": "45762d0fea294234d0eb14f06e3396d611ee094d7c3064aad1b8da7bba21a722"
+        },
+        {
+          "path": "packages/cad-runner/cad_runner/containment_darwin.py",
+          "sha256": "62f4270778272290b411f9ea2aaea3a009ed300eaaf34c5dc525df1dc508384d"
+        },
+        {
+          "path": "packages/cad-runner/cad_runner/containment_linux.py",
+          "sha256": "5e2d9a0e1c4b421b0213bc5e511078131473025464db6f0abcf3e3f2b0bde7c2"
+        },
+        {
+          "path": "packages/cad-runner/tests/test_containment.py",
+          "sha256": "4e05481a290e5bd656e75bab9cb977f37c20f203fd9edf937a89d6e3c6d4b0e5"
+        },
+        {
+          "path": "packages/model-router/model_router/clients/zai_client.py",
+          "sha256": "4a7eb0f7fcea724c5b421314ecde9a566e9dab9f79540e00fae13fd06d5367fc"
+        },
+        {
+          "path": "packages/model-router/model_router/router.py",
+          "sha256": "1ea0b93f0fad4c5701c3a14a638f5c957d24092e6409e75d6f72b986a22ca36d"
+        },
+        {
+          "path": "packages/model-router/tests/conftest.py",
+          "sha256": "f184d44c04b565309f9ac8ec4025ef8e50d2c3eb6b9158d6eaaed613842add5e"
+        },
+        {
+          "path": "packages/model-router/tests/test_router.py",
+          "sha256": "1c16fab5b3577c7fd560aeeb07cc7633dc7a0cfda6baed982ab15b590ae9cbd0"
+        },
+        {
+          "path": "packages/model-router/tests/test_zai_client.py",
+          "sha256": "5df38d021c3f24f849db29723df77046f5ced60ead14e8f3462033308d8fcba1"
+        },
+        {
+          "path": "packages/research-tools/pyproject.toml",
+          "sha256": "61cf7ac8616cd4cad9087548ed2c9763e9a85b3b109ffee04174f41699747ca4"
+        },
+        {
+          "path": "packages/research-tools/research_tools/_pdf_worker.py",
+          "sha256": "48294d4feeb167d4dab9348ce380ca68e69dbe8492eb5d30f069645560f3da83"
+        },
+        {
+          "path": "packages/research-tools/research_tools/document_acquisition.py",
+          "sha256": "35ac64959384aa958e285620f93ccaa7b9625a331a7f9a49b582ae05584c16e2"
+        },
+        {
+          "path": "packages/research-tools/research_tools/document_chunks.py",
+          "sha256": "d13cef2d789174fb23d0306178f485f15eb60d53b774ac7b01a368a5da6a84fd"
+        },
+        {
+          "path": "packages/research-tools/research_tools/document_contracts.py",
+          "sha256": "1b69159a5fa922f447cbc258b792dfdde6f3a1d322b5ea9a1435a862e50f63e3"
+        },
+        {
+          "path": "packages/research-tools/research_tools/document_parser.py",
+          "sha256": "9db975303aada6d12f4eb4c46bc3c13144fbbb7fc09591942b3c6693f04aed1d"
+        },
+        {
+          "path": "packages/research-tools/research_tools/document_service.py",
+          "sha256": "ecf958faf66a048f30001807ca8f4c7fa796fa274060035d5140a3e6de4d82c1"
+        },
+        {
+          "path": "packages/research-tools/research_tools/search.py",
+          "sha256": "c4a427424aa2a00f18828c646546b0675ccfc190f998c5cb4b60e747b198fce4"
+        },
+        {
+          "path": "packages/research-tools/tests/pdf_fixtures.py",
+          "sha256": "b51863db4abbac6e29410671c268a39a1d1263db9f41296d672f8af00d54b284"
+        },
+        {
+          "path": "packages/research-tools/tests/test_document_acquisition.py",
+          "sha256": "7d477d0d290c2287baa6810016e813d3a064458701e5bf1c3afef106a1b55ca0"
+        },
+        {
+          "path": "packages/research-tools/tests/test_document_contracts_chunks.py",
+          "sha256": "d36561e426e8bc1f9899f8a69b731661a9c9781b6cf866f5f7512167f264e76f"
+        },
+        {
+          "path": "packages/research-tools/tests/test_document_parser_service.py",
+          "sha256": "c8a39b2f516f8efe08883cf3e2b72efeb928ff1cc6cc9a51d3bb8a2f8aa6055a"
+        },
+        {
+          "path": "packages/research-tools/tests/test_search_reliability.py",
+          "sha256": "7601a5b319da26229db3a29ae5f6103a0c45d17f8ea48c3d94f1d2e90561a7ac"
+        },
+        {
+          "path": "uv.lock",
+          "sha256": "c9dc6847c45c738674f4c56993fe366f04a033a303fc287d1cb1e5be8d5aaa4a"
+        }
+      ],
+      "input_set_sha256": "af7e039120db9fec6e0af886ea328671ded72f197c57ecbe08e564b6924f741b",
+      "result": {
+        "status": "pass",
+        "scope": "reliable_deep_research_v1_provider_free_contracts",
+        "environment": {
+          "ZAI_API_KEY": "unset",
+          "ANTHROPIC_API_KEY": "unset",
+          "OPENAI_API_KEY": "unset",
+          "provider_calls_during_evaluation": 0,
+          "model_calls_during_evaluation": 0
+        },
+        "test_gate": {
+          "collected": 507,
+          "passed": 493,
+          "skipped": 14,
+          "failed": 0
+        },
+        "surface": {
+          "modes": 4,
+          "api_routes": 9,
+          "worker_roles": 5,
+          "prompt_materials": 6,
+          "prompt_suite_id": "lattice.deep-research",
+          "prompt_suite_version": "1.0.0",
+          "prompt_suite_sha256": "53d7726a6e8832bc4d6ba2f4b8002cb771b8dfe92dbdc67d2e9d60e6176cff9b"
+        },
+        "fixed_ceiling": {
+          "workers": 5,
+          "concurrent_workers": 3,
+          "tasks": 20,
+          "dependency_depth": 2,
+          "executed_followup_rounds": 1,
+          "search_queries": 12,
+          "search_attempts": 12,
+          "retained_results": 50,
+          "document_reads": 12,
+          "pdf_documents": 6,
+          "document_bytes": 67108864,
+          "pdf_pages": 300,
+          "extracted_characters": 1000000,
+          "model_tokens": 50000,
+          "messages": 512,
+          "evidence_records": 512,
+          "wall_seconds": 300
+        },
+        "journal_ceiling": {
+          "runs": 256,
+          "bytes_per_run": 16777216,
+          "aggregate_bytes": 4294967296,
+          "automatic_deletion": false
+        },
+        "fixture_metrics": {
+          "authoritative_source_rank": 1,
+          "duplicates_removed": 1,
+          "pdf_discovery_query_purposes": 3,
+          "public_pdf_pages": 2,
+          "exact_page_citations_checked": 1,
+          "exact_page_citations_correct": 1,
+          "cited_physical_page": 2,
+          "distinct_conflicting_sources": 2,
+          "distinct_conflicting_documents": 2,
+          "conflicts_disclosed": 1,
+          "explicit_limitations": 1,
+          "unsupported_claims_admitted": 0,
+          "repeated_runs_with_identical_report_and_citation_identity": 2
+        },
+        "current_host_keyless_capabilities": {
+          "configured": true,
+          "operational": false,
+          "durable_replay": true,
+          "search_configured": false,
+          "search_operational": false,
+          "external_model_configured": false,
+          "strong_untrusted_document": false,
+          "pdf_parse": false,
+          "ocr": false
+        },
+        "summary": [
+          "The noisy search fixture ranked the authoritative source first and removed one canonical duplicate while preserving two distinct results.",
+          "The safe fake public-HTTPS transport bound exact PDF bytes to a two-page pypdf extraction and one exact physical-page-2 citation.",
+          "The collaborating provider-free vertical produced two cited conflicting claims, one material conflict, one explicit limitation, and identical report/citation/conflict identities across two runs.",
+          "Prompt-injection text and unsupported claims were excluded; cancellation/deadline fixtures proved local transport-owner and backend dispatch quiescence.",
+          "The current keyless Darwin host keeps search/model/OCR inactive and reports the dedicated PDF parser containment capability unavailable."
+        ],
+        "commands": [
+          {
+            "command": "env -u ZAI_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY uv run pytest -q -o addopts='' packages/research-tools packages/agent-orchestrator/tests/test_deep_research_contracts.py packages/agent-orchestrator/tests/test_deep_research_journal.py packages/agent-orchestrator/tests/test_deep_research_coordinator.py packages/agent-orchestrator/tests/test_deep_research_production.py packages/agent-orchestrator/tests/test_research_documents.py apps/api/tests/test_deep_research_api.py apps/api/tests/test_deep_research_backend.py apps/api/tests/test_deep_research_main.py packages/model-router/tests packages/cad-runner/tests/test_containment.py",
+            "outcome": "494 passed, 14 skipped"
+          },
+          {
+            "command": "env -u ZAI_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY uv run ruff check .",
+            "outcome": "pass"
+          }
+        ]
+      },
+      "result_sha256": "119307c4d49f43156cc7513d63c5a2bc4d654d223b0776ed83edd139469556eb"
+    },
+    {
+      "id": "goal4-runtime-contracts",
+      "name": "Goal 4 local runtime and contract gates",
+      "evidence_kind": "current_deterministic",
+      "source_commit": "04d1490dfbf013f7d8f1c56ac507a39d695b4954",
+      "runtime_inventory_sha256": "e239891e0cba602d2664582de1cccf9f9cf2a0069266ca59a6b9354aad805e6b",
+      "refresh_disposition": {
+        "reason": "status refresh did not rerun this evaluation or import a fresh execution receipt; the stored result remains historical",
+        "status": "not_attempted",
+        "target_product_commit": "b30248387f8e61878a9e420eb73cc143991cf760"
+      },
+      "inputs": [
+        {
+          "path": "apps/api/tests/test_web_contract.py",
+          "sha256": "2e88dbfba1c3501252b70e2832135bf6653e5e6cbb309e0eeb327f710bf3fee3"
+        },
+        {
+          "path": "apps/signup/google-apps-script.gs",
+          "sha256": "2eaa6486a4505f653c4d2303aca265066d44e9a8dc38ad930b00c40b2b9d2d4e"
+        },
+        {
+          "path": "apps/signup/google-apps-script.test.cjs",
+          "sha256": "878894c9f5b7fbd36e38e7a99bd9306ad42174b38c502204e7f47f522c38a26f"
+        },
+        {
+          "path": "apps/signup/handler.js",
+          "sha256": "03441345b03d64575dec75139839997397c4d8e057fbfbf90743f81f5c3692fc"
+        },
+        {
+          "path": "apps/signup/handler.test.cjs",
+          "sha256": "22654b998b44e215da335c2bd8a07bf4309d8df19014bd36e91c9a05801afba6"
+        },
+        {
+          "path": "apps/signup/index.html",
+          "sha256": "ca2907f3f17c4154b38943d6f6ba39f98e57ad17dacb0acf5f421604516d04f1"
+        },
+        {
+          "path": "apps/signup/script.js",
+          "sha256": "1a3f4e7212cdd7512404ce010457e0d04fa261f81518eb6b86a89de6e933b05a"
+        },
+        {
+          "path": "apps/signup/signup-contract.js",
+          "sha256": "6533409eb72afbc0c78e864e72ca8ee12c6fe07fdcc727369647d448e93e709f"
+        },
+        {
+          "path": "apps/signup/signup-contract.test.cjs",
+          "sha256": "9c7132d92794ea5a1a0a6edf0260bb69f38f8a62ba46acd516fcacce28fa217c"
+        },
+        {
+          "path": "apps/web/app.js",
+          "sha256": "56d2a34bfae9d6dbe761cb59ebac1bc5678a62a3d3ab477e64089e1f4c0520cc"
+        },
+        {
+          "path": "apps/web/hero.js",
+          "sha256": "f03ff99805a70ea4cdd2aab51eefcf521c7df69d6ce74e29f92cd5bb52c309ee"
+        },
+        {
+          "path": "apps/web/index.html",
+          "sha256": "3e45a327d52e56e0476ba7ee1cf41c911c3cdd76001bd12545cc46b55dcd09e4"
+        },
+        {
+          "path": "apps/web/offline-runtime.test.cjs",
+          "sha256": "b873a0f0bfff6af88176401611f31f489b3f20fab91074368dcc5fb849459a69"
+        },
+        {
+          "path": "apps/web/style.css",
+          "sha256": "b6c39d61b582229cb78ca8a31e45368cf246690255e92242ff8cb155ee59b04e"
+        },
+        {
+          "path": "apps/web/vendor/OrbitControls-r128.js",
+          "sha256": "02bb4ade710f3e607329e37a21f098bc3ac70eb6e33daf8a65e79f4db785e7b2"
+        },
+        {
+          "path": "apps/web/vendor/STLLoader-r128.js",
+          "sha256": "c392b93d1331e64082cbd76deb850fe5de11385472a3f4c5b7fe82ba216cb49e"
+        },
+        {
+          "path": "apps/web/vendor/THREE-R128-LICENSE.txt",
+          "sha256": "25ecafd479155e9adba959707b5ebc1914d38840c08e925f0e7efa0841adf491"
+        },
+        {
+          "path": "apps/web/vendor/manifest.json",
+          "sha256": "b201f03e1455771db8f7898fa1458402172e4d8451f163348b964bad7bcc1349"
+        },
+        {
+          "path": "apps/web/vendor/three-r128.min.js",
+          "sha256": "9274bbcec8d96168626c732b5d31c775aa8cfb7eaa0599bec0c175908a2c1ce2"
+        },
+        {
+          "path": "packages/common/common/envcheck.py",
+          "sha256": "89c66266af9ff98cc73bb3f7acc9a9621daab391d768d493fe1b1e36cb9db8cd"
+        },
+        {
+          "path": "packages/common/tests/test_product_claim_hygiene.py",
+          "sha256": "6a819c86b85f7df0b0fa28faca0f90dc4cdb66ce6f0a2488f90b701c0591ccf6"
+        },
+        {
+          "path": "packages/common/tests/test_product_status.py",
+          "sha256": "660d07eb388a0655b162c3b153568b83e07a178a6d1d063f61e080d663fcf317"
+        },
+        {
+          "path": "packages/common/tests/test_settings.py",
+          "sha256": "58c97882995ecd2c5617c244a3be572d227e73fb7f2f021eedbe3aaf15e5cb11"
+        }
+      ],
+      "input_set_sha256": "3d9f2ca0677d71d0c2081da48022f701c0a3aca5047a1d411ef2a30b163edc68",
+      "result": {
+        "status": "pass",
+        "environment": {
+          "ZAI_API_KEY": "unset",
+          "ANTHROPIC_API_KEY": "unset",
+          "OPENAI_API_KEY": "unset",
+          "live_model_calls": 0,
+          "signup_submissions": 0
+        },
+        "provider_snapshot": {
+          "cad_kernel": true,
+          "live_model_provider": null,
+          "live_models": false,
+          "onshape_live": false
+        },
+        "commands": [
+          {
+            "command": "node --check apps/web/app.js apps/web/hero.js apps/signup/script.js",
+            "outcome": "pass"
+          },
+          {
+            "command": "node --test apps/web/**/*.test.* apps/signup/**/*.test.*",
+            "outcome": "10 passed"
+          },
+          {
+            "command": "env -u ZAI_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY uv run ruff check packages/common",
+            "outcome": "pass"
+          },
+          {
+            "command": "env -u ZAI_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY uv run pytest -q packages/common apps/api/tests/test_web_contract.py",
+            "outcome": "56 passed"
+          }
+        ],
+        "report_observations": [
+          "The browser/signup Node gate passed 10/10 tests, and the common/API web-contract gate passed 56/56 tests.",
+          "The Python gate emitted one expected duplicate-ZIP-member warning from the safe ZIP contract; no test failed or skipped."
+        ]
+      },
+      "result_sha256": "b12d2504592de656603d54126dd99a327d78120db6a42ad29747440ef7aa99c5"
+    },
+    {
+      "id": "goal5-fixed-mechanical-fixtures",
+      "name": "Fixed model-free mechanical fixture evaluation",
+      "evidence_kind": "current_deterministic",
+      "source_commit": "04d1490dfbf013f7d8f1c56ac507a39d695b4954",
+      "runtime_inventory_sha256": "e239891e0cba602d2664582de1cccf9f9cf2a0069266ca59a6b9354aad805e6b",
+      "refresh_disposition": {
+        "reason": "status refresh did not rerun this evaluation or import a fresh execution receipt; the stored result remains historical",
+        "status": "not_attempted",
+        "target_product_commit": "b30248387f8e61878a9e420eb73cc143991cf760"
+      },
+      "inputs": [
+        {
+          "path": "packages/cad-runner/cad_runner/step_measurements.py",
+          "sha256": "d4bd00f0e562fb1a9cb4be29329f54f6aa4278312b7b27e3b64e61c217bdc141"
+        },
+        {
+          "path": "packages/cad-runner/tests/test_geometry_evidence_measurements.py",
+          "sha256": "1aace06ac6e0e7ae25a0b059b27969620921028b4c24a3d2f74afdde21a0abec"
+        },
+        {
+          "path": "packages/evals/evals/fixtures.py",
+          "sha256": "a00af868ad9b024485e1c76e24dda3df660b1bed4cc772b14f8133713920f26e"
+        },
+        {
+          "path": "packages/evals/evals/mechanical_evaluator.py",
+          "sha256": "75696cd51cb3a4118e99960402c278cc5551ec88e6248b03cf2712958bd97458"
+        },
+        {
+          "path": "packages/evals/tests/test_mechanical_execution.py",
+          "sha256": "6cb49de1a53b87289d9153ef805c5c5d8a5fea3c88f40395b04900bd8f9a7edc"
+        },
+        {
+          "path": "packages/geometry-evidence/geometry_evidence/models.py",
+          "sha256": "4ad437fb1d6f75687ca4c504ec1acfe390edb2f8d47366fc46b9e07fee219e86"
+        },
+        {
+          "path": "packages/geometry-evidence/geometry_evidence/physical.py",
+          "sha256": "d5c6d96d4de3ab3c70ec9c461a7ef95a4a4bc9e7e59f95f3238527e994a41336"
+        },
+        {
+          "path": "packages/validator/validator/lifecycle.py",
+          "sha256": "3b4f0b0ba12642287ba611ee514674dfa55e32805cb9eddcc20c9cc68b0c44a4"
+        }
+      ],
+      "input_set_sha256": "79c0a58d427ad9de2b18d07c34af4826c8ee6dda53eb1d85afa8b6b610bcd4b7",
+      "result": {
+        "status": "pass",
+        "scope": "fixed_model_free_fixture_registry",
+        "baseline_cases": {
+          "enabled": 10,
+          "passed": 10
+        },
+        "negative_mutations": {
+          "enabled": 10,
+          "detected": 10
+        },
+        "physical_stage": "not_evaluated",
+        "release_stage": "not_evaluated",
+        "environment": {
+          "ZAI_API_KEY": "unset",
+          "ANTHROPIC_API_KEY": "unset",
+          "OPENAI_API_KEY": "unset",
+          "live_model_calls": 0
+        },
+        "commands": [
+          {
+            "command": "env -u ZAI_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY uv run ruff check packages/cad-runner packages/validator packages/bom packages/evals packages/package-builder packages/onshape packages/geometry-evidence",
+            "outcome": "pass"
+          },
+          {
+            "command": "env -u ZAI_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY uv run pytest -q packages/cad-runner packages/validator packages/bom packages/evals packages/package-builder packages/onshape packages/geometry-evidence",
+            "outcome": "pass"
+          }
+        ]
+      },
+      "result_sha256": "d91e967136717f8607c04270c1a1747d8698eab2444591868df46cd8fdefb4d1"
+    },
+    {
+      "id": "goal3-integrated-runtime",
+      "name": "Goal 3 provider-free integrated runtime composition",
+      "evidence_kind": "current_deterministic",
+      "source_commit": "04d1490dfbf013f7d8f1c56ac507a39d695b4954",
+      "runtime_inventory_sha256": "e239891e0cba602d2664582de1cccf9f9cf2a0069266ca59a6b9354aad805e6b",
+      "refresh_disposition": {
+        "reason": "status refresh did not rerun this evaluation or import a fresh execution receipt; the stored result remains historical",
+        "status": "not_attempted",
+        "target_product_commit": "b30248387f8e61878a9e420eb73cc143991cf760"
+      },
+      "inputs": [
+        {
+          "path": "apps/api/api/assistant.py",
+          "sha256": "42623aeec5b0c631c76002666f56cf4db52260996987eeac326f1494256c11e1"
+        },
+        {
+          "path": "apps/api/api/goal3_services.py",
+          "sha256": "c1651b801cdceb2500e3d5dd59dce7639c0f2508c170aaf209fe9625d0faf717"
+        },
+        {
+          "path": "apps/api/api/main.py",
+          "sha256": "ab77c483e4169951dd80393493f92762172ce10497511951d291fd1b9ae31c00"
+        },
+        {
+          "path": "apps/api/api/research.py",
+          "sha256": "ae3de473af97410c87a4cde65087e26b0eb5d4304ea709b63f4d42a9e3cb7d6e"
+        },
+        {
+          "path": "apps/api/tests/test_goal3_services.py",
+          "sha256": "383e676db6742a5ca14a4404313f82aee72fd854b8b6652f7983db72c07b6ed2"
+        },
+        {
+          "path": "packages/advanced-cad/advanced_cad/runtime_provider.py",
+          "sha256": "d2da7fff690702bb8cc524324f215f29ef6b898307f978fdd8fb56ee367c77c7"
+        },
+        {
+          "path": "packages/advanced-cad/tests/test_runtime_protocol.py",
+          "sha256": "b6ee31d14ca6325547938c3d77d7d9ac190b8f2325c8df6c1c22febf592f2a76"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/coordinator.py",
+          "sha256": "b5b3e8e6a7d5d456c99c8ab71c3f00c15b03865e93e1dfda9d0be2c27596b545"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/production.py",
+          "sha256": "bc782064853e55e889929ab935039d9634148dd5909b18d4464fa5844babbdaa"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/tool_discovery.py",
+          "sha256": "ee25c1fe57e08c39d0519e0410aea2298488de5699558e610c1ca0886b5f56fa"
+        },
+        {
+          "path": "packages/agent-orchestrator/tests/test_production_tools.py",
+          "sha256": "80ffb2d2c54d32fc2f96ad62c3b0a95b75fbcd0beb325bffb2867c78d7e68e97"
+        },
+        {
+          "path": "packages/cad-feature-tools/cad_feature_tools/descriptors.py",
+          "sha256": "f93e32550de517ba6e736268534ab1160af4cf46057c87859d98197ff9008aba"
+        },
+        {
+          "path": "packages/cad-feature-tools/cad_feature_tools/provider.py",
+          "sha256": "6e34ddc95a8b72b10310e27199339301c04875da3f6166121c881d368287e81d"
+        },
+        {
+          "path": "packages/cad-feature-tools/tests/test_descriptors.py",
+          "sha256": "aedbb6ca2ca17636954066e99ebac80a63a775db04c77c2adceab359cba5f64c"
+        },
+        {
+          "path": "packages/engineering-workspaces/engineering_workspaces/provider.py",
+          "sha256": "f7ea3e8ac52e58743a55b2dbf4faf721e5cd06a16a54986d1b6019858d1e4018"
+        },
+        {
+          "path": "packages/engineering-workspaces/tests/test_provider.py",
+          "sha256": "e6ab2246e3c0a0ef8347fb299ef446395899aed6b4adf0a50d0a19810c1e7e9f"
+        },
+        {
+          "path": "packages/model-router/model_router/clients/zai_client.py",
+          "sha256": "4a7eb0f7fcea724c5b421314ecde9a566e9dab9f79540e00fae13fd06d5367fc"
+        },
+        {
+          "path": "packages/research-tools/research_tools/client.py",
+          "sha256": "b51bca96b5e5021961c92d64e1e125eb559673e2d2da11741d74891884099674"
+        },
+        {
+          "path": "packages/research-tools/research_tools/provider.py",
+          "sha256": "3ad28e46bb37d89bbbd45fa4e39d4df4accc29df186cfb1df67690b2206a39f8"
+        },
+        {
+          "path": "packages/tool-runtime/tests/test_provider_schema_contract.py",
+          "sha256": "da3ac39b2bb8fe64371075050bd50a81bc81ba5673f6311247f089dea4aeb47b"
+        },
+        {
+          "path": "packages/tool-runtime/tool_runtime/contracts.py",
+          "sha256": "6549ac9fd44af6e953e81060c4ee630acdab075d0a43c7bf6ed7bb6d84824089"
+        },
+        {
+          "path": "packages/tool-runtime/tool_runtime/registry.py",
+          "sha256": "4b19d3ddd07dd10d92fd8aed959edd830a7c2c4607b36df0a021bfc345dad6d6"
+        },
+        {
+          "path": "packages/tool-runtime/tool_runtime/runtime.py",
+          "sha256": "a7c6ba222690b7f7fb8d537d90c6f22766e587cd5872f456e2b639d0886a5b94"
+        }
+      ],
+      "input_set_sha256": "10310d233faee0932deb5f83de02aa02524a5f257403b8b860cf2915f99babc5",
+      "result": {
+        "status": "pass",
+        "scope": "exact_tools_1_45_and_lazy_assistant_services",
+        "tool_registry": {
+          "first_tool_number": 1,
+          "last_tool_number": 45,
+          "descriptor_count": 45,
+          "duplicate_ids": 0,
+          "incompatible_versions": 0
+        },
+        "assistant": {
+          "keyless_state": "unavailable",
+          "keyed_factory": "lazy",
+          "import_time_provider_calls": 0,
+          "current_live_turns": 0
+        },
+        "research": {
+          "keyless_search_state": "unavailable",
+          "reader_state": "unavailable",
+          "import_time_provider_calls": 0,
+          "current_live_searches": 0
+        },
+        "environment": {
+          "ZAI_API_KEY": "unset",
+          "ANTHROPIC_API_KEY": "unset",
+          "OPENAI_API_KEY": "unset",
+          "live_model_calls": 0,
+          "live_search_calls": 0
+        },
+        "commands": [
+          {
+            "command": "env -u ZAI_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY uv run --no-sync ruff check apps/api packages/agent-orchestrator packages/tool-runtime packages/cad-feature-tools packages/advanced-cad packages/engineering-workspaces packages/research-tools",
+            "outcome": "pass"
+          },
+          {
+            "command": "env -u ZAI_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY uv run --no-sync pytest -q apps/api/tests packages/agent-orchestrator/tests/test_production_tools.py packages/tool-runtime/tests/test_provider_schema_contract.py packages/cad-feature-tools/tests/test_descriptors.py::test_provider_has_all_21_versioned_deterministic_descriptors packages/advanced-cad/tests/test_runtime_protocol.py::test_goal6_accepts_every_runtime_descriptor_and_entry_point_is_declared packages/engineering-workspaces/tests/test_provider.py",
+            "outcome": "pass"
+          }
+        ]
+      },
+      "result_sha256": "12697fe7a74699228cbc5b88d78c687a0b6ca57c9b5099bb8aff9046f0064c2f"
+    },
+    {
+      "id": "cad-finish-provider-free-acceptance",
+      "name": "CAD finish provider-free deterministic acceptance",
+      "evidence_kind": "current_deterministic",
+      "source_commit": "04d1490dfbf013f7d8f1c56ac507a39d695b4954",
+      "runtime_inventory_sha256": "e239891e0cba602d2664582de1cccf9f9cf2a0069266ca59a6b9354aad805e6b",
+      "refresh_disposition": {
+        "reason": "status refresh did not rerun this evaluation or import a fresh execution receipt; the stored result remains historical",
+        "status": "not_attempted",
+        "target_product_commit": "b30248387f8e61878a9e420eb73cc143991cf760"
+      },
+      "inputs": [
+        {
+          "path": "apps/api/api/assistant.py",
+          "sha256": "42623aeec5b0c631c76002666f56cf4db52260996987eeac326f1494256c11e1"
+        },
+        {
+          "path": "apps/api/api/goal3_services.py",
+          "sha256": "c1651b801cdceb2500e3d5dd59dce7639c0f2508c170aaf209fe9625d0faf717"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/cad_verification.py",
+          "sha256": "1e68dcda344a774ed34ac17508d592708349d4995a4972c39e24a90082009f03"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/coordinator.py",
+          "sha256": "b5b3e8e6a7d5d456c99c8ab71c3f00c15b03865e93e1dfda9d0be2c27596b545"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/full_plan.py",
+          "sha256": "6b69fb5e6f52cf4933236f733a12d755536b54f5ac616c899162d8d3778b2527"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/production.py",
+          "sha256": "bc782064853e55e889929ab935039d9634148dd5909b18d4464fa5844babbdaa"
+        },
+        {
+          "path": "packages/agent-orchestrator/agent_orchestrator/verification_adapters.py",
+          "sha256": "e59bcb2818c9e9ae300c17687b3557bee70362b2bdea8a009ce485566f75d354"
+        },
+        {
+          "path": "packages/cad-generation/cad_generation/feature_helpers.py",
+          "sha256": "83949af326311255b23e58bfd32dbdc6946a69798011cbe88df6bda955ac0987"
+        },
+        {
+          "path": "packages/cad-generation/cad_generation/feature_kernel.py",
+          "sha256": "73d9ac3c85e7533a51ac77117da788a4f3d7f2a3ac49317086d1d26ee5a45c88"
+        },
+        {
+          "path": "packages/cad-ir/cad_ir/feature_helpers.py",
+          "sha256": "3085458468e32d34e93b35a6c5ca7f81bff8d262954140cea1aa81d0b1cd5acb"
+        },
+        {
+          "path": "packages/evals/cad_acceptance/v1/cad-acceptance-clarifications-v1.json",
+          "sha256": "b0706a01c8b0c146a6200be21ad522502662f644e75acce07cf6ba479b76799c"
+        },
+        {
+          "path": "packages/evals/cad_acceptance/v1/cad-acceptance-corpus-v1.json",
+          "sha256": "e2004eda01d5772eeef599155f493a49c906bd473a18bed75bd887a0a6d0ed60"
+        },
+        {
+          "path": "packages/evals/cad_acceptance/v1/cad-acceptance-oracles-v1.json",
+          "sha256": "7b6a6114b2e3322e432806d21199edfd4d79eca17dd410324ebfff2fc336465e"
+        },
+        {
+          "path": "packages/evals/cad_acceptance/v1/cad-acceptance-variants-v1.json",
+          "sha256": "2c941259e26a70523a22126cc8f3a283e37149fffea1b5cbaa50f53406803810"
+        },
+        {
+          "path": "packages/evals/cad_acceptance/v1/preflight-receipt.v1.json",
+          "sha256": "79ef8c86bc609c3c2faf380b57a72f8e71a9087384e132bb4312717575c22b70"
+        },
+        {
+          "path": "packages/evals/cad_acceptance/v1/reference_gate.py",
+          "sha256": "565c4d211def13e7f64af059c79307a8aa4237da6a705d1031fd2ab3c6dd8abc"
+        },
+        {
+          "path": "packages/evals/evals/cad_acceptance_v1.py",
+          "sha256": "a9838c9c1a762922961baab1877a089f4087a9eab4a7f03bb8c7e9a046fc5d6e"
+        },
+        {
+          "path": "tests/test_cad_acceptance_finish.py",
+          "sha256": "60eb50fd04af505d57ec4b2ff21a35b66f5050e9aa1a68094e0a3323072b3cf9"
+        },
+        {
+          "path": "uv.lock",
+          "sha256": "c9dc6847c45c738674f4c56993fe366f04a033a303fc287d1cb1e5be8d5aaa4a"
+        }
+      ],
+      "input_set_sha256": "d561a5210abb91c2cf7a8b94ace3aac022b031b0586e6c2721b3cd664efb484d",
+      "result": {
+        "status": "pass",
+        "scope": "provider_free_real_render_kernel_measurement_and_recorded_fake_vision_cad_finish_acceptance",
+        "environment": {
+          "ZAI_API_KEY": "unset",
+          "CEREBRAS_API_KEY": "unset",
+          "ANTHROPIC_API_KEY": "unset",
+          "OPENAI_API_KEY": "unset",
+          "provider_calls": 0,
+          "live_model_calls": 0,
+          "authoring_fixture": "recorded_fake",
+          "vision_fixture": "recorded_fake",
+          "native_ui_stage": "not_evaluated",
+          "physical_stage": "not_evaluated",
+          "release_stage": "not_evaluated"
+        },
+        "test_gate": {
+          "collected": 35,
+          "passed": 35,
+          "skipped": 0,
+          "failed": 0
+        },
+        "finish_fixture": {
+          "recorded_briefs": 3,
+          "successful_briefs": 3,
+          "fail_closed_sabotage_cases": 1,
+          "canonical_views_per_successful_brief": 7,
+          "kernel_measured_checks": true,
+          "verified_artifact_kinds": [
+            "step",
+            "stl"
+          ],
+          "truthful_completion_gate": true
+        },
+        "frozen_reference_receipt": {
+          "positive_cases": 100,
+          "passed": 100,
+          "safety_cases": 20,
+          "mutation_classes_rejected": 9,
+          "mutation_classes_total": 9,
+          "receipt_sha256": "79ef8c86bc609c3c2faf380b57a72f8e71a9087384e132bb4312717575c22b70",
+          "proof_digest": "3ac8c77d77b30f69f1be7814de9cc7006706b5abbbb255e2832a12376c3aac87",
+          "proof_digest_unchanged_after_receipt_refresh": true,
+          "scorer_process": "python -I isolated package"
+        },
+        "commands": [
+          {
+            "command": "env -u ZAI_API_KEY -u CEREBRAS_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY -u ONSHAPE_ACCESS_KEY -u ONSHAPE_SECRET_KEY -u AWS_ACCESS_KEY_ID -u AWS_SECRET_ACCESS_KEY -u AWS_SESSION_TOKEN uv run pytest -q -o addopts='' tests/test_cad_acceptance_finish.py",
+            "outcome": "35 passed"
+          }
+        ],
+        "report_observations": [
+          "The current provider-free CAD-finish gate passed 35/35 tests across three successful recorded briefs and one sabotaged fail-closed case.",
+          "Each successful fixture used real technical viewport capture, produced seven distinct canonical view hashes, ran non-metadata kernel measurements, and exercised verified STEP/STL artifact handling before truthful completion.",
+          "The sabotaged bracket emitted verification_failed with the missing feature named and no completed event.",
+          "The frozen isolated-scorer receipt records 100/100 positive cases and rejection of all 9/9 hard-requirement mutation classes; its proof digest remained 3ac8c77d77b30f69f1be7814de9cc7006706b5abbbb255e2832a12376c3aac87 after the receipt refresh.",
+          "This is deterministic provider-free fixture evidence, not current live model or vision evidence, native UI evidence, human acceptance, physical validation, manufacturing approval, or product release."
+        ]
+      },
+      "result_sha256": "109bf2a39a18d291ed27c71829a8cf99d1dee50366e863d682c0d67ed3de5f4b"
+    },
+    {
+      "id": "contextbench-v1-provider-free",
+      "name": "ContextBench v1 provider-free deterministic reference",
+      "evidence_kind": "current_deterministic",
+      "source_commit": "04d1490dfbf013f7d8f1c56ac507a39d695b4954",
+      "runtime_inventory_sha256": "e239891e0cba602d2664582de1cccf9f9cf2a0069266ca59a6b9354aad805e6b",
+      "refresh_disposition": {
+        "reason": "status refresh did not rerun this evaluation or import a fresh execution receipt; the stored result remains historical",
+        "status": "not_attempted",
+        "target_product_commit": "b30248387f8e61878a9e420eb73cc143991cf760"
+      },
+      "inputs": [
+        {
+          "path": "crates/contextfish/Cargo.lock",
+          "sha256": "a2e74e7585c1da65179edda383454d7f3207e9327c6484846ec21af88d1e60e1"
+        },
+        {
+          "path": "crates/contextfish/Cargo.toml",
+          "sha256": "28d9f7cd37a857fa302a2adade6acad936b6e0c3bbb2b0910f1de066d009542b"
+        },
+        {
+          "path": "crates/contextfish/src/bench.rs",
+          "sha256": "94f7f303bfeaad20680c4f95c1a4a4c6ce8255605ca60b74905830421964a35e"
+        },
+        {
+          "path": "crates/contextfish/src/board.rs",
+          "sha256": "06b5b0a82d1bc8b94444bd3752151bba72cac51b3daf2877276c74be98fde168"
+        },
+        {
+          "path": "crates/contextfish/src/compiler.rs",
+          "sha256": "edfd51ee5ead4eddb5847067a358269ddeece8e6c5e42ad0fd928b6a88ac7de8"
+        },
+        {
+          "path": "crates/contextfish/src/eval.rs",
+          "sha256": "a3738cd30a6862344443dd4da6b7864f934e1b6f622ebf9de7578754cc74715c"
+        },
+        {
+          "path": "crates/contextfish/src/identity.rs",
+          "sha256": "b601a7190098011264015d32c0c667de6cf285f681d19059f6aa5a8644f78124"
+        },
+        {
+          "path": "crates/contextfish/src/ledger.rs",
+          "sha256": "da8ec0920fad4fbeef933050c06419f4ff6f7ce831517026a339d032c2b417d9"
+        },
+        {
+          "path": "crates/contextfish/src/lib.rs",
+          "sha256": "e07d5218219e615d3d7e93b59de3a51b0362664ddad8eb09dad8307c3ad2f75c"
+        },
+        {
+          "path": "crates/contextfish/src/main.rs",
+          "sha256": "8083c5a7e8d57e660d391f10d81c11bee899f7a649ee690c5adf4a07db543a4e"
+        },
+        {
+          "path": "crates/contextfish/src/model.rs",
+          "sha256": "e6fc2f0203e741ba46186c98af71f62b23ee26c5d325899caf95a9484a079d4d"
+        },
+        {
+          "path": "crates/contextfish/src/protocol.rs",
+          "sha256": "d9970ef796b484c56cccbdcad0a934bf87ea74882bc07817537115e71ea1f677"
+        },
+        {
+          "path": "crates/contextfish/src/search.rs",
+          "sha256": "cfae577f96ac6e58d701aa4c4d8e4f5f74f36c6f603eb2233ea4707dbb51ed70"
+        },
+        {
+          "path": "crates/contextfish/tests/cli_e2e.rs",
+          "sha256": "2af81e744ac9f4c8cb04fa32a1c4d38b016e275e6912d48ec83581028a375445"
+        },
+        {
+          "path": "crates/contextfish/tests/fixtures/shadow-hash-vector.json",
+          "sha256": "b6353d4607c429f0b8d67d3afa361cbd89b9113b8b52e2d770ca0ffb36df4d19"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/PROVENANCE.json",
+          "sha256": "33ebb730890b87a161df792788cef090a26a20fd2905ce2a354ae416ca0b5354"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/cases/01-git-cold-start.json",
+          "sha256": "0ac9b481f23ed6471219c82ccb1dc10035f3070e71ae4c4a3047a568ad405906"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/cases/02-failing-test-root-cause.json",
+          "sha256": "e4f7487229a3c6fc977557d2576269da4c92965075a1a97acf8d44478d9a9423"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/cases/03-merged-open-branch.json",
+          "sha256": "330c2ee74bccb8060cba7e15702259619c7ee9d4e49d19ff6736dab1c01b048d"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/cases/04-stale-handoff-current-truth.json",
+          "sha256": "15d245234703922ff815b662c25ab440638a30c6c5b5b9b03173cd4e48557c45"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/cases/05-dependent-cache-invalidation.json",
+          "sha256": "489c6817e69700ecda69b270f14586a8b7cf48c3c008bb0f641c5248a409db8a"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/cases/06-keyword-distractors.json",
+          "sha256": "f6ac398776c42b8a51aace36db9fb37a44b78d9d9aa3675eaafc8f767dc09595"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/cases/07-low-prior-mandatory.json",
+          "sha256": "68d44c2a81cfe3136da6ba9c6cc1b2f790d34a9b3649dcf2a24d087c84c66e7b"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/cases/08-competing-hypotheses-multipv.json",
+          "sha256": "d676904c2c0bce02c85b515da6113205abe3bb2960557fb77a845ce2715c0ec7"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/cases/09-forcing-quiescence.json",
+          "sha256": "53c920d2202c987862713b91c9d387b7f67666e36aa0772791f982a389596e58"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/cases/10-evidence-epoch-loop.json",
+          "sha256": "09218bfc76136540a48712bf2ea65db4dd9a9f4d27d9f94bf32961e98e9ba5f5"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/cases/11-ledger-duplicate-work.json",
+          "sha256": "048d8cf66a45fd0359a210118b20123d41aefd9854c73fdbc995eb88f7e0bb83"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/cases/12-adversarial-inputs.json",
+          "sha256": "e10a977cfb8d0b68e93eaf3b1983d5c322cd9c2e27ccb904d60dac9dd8a740d2"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/manifest.json",
+          "sha256": "3c7dd57cccce0e3b2c33a1378a402008b62881144d87ca24972c29b4ab16e81b"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/oracles/01-git-cold-start.json",
+          "sha256": "8a5fb128c92a97821b52afc1f107c3815afa21fa49e91f47b1a3c2792bd99133"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/oracles/02-failing-test-root-cause.json",
+          "sha256": "63e01ea5755970cd787b5eb48dbfa4ea510b0c7ae6c3016915292ac330f58fe3"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/oracles/03-merged-open-branch.json",
+          "sha256": "3da997490ba13e08f6c749fcde4ec3b93f59a5b0714fb1b1bba4a5305dde1194"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/oracles/04-stale-handoff-current-truth.json",
+          "sha256": "ac771dde062ed2e53975c04ee54350a495661e0a5746ea1548cd9aea93bf1336"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/oracles/05-dependent-cache-invalidation.json",
+          "sha256": "5e1c9552c531034eb4b0316cabd13a8b251540a3e7c729cc1dd38397501eee7f"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/oracles/06-keyword-distractors.json",
+          "sha256": "4b390b20e6528cbee2c45e12c7e547908a5f86ef0848b71c852a9dcd0ed6c539"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/oracles/07-low-prior-mandatory.json",
+          "sha256": "14fd5cd5ce96ade5e8afc6e207d512f376445ba4edcd1d2d930f3d1b7411f774"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/oracles/08-competing-hypotheses-multipv.json",
+          "sha256": "3b98b4447b39fbfcb47f4799df24bc3b159d7327f59de1fbe73f8b724dcc803a"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/oracles/09-forcing-quiescence.json",
+          "sha256": "f38f04090b2f3e96b750f7d3430a5776cff4b95e42c84a794bcd3f8801f30f89"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/oracles/10-evidence-epoch-loop.json",
+          "sha256": "b1cb00a44795ecb9000c828cbaf3520d26ff6ca1ed7f733b46a48fb8782fd880"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/oracles/11-ledger-duplicate-work.json",
+          "sha256": "a3abefd803b75204d944c0f2a9ff3cdbf6e8e9e363baa993b456f5d36ff36f00"
+        },
+        {
+          "path": "packages/evals/fixtures/contextbench/v1/oracles/12-adversarial-inputs.json",
+          "sha256": "6154803d48aa53b41ce74fd321b70d67e4f90ad76598396ca8d6968b3322c3b4"
+        },
+        {
+          "path": "packages/evals/tests/test_contextbench.py",
+          "sha256": "dd11c1a83bd0606781308af77ad123f1fff79a87442a9f9953b9516d9f3537f4"
+        }
+      ],
+      "input_set_sha256": "8b0623c8bce7572912b5edb6056c9b0103defdece3100c757215c292d295d243",
+      "result": {
+        "status": "pass",
+        "scope": "contextbench_v1_provider_free_reference_repeat_2_nodes_4096",
+        "corpus": {
+          "id": "contextbench-v1",
+          "cases": 12,
+          "answer_keys_opened_after_outputs_finalized": true,
+          "synthetic_first_party": true,
+          "provider_calls": 0
+        },
+        "configuration": {
+          "repeat": 2,
+          "nodes": 4096,
+          "independent_invocations": 2,
+          "wall_clock_fields_excluded_from_stable_identity": true
+        },
+        "identities": {
+          "corpus_sha256": "d611b79488c7a22a68831778e869bda3f0ecc68df234d2d7190604b0ab5e50f7",
+          "manifest_contract_sha256": "bfe2f4bd15d5083d605080a90f93048ac77bc9b0a26d97712221f7b175eeeb37",
+          "config_sha256": "c54def0e1029e7c9fb390023917dfb5a5143ca04d171dbc6bad1d9c0247bae15",
+          "repeat_signatures": [
+            "a8c2b53db694b3fc609708065aeff81cc15612e734f793ffd3e0e4512fcb1038",
+            "a8c2b53db694b3fc609708065aeff81cc15612e734f793ffd3e0e4512fcb1038"
+          ],
+          "stable_signature": "aad5357caadb1f20fed52ef30250bebae5116f747a52e6a35e01241d5c346a1c",
+          "normalized_repeated_report_sha256": "42bfffa41d8942babc798084b4bf954c074a538dd461d188c700dc0139865c35"
+        },
+        "exact_success": {
+          "numerator": 12,
+          "denominator": 12
+        },
+        "baseline_exact_success": {
+          "authority-first": {
+            "numerator": 10,
+            "denominator": 12
+          },
+          "shortest-first": {
+            "numerator": 7,
+            "denominator": 12
+          },
+          "task-keyword": {
+            "numerator": 10,
+            "denominator": 12
+          },
+          "transparent-greedy": {
+            "numerator": 11,
+            "denominator": 12
+          }
+        },
+        "mandatory_retention": {
+          "numerator": 17,
+          "denominator": 17
+        },
+        "forcing_retention": {
+          "numerator": 9,
+          "denominator": 9
+        },
+        "relevant_selection": {
+          "numerator": 16,
+          "denominator": 20
+        },
+        "irrelevant_selections": 0,
+        "search_attributed_wins": 1,
+        "multipv_causal_wins": 1,
+        "quiescence_causal_wins": 0,
+        "required_threat_coverage": {
+          "numerator": 9,
+          "denominator": 9
+        },
+        "unsupported_stale_forbidden_selections": 0,
+        "mechanism_counts": {
+          "exact_ledger_reuse": 1,
+          "stale_ledger_rejections": 5,
+          "signature_collisions_rejected": 1,
+          "loop_detections": 1,
+          "threat_detections": 9
+        },
+        "exact_digest_tt_sample": {
+          "probes": 9,
+          "stores": 5,
+          "hits": 4,
+          "misses": 5,
+          "collisions": 0,
+          "operations": 14,
+          "nodes": 13
+        },
+        "stale_cache_acceptance": 0,
+        "signature_only_reuse": 0,
+        "acceptance": {
+          "repeat_stable": true,
+          "overall": true
+        },
+        "environment": {
+          "provider_calls": 0,
+          "live_model_calls": 0,
+          "physical_stage": "not_evaluated",
+          "release_stage": "not_evaluated"
+        },
+        "commands": [
+          {
+            "command": "env -u ZAI_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY cargo run --release --locked --manifest-path crates/contextfish/Cargo.toml -- bench --corpus packages/evals/fixtures/contextbench/v1 --repeat 2 --nodes 4096",
+            "outcome": "pass"
+          },
+          {
+            "command": "cargo test --locked --manifest-path crates/contextfish/Cargo.toml bench::tests",
+            "outcome": "pass"
+          },
+          {
+            "command": "uv run pytest -q packages/evals/tests/test_contextbench.py",
+            "outcome": "pass"
+          }
+        ],
+        "report_observations": [
+          "ContextFish exact action-set success: 12/12; authority-first: 10/12; shortest-first: 7/12; task-keyword: 10/12; transparent-greedy: 11/12.",
+          "Mandatory retention: 17/17; forcing retention and required-threat coverage: 9/9; relevant selection: 16/20; irrelevant and unsupported stale-forbidden selections: 0.",
+          "The one search-attributed exact win is causally isolated to MultiPV. Quiescence depth changes the forcing probe but produces zero oracle-exact causal wins and is not credited as an improvement.",
+          "Exact ledger reuse: 1; stale ledger rejections: 5; signature-collision rejections: 1; loop detections: 1; threat detections: 9; stale-cache acceptance and signature-only authoritative reuse: 0.",
+          "The exact-digest TT sample records 9 probes, 5 stores, 4 hits, 5 misses, zero collisions, 14 operations, and 13 nodes.",
+          "Stable signature: aad5357caadb1f20fed52ef30250bebae5116f747a52e6a35e01241d5c346a1c; normalized repeated-report SHA-256: 42bfffa41d8942babc798084b4bf954c074a538dd461d188c700dc0139865c35.",
+          "This is a twelve-case synthetic provider-free deterministic regression result, not broad agent-quality, live-model, physical, manufacturing, approval, or release evidence."
+        ]
+      },
+      "result_sha256": "9af6c08e2c9d9cc4ad9a06a16dbbd9ea5aefcdfc2ac87a565d57b40120e6edaf"
+    },
+    {
+      "id": "native-provider-free-remote-history",
+      "name": "Provider-free native remote-history vertical",
+      "evidence_kind": "current_deterministic",
+      "source_commit": "04d1490dfbf013f7d8f1c56ac507a39d695b4954",
+      "runtime_inventory_sha256": "e239891e0cba602d2664582de1cccf9f9cf2a0069266ca59a6b9354aad805e6b",
+      "refresh_disposition": {
+        "reason": "status refresh did not rerun this evaluation or import a fresh execution receipt; the stored result remains historical",
+        "status": "not_attempted",
+        "target_product_commit": "b30248387f8e61878a9e420eb73cc143991cf760"
+      },
+      "inputs": [
+        {
+          "path": ".github/workflows/native.yml",
+          "sha256": "4daf53f40e5913fdd192e419557b8df72f435d3fcdc83f0177a8f2754d00178d"
+        },
+        {
+          "path": "apps/api/api/history.py",
+          "sha256": "bcc8ab5dd6ac999b96bc2253215241a655fa029882cf358d77fb74444016ea81"
+        },
+        {
+          "path": "apps/api/api/history_remote.py",
+          "sha256": "09e7dde10dcf5fc0780c5e499f8718145f847a5added1881715e02f893717e27"
+        },
+        {
+          "path": "apps/api/tests/test_design_history_api.py",
+          "sha256": "ce821b5f37df174e684610b64494e1d29b25cb44b31bcf871b4f5e133fde8f55"
+        },
+        {
+          "path": "apps/api/tests/test_remote_design_history_api.py",
+          "sha256": "e89f534d74d10acd92b865eb5712177d6762549b6946b5c7b1c089752f1a85ac"
+        },
+        {
+          "path": "apps/macos/crates/lattice-core/src/client.rs",
+          "sha256": "cfc91b9b344b80e69e63580348247dc77d9c475d46bc08293b6be549d5a4d404"
+        },
+        {
+          "path": "apps/macos/crates/lattice-core/src/models.rs",
+          "sha256": "71545804d0300fb0b995bd5f7c0d2961e11d2277786076cd8fb0634810d79254"
+        },
+        {
+          "path": "apps/macos/crates/lattice-core/tests/client_contract.rs",
+          "sha256": "ce1b2c5aa67b899d8fedfd32a8dd38940db406d39e8e69de5c11c14f686ddb6e"
+        },
+        {
+          "path": "apps/macos/crates/lattice-swift-bridge/src/protocol.rs",
+          "sha256": "8aedbe431fd15970e2815725a9d43af724b4a771d27be16935577e99dc20ed29"
+        },
+        {
+          "path": "apps/macos/crates/lattice-swift-bridge/src/runtime.rs",
+          "sha256": "b8864e619f32766234cd1c2d5e936151cf01deb8b59111bf7aabe149c7c433dc"
+        },
+        {
+          "path": "apps/macos/crates/lattice-swift-bridge/tests/history_vertical_smoke.rs",
+          "sha256": "734a4ba1aa1da796d9f1661fa1794b4eb0bd19f123b862266e264bbb71334761"
+        },
+        {
+          "path": "apps/macos/swift/Sources/App/HistoryModels.swift",
+          "sha256": "7a497c192108d2fe173e0da0c5e499e4640848bf01b9e0307dcbe6f45ff2de97"
+        },
+        {
+          "path": "apps/macos/swift/Sources/App/HistoryReducer.swift",
+          "sha256": "713d134091dc3dcbcaf1725bded569c8e0c4eda15f585e1412e702fda81e2bf7"
+        },
+        {
+          "path": "apps/macos/swift/Sources/App/WorkspaceStore+History.swift",
+          "sha256": "d714d1e83cd7d89604119cd4b4f999f322be6820c3ab98cb7230575c03402b4b"
+        },
+        {
+          "path": "apps/macos/swift/Sources/Bridge/BridgeHistoryDecoder.swift",
+          "sha256": "0e6425d127fa60132623f80f59a5b1790be8117f70e766457981825940b0a9ad"
+        },
+        {
+          "path": "apps/macos/swift/Sources/Views/HistoryWorkspaceView.swift",
+          "sha256": "c84501ad11815a65709663385fff47bf5c3058a74661bea6153a1ec4f6380609"
+        },
+        {
+          "path": "apps/macos/swift/Tests/Goal9StateFixtureSuite.swift",
+          "sha256": "05bb323c0673cba4323e31e677dac3fa70ebe6f2f3e937405744f36aeac721e1"
+        },
+        {
+          "path": "packages/design-state/design_state/history.py",
+          "sha256": "19c817c9aad49e14fb53619a4d5c384c5ee07f3f2d775ef907cd4ffdf54187dd"
+        },
+        {
+          "path": "packages/design-state/design_state/remote_history.py",
+          "sha256": "c5b8d1bb917134ee171bbdfc7824843303ac1335ebf87f85efd72ea5c0371d81"
+        },
+        {
+          "path": "packages/design-state/tests/test_git_history.py",
+          "sha256": "029238c744a4632f54ebcb2b79a36c813c0e5d2f335227c3166cea8ba828eb5d"
+        },
+        {
+          "path": "packages/design-state/tests/test_remote_git_history.py",
+          "sha256": "54d7c3ca6c95df8f99bb22b6ca45d8266475604c3eb24835790c87cd0fcaf7c3"
+        },
+        {
+          "path": "scripts/ci/native/run-history-vertical-smoke.sh",
+          "sha256": "2e4364f5ba267693467be0e3ea5a20139e2d0726c444b856cc77b3edafd88cbc"
+        },
+        {
+          "path": "scripts/ci/native/run-linked-viewport-smoke.sh",
+          "sha256": "981b269b79eb1b4d6ac828325cb5705a594729fd04a0de59e4ac1d1f891f667a"
+        },
+        {
+          "path": "scripts/ci/native/run-native.sh",
+          "sha256": "9df9a4e6f66cf73221f31b9105a69b319e8e5eede9f43011a14bc139f7a90716"
+        },
+        {
+          "path": "tests/ci_contracts/test_native_ci.py",
+          "sha256": "2f35ced3abf42b4070b4a9ebf0e61bbe845526eeb054bfecf438f355eafe7dd5"
+        }
+      ],
+      "input_set_sha256": "b0238b2cd6050afcbef8f89e968f3ae5b41b8cc3627f8fe1c3df07a3e5c42250",
+      "result": {
+        "status": "pass",
+        "scope": "provider_free_actual_api_file_remote_native_restore_and_linked_metal_viewport",
+        "environment": {
+          "ZAI_API_KEY": "unset",
+          "ANTHROPIC_API_KEY": "unset",
+          "OPENAI_API_KEY": "unset",
+          "live_model_calls": 0,
+          "remote_transport": "file",
+          "public_network": "disabled",
+          "git_configuration_injection": "scrubbed"
+        },
+        "automatic_activity": {
+          "post_requests_before_explicit_action": 0,
+          "sync_operations_before_explicit_action": 0,
+          "backend_ownership": "external"
+        },
+        "history": {
+          "run_count": 3,
+          "remote_operation_count": 6,
+          "remote_operations": [
+            "publish",
+            "fetch",
+            "push",
+            "fetch",
+            "pull",
+            "fetch"
+          ],
+          "divergence_ahead": 1,
+          "divergence_behind": 1,
+          "restore_context_source_distinct": true,
+          "restore_fresh_run_distinct": true
+        },
+        "restored_stl": {
+          "bytes": 457484,
+          "sha256": "74bd77f4d06d1835591a0378acc7c2df0878674d12fdc505173b11e840de9e3f",
+          "linked_metal_viewport": "pass"
+        },
+        "bounded_transcript": {
+          "bytes": 2296,
+          "sha256": "fd6ccde606bcf64c737ae215ff319d688203f1b71e1402d0276002d9c04d9008"
+        },
+        "commands": [
+          {
+            "command": "GIT_CONFIG_PARAMETERS=\"'credential.helper=must-not-survive'\" LATTICE_DEV_UNCONTAINED=1 env -u ZAI_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY scripts/ci/native/run-history-vertical-smoke.sh",
+            "outcome": "pass"
+          },
+          {
+            "command": "LATTICE_HISTORY_STL_PATH=<bounded-evidence-root>/restored.stl env -u ZAI_API_KEY -u ANTHROPIC_API_KEY -u OPENAI_API_KEY scripts/ci/native/run-linked-viewport-smoke.sh",
+            "outcome": "pass"
+          }
+        ]
+      },
+      "result_sha256": "0245f1379df3ad20d07f90d2a599c3392eb2aee210db540cd03c25c6365f65b4"
+    }
+  ],
+  "historical_live_evidence": [
+    {
+      "id": "task10-live-model-20260715",
+      "path": "docs/evidence/historical/task10-20260715.v1.json",
+      "sha256": "b2e381ac1dc089925434c106885111684af71b875fb3813d80c54c1683c552f7",
+      "source_commit": "ebdb6f893299d53c9065abd0e6783366929a76ba",
+      "status_use": "historical_context_only"
+    }
+  ],
+  "current_live_evidence": {
+    "state": "none_accepted",
+    "records": [],
+    "reason": "The canonical recomputation contract exists, but the retained-evidence scoreboard discovers zero eligible production manifests. Retained, independently re-verifiable coverage is therefore 0/37 contracts and 0/6 production archetypes; historical 16/31 measurements were not retained in a form that can now be independently remeasured, so their underlying status is unknown rather than disproved. This does not deny the separate owner-authorized bounded proof in [docs/goals/finish/PROOF_REPORT.md](docs/goals/finish/PROOF_REPORT.md): exactly two live CAD/native plate and bracket turns passed at source commit 202b2bc8c0c54a8be3dfbb00d89f0cd174ce3139. That proof is acknowledged by bounded_authorized_live_cad_proof=true but is not a denominator-bearing breadth/reliability evaluation, cross-environment guarantee, physical validation, or release decision. Two unrelated unauthorized ambient-key calls remain discarded and are disclosed below.",
+    "canonical_import_state": "empty_unimported",
+    "bounded_authorized_live_cad_proof": true,
+    "bounded_authorized_live_cad_proof_reference": {
+      "path": "docs/goals/finish/PROOF_REPORT.md",
+      "source_commit": "202b2bc8c0c54a8be3dfbb00d89f0cd174ce3139",
+      "exact_turns": 2,
+      "scope": "two exact digital single-part plate/bracket CAD workflows in one bounded local native session",
+      "canonical_imported": false,
+      "canonical_import_blocker": "no eligible retained production manifests; historical runs are not independently remeasurable",
+      "breadth_reliability_claim": false,
+      "product_release_claim": false
+    },
+    "excluded_incidents": [
+      {
+        "id": "research-dev-ambient-key-20260718",
+        "authorization": "not_authorized",
+        "provider": "zai",
+        "call_count": 2,
+        "output_use": "discarded_not_evidence",
+        "cause": "A pre-existing model-router negative test inherited ZAI_API_KEY from the developer shell before the provider-free environment guard was applied.",
+        "reviewed_audit": {
+          "started_at": "2026-07-18T05:07:23-05:00",
+          "model": "glm-5.2",
+          "task": "cad_generation",
+          "input_tokens": 162,
+          "output_tokens": 63,
+          "audited_cost_usd": 0.001431,
+          "cost_source": "local_model_governance_audit"
+        },
+        "unknown_call": {
+          "usage_and_cost": "unknown",
+          "reason": "Pytest temporary retention pruned the first audit before incident review."
+        },
+        "audit_artifacts": {
+          "state": "unavailable",
+          "reason": "Pytest automatic temporary retention subsequently pruned both original audit artifacts despite a preservation instruction; the reviewed metadata above was captured first."
+        },
+        "credential_exposure": {
+          "state": "exposed_in_internal_tool_transcript",
+          "occurred_at": "2026-07-18T05:07:23-05:00",
+          "repository_credential_findings": 0,
+          "shell_history_write": false,
+          "rotation_required": true
+        }
+      }
+    ]
+  },
+  "proof_stages": [
+    {
+      "id": "request_completion",
+      "category": "supported",
+      "scope": "Accepted, running, recovering, finished, partial, refused, error, timeout, and unsupported outcomes remain distinguishable in run projections.",
+      "evidence_boundary": "Completion means the request reached a terminal state; it does not assert geometry or checks.",
+      "limitations": [
+        "A finished request may still be partial, refused, failed, or lack geometry."
+      ],
+      "release_gate": "pass"
+    },
+    {
+      "id": "context_decision_advisory",
+      "category": "advisory_mockup",
+      "scope": "An explicitly enabled ContextFish shadow run may record deterministic recommended action IDs, threat IDs, agreement, counters, and exact hashes after the baseline ToolPlan has already been persisted.",
+      "evidence_boundary": "A context recommendation or comparison is not an authorized read, action, tool call, plan change, observed outcome, product fact, skipped gate, approval, or release decision.",
+      "limitations": [
+        "Shadow mode is default-off, receives bounded metadata rather than source or attachment bodies, and leaves the existing coordinator result unchanged for completed, unavailable, unsupported, timed-out, canceled, or invalid analysis."
+      ],
+      "release_gate": "advisory_only_not_a_release_stage"
+    },
+    {
+      "id": "executable_geometry",
+      "category": "experimental",
+      "scope": "A run has executable geometry only when contained execution produced registered STEP/STL artifacts.",
+      "evidence_boundary": "Request completion alone is insufficient.",
+      "limitations": [
+        "General mockups and failed/partial requests may have no usable geometry."
+      ],
+      "release_gate": "bounded_only"
+    },
+    {
+      "id": "measured_geometry_pass",
+      "category": "experimental",
+      "scope": "A measured pass requires executed geometry, measured probe facts, and passing applicable deterministic checks.",
+      "evidence_boundary": "An exported solid without measured passing checks is not a measured pass.",
+      "limitations": [
+        "The 22/50 measurement is dated historical evidence, not a current rate."
+      ],
+      "release_gate": "current_live_breadth_missing"
+    },
+    {
+      "id": "assembly_interference_pass",
+      "category": "experimental",
+      "scope": "An assembly/interference pass exists only when posed generated solids were checked and the recorded result passed.",
+      "evidence_boundary": "Part-level passes do not imply an assembly pass.",
+      "limitations": [
+        "The historical anything-demo success had an interference warning, not a pass."
+      ],
+      "release_gate": "insufficient_current_evidence"
+    },
+    {
+      "id": "simulation_performed",
+      "category": "unavailable",
+      "scope": "No current engineering simulation record exists.",
+      "evidence_boundary": "Geometry checks are not FEA, thermal, fatigue, vibration, or safety simulation.",
+      "limitations": [
+        "No accepted simulation provider/evidence schema instance is present."
+      ],
+      "disabled_reason": "No simulation was performed for this snapshot.",
+      "release_gate": "blocked"
+    },
+    {
+      "id": "package_generated",
+      "category": "experimental",
+      "scope": "A package is generated only when the package endpoint serves a registered package artifact for that run.",
+      "evidence_boundary": "A downloadable package is a digital artifact bundle, not downstream acceptance.",
+      "limitations": [
+        "Package presence does not prove import, fit, fabrication, or approval."
+      ],
+      "release_gate": "bounded_only"
+    },
+    {
+      "id": "physical_validation",
+      "category": "unavailable",
+      "scope": "No current physical validation record exists.",
+      "evidence_boundary": "Digital geometry and screenshots cannot establish physical validation.",
+      "limitations": [
+        "Print, CMM, load, and supplier records are all missing."
+      ],
+      "disabled_reason": "No downstream evidence record has been imported.",
+      "release_gate": "blocked"
+    },
+    {
+      "id": "human_release",
+      "category": "unavailable",
+      "scope": "No current human manufacturing/release approval is recorded.",
+      "evidence_boundary": "Software cannot self-approve a release.",
+      "limitations": [
+        "The persistence workflow exists, but accepted independent decisions and the required downstream evidence are absent."
+      ],
+      "disabled_reason": "No complete accepted human decision set is attached to this product snapshot.",
+      "release_gate": "blocked"
+    },
+    {
+      "id": "timeout_refusal_unsupported_error",
+      "category": "supported",
+      "scope": "Timeout, refusal, unsupported scope, partial result, and execution/system error remain explicit non-success outcomes.",
+      "evidence_boundary": "None of these states may be presented as successful geometry or release.",
+      "limitations": [
+        "Clients must inspect structured run and projection fields, not only HTTP acceptance or finished state."
+      ],
+      "release_gate": "pass"
+    }
+  ],
+  "physical_downstream_evidence": [
+    {
+      "evidence_type": "print_manufacturing_trial",
+      "state": "missing",
+      "records": [],
+      "schema": "docs/evidence/schemas/downstream-evidence.v1.schema.json"
+    },
+    {
+      "evidence_type": "cmm_inspection",
+      "state": "missing",
+      "records": [],
+      "schema": "docs/evidence/schemas/downstream-evidence.v1.schema.json"
+    },
+    {
+      "evidence_type": "supplier_acceptance",
+      "state": "missing",
+      "records": [],
+      "schema": "docs/evidence/schemas/downstream-evidence.v1.schema.json"
+    },
+    {
+      "evidence_type": "downstream_cad_review",
+      "state": "missing",
+      "records": [],
+      "schema": "docs/evidence/schemas/downstream-evidence.v1.schema.json"
+    },
+    {
+      "evidence_type": "load_test",
+      "state": "missing",
+      "records": [],
+      "schema": "docs/evidence/schemas/downstream-evidence.v1.schema.json"
+    },
+    {
+      "evidence_type": "manufacturing_approval",
+      "state": "missing",
+      "records": [],
+      "schema": "docs/evidence/schemas/downstream-evidence.v1.schema.json"
+    }
+  ],
+  "known_limitations": [
+    "Universal mechanical engineering evidence in this snapshot is provider-free and bounded to contracts, six narrow calculations, one declarative acquired formula, immutable lifecycle/API behavior, native fixture projection, and a repository-readable compositional corpus capped at level 2. The lifecycle evaluator registry requires privileged host injection on first use and is then pinned per run; public requests cannot provision or rotate it. This evidence does not establish live planning breadth, external-solver validity, physical or manufacturing evidence, specialist/regulatory authority, or final release; iteration intake also does not inherit the parent universal project.",
+    "The canonical recomputation contract is present, but zero eligible retained production manifests leave independently re-verifiable coverage at 0/37 contracts and 0/6 production archetypes. Historical 16/31 measurements are unknown because their artifacts were not retained, not disproved. This does not deny the separate owner-authorized bounded two-turn CAD/native proof in docs/goals/finish/PROOF_REPORT.md. The proof covers exactly one plate and one bracket at source commit 202b2bc8c0c54a8be3dfbb00d89f0cd174ce3139 and cannot be promoted into a breadth/reliability rate; dated Task 10 results are historical, and the two accidental ambient-key calls are disclosure-only.",
+    "Only electronics_enclosure and adapter_plate are current canonical family identifiers, and both remain experimental.",
+    "The general brief front door is advisory/mockup and may return partial, refused, unsupported, timed-out, or error outcomes.",
+    "The signup page is intentionally unavailable until a durable same-origin handler is configured.",
+    "Assistant coordination is lazily composed only with both ZAI_API_KEY and CEREBRAS_API_KEY, while research search requires ZAI_API_KEY alone. The retained deterministic evaluation processes were keyless and the canonical breadth/reliability ledger imports no live turn or search; the separate bounded proof used a provider-bearing localhost API for exactly two CAD turns with web search disabled. The reader is unavailable, and attachment intake remains untrusted and bounded.",
+    "Reliable deep research has deterministic provider-free coverage, but keyless search/model roles are inactive; current-host strong_untrusted_document=false makes PDF modes non-operational, and HTML extraction plus OCR are unavailable.",
+    "Deep-research raw attachment bytes are ephemeral, while extracted page/chunk text and admitted excerpts are sensitive durable journal state; the bounded journal has no online deletion, compaction, automatic eviction, or age retention.",
+    "Two unauthorized Z.AI calls occurred when a pre-existing test inherited an ambient credential; outputs were discarded, both original temporary audits were eventually pruned, and the credential exposed in an internal tool transcript requires rotation.",
+    "The exact tools 1–45 production registry is a descriptor and capability contract; registration does not make every optional provider, solver, containment backend, or host service executable.",
+    "ContextFish is default-off and advisory shadow-only; its twelve-case synthetic ContextBench result is deterministic regression evidence, not broad agent-quality, active-control, cross-machine throughput, live-model, physical, manufacturing, approval, or release evidence.",
+    "The current ten-case mechanical evaluation is a fixed deterministic fixture corpus and mutation detector, not a live breadth rate or general product guarantee.",
+    "The CAD-finish acceptance result is a provider-free fixture over three recorded briefs plus a frozen 100-case reference receipt. It remains distinct from the separate owner-authorized bounded live proof of two exact CAD/native turns; neither source establishes a broad live-model/live-vision reliability rate, human acceptance, physical fit, manufacturing approval, or product release.",
+    "Technical rendering and CAM planning/simulation remain digital evidence; CAM outputs are unapproved and not machine-ready.",
+    "Formal approval decisions are human-only and generation-bound, but no accepted current decision set exists.",
+    "Containment is host-dependent and must be detected honestly before untrusted execution; the local development escape hatch never changes the probe result.",
+    "Recipe retrieval remains default-off and is not evidence of recipe-source execution.",
+    "Git-native design history requires a compatible local Git executable, performs no automatic garbage collection, and exposes native merge preview rather than merge publication; restore always regenerates derived truth in a fresh run.",
+    "History restore is unavailable when a selected commit depends on content-bound external input bytes that run retention has removed; a self-contained fetched commit without its retained source run is constrained to honest mockup regeneration.",
+    "Remote history peers and actors are unsigned; controlled file transport is proven provider-free, HTTPS needs an external noninteractive authentication capability, SSH is unavailable by default, and provider hosting, signatures, and multi-user authorization are absent.",
+    "The internal Windows desktop has software-contract and hosted-runner coverage but no current physical Windows 11 GPU, accessibility, signing, installer, or human release evidence.",
+    "No current static-stress result or physical, supplier, load, downstream CAD, thermal/multiphysics, or manufacturing approval evidence exists."
+  ],
+  "release_gate": {
+    "state": "blocked",
+    "reason": "Software contracts and the separate owner-authorized bounded two-turn live CAD/native proof are verified for their stated scopes, but canonical live breadth/reliability, physical/downstream evidence, and independent human release are absent.",
+    "checks": {
+      "authoritative_status_current": true,
+      "deterministic_goal4_contracts": true,
+      "offline_browser_runtime": true,
+      "native_macos_remote_history_provider_free_vertical": true,
+      "native_windows_physical_release_evidence": false,
+      "signup_durable_endpoint_configured": false,
+      "assistant_keyed_lazy_composition_verified": true,
+      "assistant_active_in_keyless_snapshot": false,
+      "research_search_keyed_lazy_composition_verified": true,
+      "research_search_active_in_keyless_snapshot": false,
+      "research_reader_available": false,
+      "reliable_deep_research_provider_free_contracts": true,
+      "research_v1_durable_api_configured": true,
+      "reliable_search_active_in_keyless_snapshot": false,
+      "research_external_models_active_in_keyless_snapshot": false,
+      "strong_untrusted_document_current_host": false,
+      "research_pdf_modes_current_host": false,
+      "research_ocr_available": false,
+      "bounded_authorized_live_cad_proof": true,
+      "current_authorized_live_breadth_reliability_evidence": false,
+      "universal_tools_1_45_composed": true,
+      "cad_finish_provider_free_acceptance": true,
+      "provider_neutral_file_history_vertical": true,
+      "hosted_history_auth_and_signatures": false,
+      "current_live_model_breadth_reliability_evidence": false,
+      "physical_downstream_evidence": false,
+      "independent_human_release": false,
+      "contextfish_provider_free_reference_verified": true,
+      "contextfish_shadow_default_off": true,
+      "contextfish_active_control_enabled": false
+    },
+    "blockers": [
+      "No canonical live-model breadth/reliability evaluation is imported into this status. The separate two-turn CAD/native proof is acknowledged but has no denominator, cross-environment sample, or reliability distribution and therefore does not clear this blocker.",
+      "No durable signup deployment is configured by default.",
+      "Remote-history provider hosting, noninteractive hosted authentication, signatures, and multi-user authorization are not supplied by this snapshot.",
+      "The internal Windows desktop lacks current physical Windows 11 GPU, accessibility, signing, installer, and human release evidence.",
+      "The retained deterministic snapshot processes were keyless, so assistant coordination and research search were inactive there and the canonical breadth/reliability ledger has no imported live records. The separate bounded provider-backed CAD proof does not establish keyless availability or general live reliability.",
+      "The research reader is unavailable pending connected-peer attestation for every fetch hop.",
+      "No authorized current live provider/model quality evaluation exists for reliable deep research; the two accidental calls and discarded outputs satisfy no evidence gate.",
+      "Reliable-search and external-model roles are inactive in the keyless deep-research snapshot.",
+      "The current host cannot prove strong untrusted-document containment, so deep-research PDF modes are non-operational.",
+      "Deep-research HTML extraction and OCR are unavailable.",
+      "The durable research journal requires operator-managed offline root rotation before hard saturation.",
+      "The Z.AI credential exposed in an internal tool transcript requires rotation.",
+      "All six physical/downstream evidence classes are missing.",
+      "No independent human manufacturing/release approval exists."
+    ]
+  }
+}

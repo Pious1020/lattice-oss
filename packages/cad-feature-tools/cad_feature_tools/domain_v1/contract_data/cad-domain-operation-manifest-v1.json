@@ -1,0 +1,816 @@
+{
+  "capability_items": [
+    {
+      "exactness": "kernel-exact",
+      "item": "2d.line_polyline",
+      "operation": "draft.line_polyline",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "2d.circle_arc",
+      "operation": "draft.circle_arc",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "2d.rectangle_polygon",
+      "operation": "draft.rectangle_polygon",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "tolerance-bounded",
+      "item": "2d.offset",
+      "operation": "draft.offset",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "tolerance-bounded",
+      "item": "2d.trim_extend",
+      "operation": "draft.trim_extend",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "2d.fillet_chamfer",
+      "operation": "draft.fillet_chamfer",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "2d.mirror",
+      "operation": "draft.transform",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "2d.rectangular_polar_array",
+      "operation": "draft.array",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "2d.scale_rotate",
+      "operation": "draft.transform",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "2d.explode",
+      "operation": "draft.explode",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "structured",
+      "item": "2d.hatch",
+      "operation": "draft.annotation",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "structured",
+      "item": "2d.text_mtext",
+      "operation": "draft.annotation",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "structured",
+      "item": "2d.dimensions",
+      "operation": "draft.annotation",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "structured",
+      "item": "2d.layers",
+      "operation": "draft.layer_properties",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "structured",
+      "item": "2d.blocks_groups",
+      "operation": "draft.block_group",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "analytic",
+      "item": "2d.snap_ortho",
+      "operation": "draft.snap_query",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "analytic",
+      "item": "2d.osnap_endpoint_midpoint_center",
+      "operation": "draft.snap_query",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "2d.break",
+      "operation": "draft.break",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "analytic",
+      "item": "2d.divide_measure",
+      "operation": "draft.divide_measure",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "structured",
+      "item": "2d.match_properties",
+      "operation": "draft.layer_properties",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "solver-backed",
+      "item": "2d.constraints_units",
+      "operation": "draft.constraints",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "roundtrip-verified",
+      "item": "2d.dxf_import_export",
+      "operation": "draft.dxf_exchange",
+      "tool_id": "drafting.document"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.extrude",
+      "operation": "solid.extrude",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.revolve",
+      "operation": "solid.revolve",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.sweep",
+      "operation": "solid.sweep",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.loft",
+      "operation": "solid.loft",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.shell",
+      "operation": "solid.shell",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.booleans",
+      "operation": "solid.boolean",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.draft_taper",
+      "operation": "solid.draft",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.ribs_webs",
+      "operation": "solid.rib",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.standardized_holes",
+      "operation": "solid.hole",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact-or-cosmetic-declared",
+      "item": "solid.modeled_cosmetic_threads",
+      "operation": "solid.thread",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.fillet_chamfer",
+      "operation": "solid.edge_finish",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.scale",
+      "operation": "solid.transform",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.mirror",
+      "operation": "solid.transform",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.feature_patterns",
+      "operation": "solid.pattern",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.primitives_construction",
+      "operation": "solid.primitive",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "semantic",
+      "item": "solid.stable_selectors",
+      "operation": "solid.semantic_selector",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "solid.multi_body",
+      "operation": "solid.multibody",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "roundtrip-verified",
+      "item": "solid.controlled_import",
+      "operation": "solid.import_body",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "analytic-profile",
+      "item": "solid.sprocket_gear_profile",
+      "operation": "solid.power_transmission",
+      "tool_id": "solid.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "surface.extruded_revolved",
+      "operation": "surface.extrude_revolve",
+      "tool_id": "surface.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "surface.boundary_loft",
+      "operation": "surface.boundary_loft",
+      "tool_id": "surface.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "surface.ruled",
+      "operation": "surface.ruled",
+      "tool_id": "surface.model"
+    },
+    {
+      "exactness": "tolerance-bounded",
+      "item": "surface.sew_knit",
+      "operation": "surface.sew",
+      "tool_id": "surface.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "surface.offset",
+      "operation": "surface.offset",
+      "tool_id": "surface.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "surface.trim_extend",
+      "operation": "surface.trim_extend",
+      "tool_id": "surface.model"
+    },
+    {
+      "exactness": "continuity-declared",
+      "item": "surface.filled_patch_continuity",
+      "operation": "surface.patch",
+      "tool_id": "surface.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "surface.planar",
+      "operation": "surface.planar",
+      "tool_id": "surface.model"
+    },
+    {
+      "exactness": "analytic-bounded",
+      "item": "surface.flatten_developability",
+      "operation": "surface.developability",
+      "tool_id": "surface.model"
+    },
+    {
+      "exactness": "tolerance-bounded",
+      "item": "surface.sculpt_booleans",
+      "operation": "surface.sculpt_boolean",
+      "tool_id": "surface.model"
+    },
+    {
+      "exactness": "approximate",
+      "item": "surface.subdivision_freeform",
+      "operation": "surface.subdivision",
+      "tool_id": "surface.model"
+    },
+    {
+      "exactness": "tolerance-bounded",
+      "item": "surface.project_curve",
+      "operation": "surface.project_curve",
+      "tool_id": "surface.model"
+    },
+    {
+      "exactness": "analytic",
+      "item": "assembly.rigid_flush_parallel_concentric_mates",
+      "operation": "assembly.mate",
+      "tool_id": "assembly.mechanism"
+    },
+    {
+      "exactness": "analytic",
+      "item": "assembly.limit_mates",
+      "operation": "assembly.limit",
+      "tool_id": "assembly.mechanism"
+    },
+    {
+      "exactness": "analytic",
+      "item": "assembly.exploded_views",
+      "operation": "assembly.explode",
+      "tool_id": "assembly.mechanism"
+    },
+    {
+      "exactness": "structured",
+      "item": "assembly.bom",
+      "operation": "assembly.bom",
+      "tool_id": "assembly.mechanism"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "assembly.interference_clearance",
+      "operation": "assembly.interference",
+      "tool_id": "assembly.mechanism"
+    },
+    {
+      "exactness": "analytic",
+      "item": "assembly.gear_cam_rack_relations",
+      "operation": "assembly.relation",
+      "tool_id": "assembly.mechanism"
+    },
+    {
+      "exactness": "kinematic-only",
+      "item": "assembly.motion_analysis",
+      "operation": "assembly.motion",
+      "tool_id": "assembly.mechanism"
+    },
+    {
+      "exactness": "structured",
+      "item": "assembly.nested",
+      "operation": "assembly.nested",
+      "tool_id": "assembly.mechanism"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "assembly.center_of_gravity",
+      "operation": "assembly.mass_properties",
+      "tool_id": "assembly.mechanism"
+    },
+    {
+      "exactness": "kinematic-only",
+      "item": "assembly.flexible_subassembly",
+      "operation": "assembly.flexible",
+      "tool_id": "assembly.mechanism"
+    },
+    {
+      "exactness": "analytic-and-kernel",
+      "item": "assembly.transforms_dof_residual_collision_samples",
+      "operation": "assembly.validate",
+      "tool_id": "assembly.mechanism"
+    },
+    {
+      "exactness": "vector-projection",
+      "item": "drawing.base_projected_isometric_views",
+      "operation": "drawing.views",
+      "tool_id": "drawing.detail"
+    },
+    {
+      "exactness": "vector-projection",
+      "item": "drawing.section_detail_views",
+      "operation": "drawing.section_detail",
+      "tool_id": "drawing.detail"
+    },
+    {
+      "exactness": "structured",
+      "item": "drawing.aligned_break_views",
+      "operation": "drawing.aligned_break",
+      "tool_id": "drawing.detail"
+    },
+    {
+      "exactness": "structured",
+      "item": "drawing.ordinary_ordinate_dimensions",
+      "operation": "drawing.dimension",
+      "tool_id": "drawing.detail"
+    },
+    {
+      "exactness": "structured",
+      "item": "drawing.gdt",
+      "operation": "drawing.gdt",
+      "tool_id": "drawing.detail"
+    },
+    {
+      "exactness": "structured",
+      "item": "drawing.surface_finish",
+      "operation": "drawing.surface_finish",
+      "tool_id": "drawing.detail"
+    },
+    {
+      "exactness": "structured",
+      "item": "drawing.center_marks_lines",
+      "operation": "drawing.center_mark",
+      "tool_id": "drawing.detail"
+    },
+    {
+      "exactness": "structured",
+      "item": "drawing.hole_callouts",
+      "operation": "drawing.hole_callout",
+      "tool_id": "drawing.detail"
+    },
+    {
+      "exactness": "structured",
+      "item": "drawing.revision_title",
+      "operation": "drawing.revision_title",
+      "tool_id": "drawing.detail"
+    },
+    {
+      "exactness": "structured",
+      "item": "drawing.mbd",
+      "operation": "drawing.mbd",
+      "tool_id": "drawing.detail"
+    },
+    {
+      "exactness": "analytic",
+      "item": "drawing.scale_to_fit",
+      "operation": "drawing.sheet_layout",
+      "tool_id": "drawing.detail"
+    },
+    {
+      "exactness": "roundtrip-verified",
+      "item": "drawing.parseable_svg_dxf_pdf",
+      "operation": "drawing.export",
+      "tool_id": "drawing.detail"
+    },
+    {
+      "exactness": "bounded-calculation-or-solver-backed",
+      "item": "analysis.static_stress",
+      "operation": "analysis.static_stress",
+      "tool_id": "analysis.engineering"
+    },
+    {
+      "exactness": "bounded-calculation",
+      "item": "analysis.thermal",
+      "operation": "analysis.thermal",
+      "tool_id": "analysis.engineering"
+    },
+    {
+      "exactness": "bounded-calculation",
+      "item": "analysis.modal",
+      "operation": "analysis.modal",
+      "tool_id": "analysis.engineering"
+    },
+    {
+      "exactness": "bounded-calculation",
+      "item": "analysis.fatigue",
+      "operation": "analysis.fatigue",
+      "tool_id": "analysis.engineering"
+    },
+    {
+      "exactness": "bounded-calculation",
+      "item": "analysis.buckling",
+      "operation": "analysis.buckling",
+      "tool_id": "analysis.engineering"
+    },
+    {
+      "exactness": "bounded-calculation",
+      "item": "analysis.fluid",
+      "operation": "analysis.fluid",
+      "tool_id": "analysis.engineering"
+    },
+    {
+      "exactness": "bounded-calculation",
+      "item": "analysis.drop_impact",
+      "operation": "analysis.drop_impact",
+      "tool_id": "analysis.engineering"
+    },
+    {
+      "exactness": "bounded-optimization",
+      "item": "analysis.topology_optimization",
+      "operation": "analysis.topology_optimization",
+      "tool_id": "analysis.engineering"
+    },
+    {
+      "exactness": "analytic",
+      "item": "analysis.kinematics",
+      "operation": "analysis.kinematics",
+      "tool_id": "analysis.engineering"
+    },
+    {
+      "exactness": "structured-and-hash-bound",
+      "item": "analysis.mesh_deck_units_convergence_failure",
+      "operation": "analysis.evidence",
+      "tool_id": "analysis.engineering"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "sheet.base_flange",
+      "operation": "sheet.base_flange",
+      "tool_id": "sheet_metal.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "sheet.edge_miter_flange",
+      "operation": "sheet.edge_flange",
+      "tool_id": "sheet_metal.model"
+    },
+    {
+      "exactness": "tolerance-bounded",
+      "item": "sheet.hems",
+      "operation": "sheet.hem",
+      "tool_id": "sheet_metal.model"
+    },
+    {
+      "exactness": "analytic",
+      "item": "sheet.k_factor_bend_allowance",
+      "operation": "sheet.bend_allowance",
+      "tool_id": "sheet_metal.model"
+    },
+    {
+      "exactness": "analytic",
+      "item": "sheet.flat_pattern",
+      "operation": "sheet.flat_pattern",
+      "tool_id": "sheet_metal.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "sheet.jog",
+      "operation": "sheet.jog",
+      "tool_id": "sheet_metal.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "sheet.break_closed_corner",
+      "operation": "sheet.corner",
+      "tool_id": "sheet_metal.model"
+    },
+    {
+      "exactness": "tolerance-bounded-with-developability-report",
+      "item": "sheet.lofted_bend_square_round",
+      "operation": "sheet.lofted_bend",
+      "tool_id": "sheet_metal.model"
+    },
+    {
+      "exactness": "analytic-and-kernel",
+      "item": "sheet.unfold_refold_cuts_louvers",
+      "operation": "sheet.unfold_refold",
+      "tool_id": "sheet_metal.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "sheet.vent_rib_grill",
+      "operation": "sheet.formed_feature",
+      "tool_id": "sheet_metal.model"
+    },
+    {
+      "exactness": "kernel-exact",
+      "item": "sheet.cut_normal",
+      "operation": "sheet.cut_normal",
+      "tool_id": "sheet_metal.model"
+    },
+    {
+      "exactness": "analytic-and-kernel",
+      "item": "sheet.thickness_radius_neutral_developability_dimensions",
+      "operation": "sheet.validate",
+      "tool_id": "sheet_metal.model"
+    },
+    {
+      "exactness": "roundtrip-verified",
+      "item": "data.step_iges",
+      "operation": "data.brep_exchange",
+      "tool_id": "data.exchange"
+    },
+    {
+      "exactness": "roundtrip-verified",
+      "item": "data.stl_3mf",
+      "operation": "data.mesh_exchange",
+      "tool_id": "data.exchange"
+    },
+    {
+      "exactness": "roundtrip-verified",
+      "item": "data.dxf",
+      "operation": "data.dxf_exchange",
+      "tool_id": "data.exchange"
+    },
+    {
+      "exactness": "unavailable",
+      "item": "data.dwg",
+      "limitation": "No lawful maintained DWG parser is bundled; DWG is rejected with a typed capability diagnostic and is not used by a positive case.",
+      "operation": "data.dwg_capability",
+      "tool_id": "data.exchange"
+    },
+    {
+      "exactness": "structured-and-tolerance-bounded",
+      "item": "data.purge_overkill",
+      "operation": "data.drawing_cleanup",
+      "tool_id": "data.exchange"
+    },
+    {
+      "exactness": "structured",
+      "item": "data.git_version_link",
+      "operation": "data.version_link",
+      "tool_id": "data.exchange"
+    },
+    {
+      "exactness": "existing-explicit-contract",
+      "item": "data.remote_sync",
+      "limitation": "No external mutation is performed by the CAD kernel.",
+      "operation": "data.remote_sync_contract",
+      "tool_id": "data.exchange"
+    },
+    {
+      "exactness": "hash-closed",
+      "item": "data.pack_and_go",
+      "operation": "data.pack_and_go",
+      "tool_id": "data.exchange"
+    },
+    {
+      "exactness": "structured",
+      "item": "data.part_material_vendor_metadata",
+      "operation": "data.metadata",
+      "tool_id": "data.exchange"
+    },
+    {
+      "exactness": "roundtrip-verified",
+      "item": "data.hash_safe_parse_closure_units_roundtrip",
+      "operation": "data.validate",
+      "tool_id": "data.exchange"
+    },
+    {
+      "exactness": "policy-enforced",
+      "item": "data.no_macros_hooks_embedded_instructions",
+      "operation": "data.safe_admission",
+      "tool_id": "data.exchange"
+    }
+  ],
+  "contract_version": "lattice.cad-domain-operation-manifest.v1",
+  "namespace": "lattice.cad_tools.v1",
+  "primary_references": [
+    {
+      "name": "CadQuery 2.8.0 documentation",
+      "url": "https://cadquery.readthedocs.io/en/latest/"
+    },
+    {
+      "name": "Open CASCADE Technology 7.9.3",
+      "url": "https://dev.opencascade.org/release/open-cascade-technology-793"
+    },
+    {
+      "name": "ezdxf 1.4 documentation",
+      "url": "https://ezdxf.readthedocs.io/en/stable/"
+    },
+    {
+      "name": "Renold ANSI roller chain dimensions",
+      "url": "https://www.renoldjeffrey.com/media/2395574/ANSI-Standard-Roller-Chain-Renold-Jeffrey.pdf"
+    },
+    {
+      "name": "WestCoast Products Kraken X60 physical specifications",
+      "url": "https://docs.wcproducts.com/welcome/electronics/kraken-x60/kraken-x60-motor/overview-and-features/physical-specifications"
+    },
+    {
+      "name": "WestCoast Products SplineXS shaft",
+      "url": "https://docs.wcproducts.com/welcome/electronics/kraken-x60/kraken-x60-motor/overview-and-features/splinexs-shaft"
+    }
+  ],
+  "provider_id": "lattice.production-cad-kernel",
+  "provider_tools": [
+    {
+      "artifact_types": [
+        "dxf",
+        "svg",
+        "drafting_state",
+        "evidence"
+      ],
+      "handler_factory": "cad_feature_tools.domain_v1.runtime:build_runtime_records",
+      "schema": "drafting-plan.v1",
+      "schema_ref": "cad-domain-schemas-v1.json#/tools/0",
+      "sequence": 1,
+      "tool_id": "drafting.document",
+      "tool_number": 46
+    },
+    {
+      "artifact_types": [
+        "step",
+        "stl",
+        "solid_state",
+        "topology",
+        "evidence"
+      ],
+      "handler_factory": "cad_feature_tools.domain_v1.runtime:build_runtime_records",
+      "schema": "solid-plan.v1",
+      "schema_ref": "cad-domain-schemas-v1.json#/tools/1",
+      "sequence": 2,
+      "tool_id": "solid.model",
+      "tool_number": 47
+    },
+    {
+      "artifact_types": [
+        "step",
+        "stl",
+        "surface_state",
+        "evidence"
+      ],
+      "handler_factory": "cad_feature_tools.domain_v1.runtime:build_runtime_records",
+      "schema": "surface-plan.v1",
+      "schema_ref": "cad-domain-schemas-v1.json#/tools/2",
+      "sequence": 3,
+      "tool_id": "surface.model",
+      "tool_number": 48
+    },
+    {
+      "artifact_types": [
+        "step",
+        "assembly_state",
+        "motion_samples",
+        "bom",
+        "evidence"
+      ],
+      "handler_factory": "cad_feature_tools.domain_v1.runtime:build_runtime_records",
+      "schema": "assembly-plan.v1",
+      "schema_ref": "cad-domain-schemas-v1.json#/tools/3",
+      "sequence": 4,
+      "tool_id": "assembly.mechanism",
+      "tool_number": 49
+    },
+    {
+      "artifact_types": [
+        "svg",
+        "dxf",
+        "pdf",
+        "drawing_state",
+        "evidence"
+      ],
+      "handler_factory": "cad_feature_tools.domain_v1.runtime:build_runtime_records",
+      "schema": "drawing-plan.v1",
+      "schema_ref": "cad-domain-schemas-v1.json#/tools/4",
+      "sequence": 5,
+      "tool_id": "drawing.detail",
+      "tool_number": 50
+    },
+    {
+      "artifact_types": [
+        "analysis_deck",
+        "analysis_result",
+        "field_csv",
+        "svg",
+        "evidence"
+      ],
+      "handler_factory": "cad_feature_tools.domain_v1.runtime:build_runtime_records",
+      "schema": "analysis-plan.v1",
+      "schema_ref": "cad-domain-schemas-v1.json#/tools/5",
+      "sequence": 6,
+      "tool_id": "analysis.engineering",
+      "tool_number": 51
+    },
+    {
+      "artifact_types": [
+        "step",
+        "flat_dxf",
+        "bend_table",
+        "sheet_state",
+        "evidence"
+      ],
+      "handler_factory": "cad_feature_tools.domain_v1.runtime:build_runtime_records",
+      "schema": "sheet-metal-plan.v1",
+      "schema_ref": "cad-domain-schemas-v1.json#/tools/6",
+      "sequence": 7,
+      "tool_id": "sheet_metal.model",
+      "tool_number": 52
+    },
+    {
+      "artifact_types": [
+        "step",
+        "iges",
+        "stl",
+        "3mf",
+        "dxf",
+        "package_zip",
+        "metadata",
+        "evidence"
+      ],
+      "handler_factory": "cad_feature_tools.domain_v1.runtime:build_runtime_records",
+      "schema": "exchange-plan.v1",
+      "schema_ref": "cad-domain-schemas-v1.json#/tools/7",
+      "sequence": 8,
+      "tool_id": "data.exchange",
+      "tool_number": 53
+    }
+  ],
+  "schema_bundle": "cad-domain-schemas-v1.json",
+  "status": "frozen",
+  "tool_number_allocation": "agent-tools/outbox/20260719T0318Z-cad-domain-tool-number-allocation.md",
+  "tooling_allocation": "The tooling lane assigns global numeric tool IDs; this producer freezes string IDs, schemas, handlers, and ordering only."
+}

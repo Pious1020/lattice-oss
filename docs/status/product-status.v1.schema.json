@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://lattice.local/schemas/product-status.v1.schema.json",
+  "title": "Lattice product status",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "status_id",
+    "status_anchor",
+    "category_definitions",
+    "capabilities",
+    "canonical_families",
+    "tool_capabilities",
+    "documentation_contract",
+    "deterministic_evaluations",
+    "historical_live_evidence",
+    "current_live_evidence",
+    "proof_stages",
+    "physical_downstream_evidence",
+    "known_limitations",
+    "release_gate"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "status_id": {"type": "string", "minLength": 1},
+    "status_anchor": {
+      "type": "object",
+      "required": ["product_commit", "binding_rule", "runtime_pathspecs", "required_product_paths", "runtime_inventory_sha256"]
+    },
+    "category_definitions": {
+      "type": "object",
+      "required": ["supported", "experimental", "advisory_mockup", "unavailable", "future"]
+    },
+    "capabilities": {"type": "array", "minItems": 1},
+    "canonical_families": {"type": "array", "minItems": 1},
+    "tool_capabilities": {"type": "array", "minItems": 1},
+    "documentation_contract": {"type": "object"},
+    "deterministic_evaluations": {"type": "array", "minItems": 1},
+    "historical_live_evidence": {"type": "array", "minItems": 1},
+    "current_live_evidence": {"type": "object"},
+    "proof_stages": {"type": "array", "minItems": 1},
+    "physical_downstream_evidence": {"type": "array", "minItems": 1},
+    "known_limitations": {"type": "array", "minItems": 1},
+    "release_gate": {"type": "object"}
+  }
+}

@@ -1,0 +1,9 @@
+Lattice
+Copyright 2026 Piousvir Singh and Lattice contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Vendored recipe examples are not relicensed by this notice. Their upstream
+license texts, notices, commit identifiers, and file hashes are preserved in
+packages/recipe-library/recipe_library/corpus/raw/* and summarized in
+THIRD_PARTY_NOTICES.md.

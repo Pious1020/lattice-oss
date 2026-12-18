@@ -1,0 +1,68 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "block",
+    "bore",
+    "box",
+    "casting",
+    "cavity",
+    "cylindrical",
+    "enclosure",
+    "hollow",
+    "housing",
+    "jacket",
+    "liner",
+    "pipe",
+    "piston",
+    "rectangular",
+    "shell",
+    "skirt",
+    "sleeve",
+    "tube",
+    "wall"
+  ],
+  "compatibility": {
+    "features": [
+      "block",
+      "bore",
+      "box",
+      "casting",
+      "cavity",
+      "cylindrical",
+      "enclosure",
+      "hollow",
+      "housing",
+      "jacket",
+      "liner",
+      "pipe",
+      "piston",
+      "rectangular",
+      "shell",
+      "skirt",
+      "sleeve",
+      "tube",
+      "wall"
+    ],
+    "interface_kinds": [],
+    "part_family": "hollow",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Hollow Cast Box With Internal Cavity",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "698d4bcd200d2efe2038623df42714671947a22c51544ebae6f46f87918e15bf",
+  "parameters": [],
+  "raw_path": "lattice-authored/rcp-lattice-hollow-casting.py",
+  "raw_sha256": "698d4bcd200d2efe2038623df42714671947a22c51544ebae6f46f87918e15bf",
+  "recipe_id": "rcp-lattice-hollow-casting",
+  "retrieval_date": "2026-08-06",
+  "source_name": "lattice-rich",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "n/a",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

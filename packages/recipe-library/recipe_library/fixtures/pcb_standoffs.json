@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0",
+  "module": "recipe_library.fixtures.pcb_standoffs",
+  "units": "mm",
+  "validation_policy": "coerce_and_clamp",
+  "configuration_semantics": "bottom_end_top_end",
+  "recipes": [
+    {
+      "id": "round_pcb_standoff",
+      "builder": "make_round_pcb_standoff",
+      "category": "hardware_standoff",
+      "description": "Round PCB standoff with independently configurable bottom and top male/female interfaces.",
+      "features": ["bottom_interface_face", "top_interface_face", "round_body"],
+      "parameters": [
+        {"name": "height", "type": "number", "default": 10.0, "minimum": 2.0, "maximum": 100.0},
+        {"name": "body_diameter", "type": "number", "default": 7.0, "minimum": 2.0, "maximum": 50.0},
+        {"name": "configuration", "type": "string", "default": "female_female", "enum": ["female_female", "male_female", "female_male", "male_male"]},
+        {"name": "male_length", "type": "number", "default": 6.0, "minimum": 2.0, "maximum": 30.0},
+        {"name": "female_depth", "type": "number", "default": 5.0, "minimum": 2.5, "maximum": 50.0},
+        {"name": "wall_thickness", "type": "number", "default": 1.2, "minimum": 0.8, "maximum": 6.0},
+        {"name": "male_diameter_allowance", "type": "number", "default": -0.1, "minimum": -0.4, "maximum": 0.4},
+        {"name": "screw_type", "type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+        {"name": "hole_style", "type": "string", "default": "tapped", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+      ]
+    },
+    {
+      "id": "hex_pcb_standoff",
+      "builder": "make_hex_pcb_standoff",
+      "category": "hardware_standoff",
+      "description": "Hexagonal PCB standoff sized across flats with independently configurable bottom and top male/female interfaces.",
+      "features": ["bottom_interface_face", "top_interface_face", "hex_body"],
+      "parameters": [
+        {"name": "height", "type": "number", "default": 10.0, "minimum": 2.0, "maximum": 100.0},
+        {"name": "across_flats", "type": "number", "default": 7.0, "minimum": 2.0, "maximum": 50.0},
+        {"name": "configuration", "type": "string", "default": "female_female", "enum": ["female_female", "male_female", "female_male", "male_male"]},
+        {"name": "male_length", "type": "number", "default": 6.0, "minimum": 2.0, "maximum": 30.0},
+        {"name": "female_depth", "type": "number", "default": 5.0, "minimum": 2.5, "maximum": 50.0},
+        {"name": "wall_thickness", "type": "number", "default": 1.2, "minimum": 0.8, "maximum": 6.0},
+        {"name": "male_diameter_allowance", "type": "number", "default": -0.1, "minimum": -0.4, "maximum": 0.4},
+        {"name": "screw_type", "type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+        {"name": "hole_style", "type": "string", "default": "tapped", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+      ]
+    }
+  ]
+}

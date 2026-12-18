@@ -1,0 +1,48 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "adapter",
+    "cone",
+    "curved",
+    "loft",
+    "profile",
+    "skirt",
+    "taper",
+    "tapered",
+    "transition"
+  ],
+  "compatibility": {
+    "features": [
+      "adapter",
+      "cone",
+      "curved",
+      "loft",
+      "profile",
+      "skirt",
+      "taper",
+      "tapered",
+      "transition"
+    ],
+    "interface_kinds": [],
+    "part_family": "taper",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Lofted Square To Round Transition",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "4c82be52e8702eec4490f3208a1f563daedd6b6b7eb70b6fba52a1553a1fb0b4",
+  "parameters": [],
+  "raw_path": "lattice-authored/rcp-lattice-lofted-transition.py",
+  "raw_sha256": "4c82be52e8702eec4490f3208a1f563daedd6b6b7eb70b6fba52a1553a1fb0b4",
+  "recipe_id": "rcp-lattice-lofted-transition",
+  "retrieval_date": "2026-08-06",
+  "source_name": "lattice-rich",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "n/a",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

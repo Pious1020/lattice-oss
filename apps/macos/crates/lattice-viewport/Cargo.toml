@@ -1,0 +1,96 @@
+[package]
+name = "lattice-viewport"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Portable CAD scene and wgpu viewport with a native MetalKit compatibility backend"
+license-file.workspace = true
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[features]
+default = []
+egui = ["dep:egui", "dep:egui-wgpu"]
+
+[[bin]]
+name = "lattice-viewport-metal-smoke"
+path = "tests/support/metal_smoke_main.rs"
+test = false
+bench = false
+
+[dependencies]
+bytemuck = { version = "1.23", features = ["derive"] }
+egui = { version = "=0.33.3", default-features = false, optional = true }
+egui-wgpu = { version = "=0.33.3", default-features = false, optional = true }
+glam = "0.30"
+stl_io = "0.11"
+thiserror = "2.0"
+wgpu = { version = "=27.0.1", default-features = false, features = ["std", "wgsl"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "0.6.2"
+objc2-app-kit = { version = "0.3.2", default-features = false, features = [
+    "std",
+    "NSAppearance",
+    "NSColor",
+    "NSColorSpace",
+    "NSEvent",
+    "NSResponder",
+    "NSView",
+    "NSWindow",
+    "objc2-core-foundation",
+] }
+objc2-core-foundation = { version = "0.3.2", default-features = false, features = [
+    "std",
+    "CFCGTypes",
+] }
+objc2-foundation = { version = "0.3.2", default-features = false, features = [
+    "std",
+    "NSGeometry",
+    "NSObject",
+    "NSString",
+] }
+objc2-metal = { version = "0.3.2", default-features = false, features = [
+    "std",
+    "MTLAllocation",
+    "MTLBuffer",
+    "MTLCommandBuffer",
+    "MTLCommandEncoder",
+    "MTLCommandQueue",
+    "MTLDefines",
+    "MTLDepthStencil",
+    "MTLDevice",
+    "MTLDrawable",
+    "MTLLibrary",
+    "MTLPixelFormat",
+    "MTLRenderCommandEncoder",
+    "MTLRenderPass",
+    "MTLRenderPipeline",
+    "MTLResource",
+    "MTLTexture",
+] }
+objc2-metal-kit = { version = "0.3.2", default-features = false, features = [
+    "std",
+    "MTKView",
+    "objc2-app-kit",
+    "objc2-core-foundation",
+    "objc2-quartz-core",
+] }
+objc2-quartz-core = { version = "0.3.2", default-features = false, features = [
+    "std",
+    "CAMetalLayer",
+    "objc2-metal",
+] }
+wgpu = { version = "=27.0.1", default-features = false, features = ["metal"] }
+
+[target.'cfg(target_os = "windows")'.dependencies]
+wgpu = { version = "=27.0.1", default-features = false, features = ["dx12", "vulkan"] }
+
+[dev-dependencies]
+naga = { version = "=27.0.3", features = ["wgsl-in"] }
+pollster = "=0.4.0"
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"

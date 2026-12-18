@@ -1,0 +1,497 @@
+{
+  "accepted_candidate": "hierarchical-composition",
+  "artifacts": {
+    "assembly-geometry-record": {
+      "kind": "canonical-assembly-record",
+      "media_type": "application/vnd.lattice.canonical-assembly+json",
+      "payload": {
+        "assembly_id": "assembly-root",
+        "component_transforms": {
+          "occurrence-left": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "occurrence-right": [
+            32.0,
+            0.0,
+            0.0
+          ]
+        },
+        "configuration": "nominal",
+        "interface_ids": [
+          "interface-left",
+          "interface-right"
+        ],
+        "source_revision": "bound-by-workspace"
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    },
+    "canonical-render-record": {
+      "kind": "deterministic-render-inspection",
+      "media_type": "application/json",
+      "payload": {
+        "camera": {
+          "direction": [
+            1.0,
+            -1.0,
+            0.75
+          ],
+          "projection": "orthographic",
+          "target": "interface-pair",
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        },
+        "expected_visible_characteristics": [
+          "left-interface-opening",
+          "right-interface-opening",
+          "clear-gap-between-bodies"
+        ],
+        "finding": "pass",
+        "render_identity": "nominal-interface-isometric-v1"
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    },
+    "dimensional-report": {
+      "kind": "measurement-report",
+      "media_type": "application/json",
+      "payload": {
+        "characteristic": "interface-axis-separation",
+        "measured": 32.0,
+        "method": "named-datum transform difference",
+        "required": 32.0,
+        "status": "pass",
+        "tolerance": 0.05,
+        "unit": "mm"
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    },
+    "imported-reference-record": {
+      "kind": "import-provenance-record",
+      "media_type": "application/json",
+      "payload": {
+        "content_sha256": "9999999999999999999999999999999999999999999999999999999999999999",
+        "coordinate_system": "reference-origin-right-handed",
+        "filename": "interface-envelope.step",
+        "healing_operations": [],
+        "license_status": "fixture metadata only",
+        "publishable": false,
+        "reference_only": true,
+        "source": "provider-free sample fixture",
+        "trust": "untrusted-reference",
+        "unit_interpretation": "mm",
+        "warnings": [
+          "Geometry bytes are intentionally absent from this compact sample."
+        ]
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    },
+    "interference-report": {
+      "kind": "static-interference-report",
+      "media_type": "application/json",
+      "payload": {
+        "checked_configuration": "nominal",
+        "minimum_clearance": 2.0,
+        "penetration_volume": 0.0,
+        "required_clearance": 1.5,
+        "status": "pass",
+        "unit": "mm"
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    },
+    "manufacturing-report": {
+      "kind": "manufacturing-rule-report",
+      "media_type": "application/json",
+      "payload": {
+        "declared_process": "subtractive-machining",
+        "minimum_internal_radius": 2.5,
+        "minimum_rule_radius": 2.0,
+        "rule_kind": "geometric-heuristic",
+        "status": "pass",
+        "unit": "mm"
+      },
+      "schema": "lattice.generated-engineering-sample-artifact/v1"
+    }
+  },
+  "candidates": [
+    {
+      "accept": true,
+      "accepted_at": "2026-07-26T15:06:00Z",
+      "candidate_id": "hierarchical-composition",
+      "evidence_records": [
+        {
+          "evidence_type": "dimensional-measurement",
+          "human_reviewed": false,
+          "input_artifact_ids": [
+            "assembly-geometry-record",
+            "imported-reference-record"
+          ],
+          "limitations": [],
+          "method": "named datum transform comparison",
+          "output_artifact_ids": [
+            "dimensional-report"
+          ],
+          "payload": {
+            "characteristic": "interface-axis-separation",
+            "status": "pass"
+          },
+          "producer": "provider-free-dimensional-fixture",
+          "record_id": "dimensional-evidence",
+          "requirement_ids": [
+            "REQ-INTERFACE-SEPARATION-001"
+          ],
+          "status": "pass",
+          "timestamp": "2026-07-26T15:02:00Z",
+          "tool": "named-datum-measurer",
+          "tool_version": "1.0.0",
+          "units": "mm"
+        },
+        {
+          "evidence_type": "visual-inspection",
+          "human_reviewed": false,
+          "input_artifact_ids": [
+            "assembly-geometry-record"
+          ],
+          "limitations": [
+            "Visual evidence establishes visibility only and does not satisfy dimensional requirements."
+          ],
+          "method": "structured inspection of a saved deterministic camera record",
+          "output_artifact_ids": [
+            "canonical-render-record"
+          ],
+          "payload": {
+            "opening_count": 2,
+            "question": "Are both named interface openings visible with a clear gap?",
+            "status": "pass"
+          },
+          "producer": "provider-free-vision-fixture",
+          "record_id": "visual-evidence",
+          "requirement_ids": [
+            "REQ-VISUAL-INTERFACES-001"
+          ],
+          "status": "pass",
+          "timestamp": "2026-07-26T15:03:00Z",
+          "tool": "structured-render-inspector",
+          "tool_version": "1.0.0",
+          "units": null
+        },
+        {
+          "evidence_type": "interference-check",
+          "human_reviewed": false,
+          "input_artifact_ids": [
+            "assembly-geometry-record"
+          ],
+          "limitations": [
+            "The sample covers the nominal static configuration only."
+          ],
+          "method": "canonical body-pair minimum-clearance evaluation",
+          "output_artifact_ids": [
+            "interference-report"
+          ],
+          "payload": {
+            "minimum_clearance": 2.0,
+            "required_clearance": 1.5,
+            "status": "pass"
+          },
+          "producer": "provider-free-interference-fixture",
+          "record_id": "interference-evidence",
+          "requirement_ids": [
+            "REQ-STATIC-CLEARANCE-001"
+          ],
+          "status": "pass",
+          "timestamp": "2026-07-26T15:04:00Z",
+          "tool": "static-clearance-checker",
+          "tool_version": "1.0.0",
+          "units": "mm"
+        },
+        {
+          "evidence_type": "manufacturing-rule",
+          "human_reviewed": false,
+          "input_artifact_ids": [
+            "assembly-geometry-record"
+          ],
+          "limitations": [
+            "This is a geometric heuristic, not guaranteed manufacturability."
+          ],
+          "method": "minimum internal cutter-radius rule",
+          "output_artifact_ids": [
+            "manufacturing-report"
+          ],
+          "payload": {
+            "process": "subtractive-machining",
+            "rule_kind": "geometric-heuristic",
+            "status": "pass"
+          },
+          "producer": "provider-free-manufacturing-fixture",
+          "record_id": "manufacturing-evidence",
+          "requirement_ids": [
+            "REQ-MINIMUM-RADIUS-001"
+          ],
+          "status": "pass",
+          "timestamp": "2026-07-26T15:05:00Z",
+          "tool": "machining-rule-checker",
+          "tool_version": "1.0.0",
+          "units": "mm"
+        }
+      ],
+      "files": {
+        "source/assemblies/hierarchy.py": "\"\"\"Stable hierarchy, frame, and interface identities.\"\"\"\n\nASSEMBLY_ID = \"assembly-root\"\nSUBASSEMBLY_ID = \"subassembly-interface-pair\"\nOCCURRENCES = (\n    (\"occurrence-left\", \"body-left\", (0.0, 0.0, 0.0)),\n    (\"occurrence-right\", \"body-right\", (32.0, 0.0, 0.0)),\n)\nINTERFACES = (\n    (\"interface-left\", \"occurrence-left\", \"axis-left\"),\n    (\"interface-right\", \"occurrence-right\", \"axis-right\"),\n)\n",
+        "source/inspections/dimensional.py": "\"\"\"Pure dimensional assertion helpers.\"\"\"\n\n\ndef within_tolerance(measured: float, required: float, tolerance: float) -> bool:\n    return abs(measured - required) <= tolerance\n",
+        "source/inspections/interference.py": "\"\"\"Pure static-clearance assertion helpers.\"\"\"\n\n\ndef clearance_passes(minimum_clearance_mm: float, required_mm: float) -> bool:\n    return minimum_clearance_mm >= required_mm\n",
+        "source/inspections/visual.py": "\"\"\"Saved deterministic camera and structured visual questions.\"\"\"\n\nCANONICAL_CAMERA = {\n    \"projection\": \"orthographic\",\n    \"direction\": (1.0, -1.0, 0.75),\n    \"up\": (0.0, 0.0, 1.0),\n    \"target\": \"interface-pair\",\n}\nVISUAL_QUESTIONS = (\n    \"Are both named interface openings visible?\",\n    \"Is the gap between bodies visible?\",\n)\n",
+        "source/manufacturing/rules.py": "\"\"\"Truthfully scoped geometric machining heuristics.\"\"\"\n\nRULE_KIND = \"geometric-heuristic\"\nDECLARED_PROCESS = \"subtractive-machining\"\n\n\ndef internal_radius_passes(actual_mm: float, minimum_mm: float) -> bool:\n    return actual_mm >= minimum_mm\n",
+        "source/parts/body_left.py": "\"\"\"Independent left-side body declaration.\"\"\"\n\nBODY_ID = \"body-left\"\nDATUMS = (\"origin-left\", \"axis-left\", \"interface-plane-left\")\nENVELOPE_MM = (30.0, 20.0, 10.0)\n",
+        "source/parts/body_right.py": "\"\"\"Independent right-side body declaration.\"\"\"\n\nBODY_ID = \"body-right\"\nDATUMS = (\"origin-right\", \"axis-right\", \"interface-plane-right\")\nENVELOPE_MM = (30.0, 20.0, 10.0)\n",
+        "source/tests/verification_assertions.py": "\"\"\"Requirement-targeted assertions kept separate from implementation.\"\"\"\n\nEXPECTED_AXIS_SEPARATION_MM = 32.0\nAXIS_SEPARATION_TOLERANCE_MM = 0.05\nREQUIRED_STATIC_CLEARANCE_MM = 1.5\nEXPECTED_VISIBLE_OPENINGS = 2\nMINIMUM_INTERNAL_RADIUS_MM = 2.0\n",
+        "source/workspace/import_provenance.py": "\"\"\"Reference-only imported-asset provenance; no geometry bytes are embedded.\"\"\"\n\nREFERENCE = {\n    \"filename\": \"interface-envelope.step\",\n    \"sha256\": \"9999999999999999999999999999999999999999999999999999999999999999\",\n    \"source\": \"provider-free sample fixture\",\n    \"trust\": \"untrusted-reference\",\n    \"unit_interpretation\": \"mm\",\n    \"reference_only\": True,\n    \"publishable\": False,\n}\n"
+      },
+      "metadata": {
+        "artifact_ids": [
+          "assembly-geometry-record",
+          "canonical-render-record",
+          "dimensional-report",
+          "imported-reference-record",
+          "interference-report",
+          "manufacturing-report"
+        ],
+        "artifacts": "pass",
+        "compile": "pass",
+        "diagnostics": [],
+        "evidence": "pass",
+        "execution": "pass",
+        "model_identity": "cerebras/gpt-oss-120b",
+        "preserve_requirements": [],
+        "prompt_identity": "initial-implementation",
+        "prompt_version": "1.0.0",
+        "purpose": "compose a hierarchical interface system and verification modules",
+        "requirements_expected_to_change": [
+          "REQ-INTERFACE-SEPARATION-001",
+          "REQ-VISUAL-INTERFACES-001",
+          "REQ-STATIC-CLEARANCE-001",
+          "REQ-MINIMUM-RADIUS-001"
+        ],
+        "source_policy": "pass",
+        "tests": "pass",
+        "timestamp": "2026-07-26T15:01:00Z"
+      }
+    }
+  ],
+  "checkpoints": [
+    {
+      "artifact_ids": [
+        "assembly-geometry-record",
+        "canonical-render-record",
+        "dimensional-report",
+        "imported-reference-record",
+        "interference-report",
+        "manufacturing-report"
+      ],
+      "blocked_nodes": [],
+      "cache_state": {
+        "build-body-left": {
+          "artifact": "assembly-geometry-record",
+          "valid": true
+        },
+        "build-body-right": {
+          "artifact": "assembly-geometry-record",
+          "valid": true
+        }
+      },
+      "cancelled": false,
+      "checkpoint_name": "verification-complete",
+      "completed_nodes": [
+        "import-reference",
+        "build-body-left",
+        "build-body-right",
+        "assemble-interface-pair",
+        "measure-axis-separation",
+        "inspect-canonical-render",
+        "check-static-clearance",
+        "evaluate-machining-rule"
+      ],
+      "open_diagnostics": [],
+      "pending_nodes": [
+        "package-export"
+      ],
+      "plugin_registrations": [],
+      "remaining_budgets": {
+        "model_calls": 2,
+        "wall_seconds": 90
+      },
+      "requirement_status": {
+        "REQ-INTERFACE-SEPARATION-001": "pass",
+        "REQ-MINIMUM-RADIUS-001": "pass",
+        "REQ-STATIC-CLEARANCE-001": "pass",
+        "REQ-VISUAL-INTERFACES-001": "pass"
+      },
+      "source_candidate": "hierarchical-composition",
+      "timestamp": "2026-07-26T15:07:00Z"
+    }
+  ],
+  "demonstrated_capabilities": [
+    "checkpoint-resume",
+    "deterministic-export",
+    "dimensional-assertion",
+    "hierarchical-assembly",
+    "import-provenance",
+    "interference-check",
+    "manufacturing-process",
+    "named-interfaces",
+    "visual-assertion"
+  ],
+  "description": "Hierarchical bodies with named interfaces and distinct governed evidence classes.",
+  "expected": {
+    "accepted_source_content_hash": "48bb78d566cebde3dd6c6523204879f92ab9e032d5b7209045113ae5a3e46471",
+    "accepted_source_revision": "revision-2776da1e7e63f585911fdbb2",
+    "checkpoint_ids": {
+      "verification-complete": "checkpoint-08d77149bfc67ca9a3224289"
+    },
+    "export_sha256": "6c945ffa70c4b382078989478eb6ac9dcae7a3a6beee4232d1689bd6a7818be8",
+    "failed_source_revisions": [],
+    "important_artifact_hashes": {
+      "assembly-geometry-record": "913d6d57578d1df49f35dbae7cb0fa52a6151969d624dd41872d40f9c0e960c0",
+      "canonical-render-record": "dcc2b203af41c40504da91b659f64487c604afcc221143ac9804270fcd1c14a9",
+      "dimensional-report": "c2381df4d26b057cef4d8e631a8a5c96dceaa5dad2e4768af5460e6325d33d52",
+      "imported-reference-record": "0b100abbb74a5910f714a0d0eb31d22d145f63133e8a45f216413d6c15f90dd8",
+      "interference-report": "eb2c4c5b04e5f3f117cc79ee611aa10a5e74b057275559e00e5c9a6dc285cfbf",
+      "manufacturing-report": "f4981ec71f61da17265f8335445e8ecf58bb268f6a775982bd39c5a822e136da"
+    },
+    "root_content_hash": "d02a0a4947a6c7e81667b0114d21e09a0eb793b4d548f5587549fd421d472579"
+  },
+  "sample_id": "hierarchy-and-verification",
+  "schema": "lattice.generated-engineering-sample/v1",
+  "workspace": {
+    "created_at": "2026-07-26T15:00:00Z",
+    "design_state": {
+      "assembly": {
+        "children": [
+          {
+            "children": [
+              {
+                "component": "body-left",
+                "id": "occurrence-left",
+                "transform_mm": [
+                  0.0,
+                  0.0,
+                  0.0
+                ]
+              },
+              {
+                "component": "body-right",
+                "id": "occurrence-right",
+                "transform_mm": [
+                  32.0,
+                  0.0,
+                  0.0
+                ]
+              }
+            ],
+            "id": "subassembly-interface-pair"
+          }
+        ],
+        "id": "assembly-root"
+      },
+      "assertions": [
+        {
+          "id": "assert-interface-separation",
+          "kind": "dimensional",
+          "requirement_id": "REQ-INTERFACE-SEPARATION-001"
+        },
+        {
+          "id": "assert-interface-visibility",
+          "kind": "visual",
+          "requirement_id": "REQ-VISUAL-INTERFACES-001"
+        },
+        {
+          "id": "assert-static-clearance",
+          "kind": "interference",
+          "requirement_id": "REQ-STATIC-CLEARANCE-001"
+        },
+        {
+          "id": "assert-minimum-radius",
+          "kind": "manufacturing",
+          "requirement_id": "REQ-MINIMUM-RADIUS-001"
+        }
+      ],
+      "imported_references": [
+        {
+          "content_sha256": "9999999999999999999999999999999999999999999999999999999999999999",
+          "filename": "interface-envelope.step",
+          "license_status": "fixture metadata only",
+          "publishable": false,
+          "reference_only": true,
+          "source": "provider-free sample fixture",
+          "trust": "untrusted-reference",
+          "unit_interpretation": "mm"
+        }
+      ],
+      "interfaces": [
+        {
+          "axis": "axis-left",
+          "id": "interface-left",
+          "occurrence": "occurrence-left",
+          "role": "reference"
+        },
+        {
+          "axis": "axis-right",
+          "id": "interface-right",
+          "occurrence": "occurrence-right",
+          "role": "mating"
+        }
+      ],
+      "manufacturing_processes": [
+        {
+          "id": "process-subtractive",
+          "minimum_internal_radius_mm": 2.0,
+          "process": "subtractive-machining",
+          "rule_fidelity": "geometric-heuristic"
+        }
+      ],
+      "requirements": [
+        {
+          "id": "REQ-INTERFACE-SEPARATION-001",
+          "statement": "Named interface axes shall be separated by 32.00 +/- 0.05 mm.",
+          "verification_method": "inspection"
+        },
+        {
+          "id": "REQ-VISUAL-INTERFACES-001",
+          "statement": "Both interface openings and the intervening gap shall be visible in the saved canonical view.",
+          "verification_method": "demonstration"
+        },
+        {
+          "id": "REQ-STATIC-CLEARANCE-001",
+          "statement": "Nominal static clearance shall be at least 1.5 mm.",
+          "verification_method": "analysis"
+        },
+        {
+          "id": "REQ-MINIMUM-RADIUS-001",
+          "statement": "Internal radii shall be at least 2.0 mm for the declared process heuristic.",
+          "verification_method": "inspection"
+        }
+      ],
+      "revision": "design-hierarchy-001",
+      "schema": "lattice.sample-design-state/v1"
+    },
+    "model_routes": {
+      "engineering_author": {
+        "model": "gpt-oss-120b",
+        "provider": "cerebras",
+        "route_version": "1.0.0"
+      }
+    },
+    "project_id": "project-hierarchy-composition",
+    "prompt_versions": {
+      "initial-implementation": "1.0.0"
+    },
+    "toolchain": {
+      "artifact_canonicalization": "json-v1",
+      "cad_sdk": "safe-compositional-sdk-v1",
+      "python": "3.12",
+      "revision": "sample-toolchain-001"
+    },
+    "workspace_id": "workspace-sample-hierarchy"
+  }
+}

@@ -1,0 +1,17 @@
+entries:
+  - id: vitsoe-evolve
+    principle: "Prefer systems that can adapt and improve over replacements that discard prior value."
+    scoring_question: "Can the product be extended, reconfigured, repaired, or improved without making the existing system obsolete?"
+    citation: "Distilled from Vitsœ, 'The power of good design': https://www.vitsoe.com/eu/about/good-design"
+  - id: vitsoe-responsible
+    principle: "Judge design by its responsibility to people and the shared future, not appearance alone."
+    scoring_question: "Do the material, production, use, and end-of-life choices account for their effects on people and resources?"
+    citation: "Distilled from Vitsœ, 'The power of good design': https://www.vitsoe.com/eu/about/good-design"
+  - id: vitsoe-restraint
+    principle: "Let useful structure and careful execution carry the design instead of novelty or decoration."
+    scoring_question: "Would the product remain clear and desirable if attention-seeking details were removed?"
+    citation: "Distilled from Vitsœ, 'The power of good design': https://www.vitsoe.com/eu/about/good-design"
+  - id: vitsoe-continuity
+    principle: "Design for durable relationships between product, place, and owner."
+    scoring_question: "Does the product invite long-term ownership through dependable function, serviceability, and visual continuity?"
+    citation: "Distilled from Vitsœ, 'The power of good design': https://www.vitsoe.com/eu/about/good-design"

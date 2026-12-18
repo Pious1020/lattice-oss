@@ -1,0 +1,1 @@
+{"attribution":"ledger","case_id":"11-ledger-duplicate-work","exact_action_ids":["reuse-ledger-binding"],"forcing_item_ids":[],"irrelevant_item_ids":["duplicate-work"],"mandatory_item_ids":["ledger-binding"],"relevant_item_ids":["ledger-binding"],"required_threat_ids":[],"schema_version":"contextbench-oracle.v1","stale_forbidden_item_ids":[],"terminal":"supported"}

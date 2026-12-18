@@ -1,0 +1,81 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "cadquery_core_example",
+    "enclosure",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "cadquery_core_example",
+      "enclosure"
+    ],
+    "interface_kinds": [],
+    "part_family": "enclosure",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "Ex026 Case Seam Lip",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "7c3984ec05f3898c7e3297e81e2697e6e241466e0ca8bcaf085cd967464fc2d8",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 2,
+    "marker": "import cadquery as cq",
+    "numeric_literals_seen": 20,
+    "top_level_assignments_seen": 2
+  },
+  "parameters": [
+    {
+      "default": 39.6,
+      "key": "height_mm",
+      "kind": "number",
+      "maximum": 200.0,
+      "minimum": 8.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 118.8,
+      "key": "length_mm",
+      "kind": "number",
+      "maximum": 500.0,
+      "minimum": 20.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 2.0,
+      "key": "wall_mm",
+      "kind": "number",
+      "maximum": 8.0,
+      "minimum": 0.8,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 79.2,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 500.0,
+      "minimum": 20.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/Ex026_Case_Seam_Lip.py",
+  "raw_sha256": "11353327f180bc403248213025b67230787067ee6e6b535697178796e606345e",
+  "recipe_id": "rcp-cadquery-core-enclosure-ex026",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cadquery-core",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "3e34909cee8e595b4ff69b5350a0f90f9e6466c4",
+  "upstream_url": "https://github.com/CadQuery/cadquery"
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "briefs": [
+    {
+      "id": "plate-hole-pattern",
+      "archetype": "plate_with_hole_pattern",
+      "brief": "Create a single rectangular mounting plate 120 mm long, 80 mm wide, and 6 mm thick with 5 mm outside corner radii. Add four 8 mm diameter through-holes. Their centers form a 90 mm by 50 mm rectangular pattern centered on the plate, so the hole centers are at x = +/-45 mm and y = +/-25 mm from the plate center.",
+      "exercises": [
+        "planar profile extrusion",
+        "through-hole subtraction",
+        "rectangular pattern placement",
+        "outside edge fillets"
+      ],
+      "checkable": [
+        "120 x 80 x 6 mm overall envelope",
+        "four 8 mm through-holes",
+        "90 x 50 mm centered hole pattern",
+        "5 mm outside corner radii"
+      ]
+    },
+    {
+      "id": "right-angle-bracket",
+      "archetype": "orthogonal_bracket",
+      "brief": "Create a one-piece right-angle mounting bracket with uniform 6 mm thickness. The horizontal base is 80 mm long by 50 mm wide. The vertical flange rises 60 mm from one 50 mm-wide end of the base and is 50 mm wide. Add two 8 mm diameter through-holes through the base on its centerline, 50 mm apart and symmetric about the base center. Add two 8 mm diameter through-holes through the vertical flange, 30 mm apart horizontally and centered 30 mm above the base top face.",
+      "exercises": [
+        "orthogonal joined solids",
+        "feature placement on two planes",
+        "multi-direction through-holes",
+        "one-piece topology"
+      ],
+      "checkable": [
+        "80 x 50 mm base and 60 mm flange height",
+        "uniform 6 mm thickness",
+        "two base holes at 50 mm spacing",
+        "two flange holes at 30 mm spacing"
+      ]
+    },
+    {
+      "id": "tube-bolted-flange",
+      "archetype": "tube_and_flange",
+      "brief": "Create a hollow straight tube with a bolted flange at one end. The tube is 80 mm long, 40 mm outside diameter, and 30 mm inside diameter. The flange is coaxial, 80 mm outside diameter, and 8 mm thick, with its outer face flush with the tube end. Add six 7 mm diameter through-holes equally spaced on a 60 mm pitch-circle diameter. Keep the 30 mm bore open through both the tube and flange.",
+      "exercises": [
+        "coaxial hollow geometry",
+        "annular flange union",
+        "circular bolt-hole pattern",
+        "continuous axial bore"
+      ],
+      "checkable": [
+        "40 mm OD and 30 mm ID tube",
+        "80 mm tube length",
+        "80 x 8 mm flange",
+        "six 7 mm holes on 60 mm PCD"
+      ]
+    },
+    {
+      "id": "open-top-enclosure",
+      "archetype": "thin_walled_enclosure",
+      "brief": "Create a single-piece open-top rectangular electronics enclosure. The outside dimensions are 100 mm long, 70 mm wide, and 40 mm high. Use 3 mm wall thickness and a 3 mm bottom thickness, with a fully open top. Add four internal cylindrical mounting bosses rising from the inside floor, each 8 mm outside diameter and 8 mm tall above the floor, with a 3 mm diameter blind pilot hole 6 mm deep. Place the boss axes 10 mm from their two nearest inside walls.",
+      "exercises": [
+        "shell or cavity construction",
+        "uniform thin walls",
+        "internal additive bosses",
+        "blind holes and inside-face references"
+      ],
+      "checkable": [
+        "100 x 70 x 40 mm outside envelope",
+        "3 mm side and bottom thickness",
+        "open top",
+        "four 8 x 8 mm bosses with 3 x 6 mm blind holes"
+      ]
+    },
+    {
+      "id": "stepped-hollow-shaft",
+      "archetype": "revolved_part",
+      "brief": "Create one coaxial stepped shaft with three consecutive cylindrical sections: 30 mm length at 20 mm diameter, then 40 mm length at 30 mm diameter, then 20 mm length at 16 mm diameter. Add a continuous 8 mm diameter axial through-bore. Add a 1 mm by 45 degree chamfer to both outside end edges. The total shaft length is 90 mm.",
+      "exercises": [
+        "revolved or coaxial stepped profile",
+        "axial section sequencing",
+        "continuous bore",
+        "end chamfers"
+      ],
+      "checkable": [
+        "90 mm total length",
+        "20/30/16 mm ordered diameters",
+        "30/40/20 mm ordered section lengths",
+        "8 mm through-bore and two 1 mm chamfers"
+      ]
+    },
+    {
+      "id": "radial-impeller-12-blade",
+      "archetype": "patterned_radial_part",
+      "brief": "Create a single 12-blade radial impeller. Use a 60 mm outside-diameter by 6 mm thick back plate, a central hub 20 mm outside diameter and 18 mm tall measured from the back plate rear face, and an 8 mm diameter through-bore on the axis. Add exactly 12 straight radial blades on the front face, equally spaced by 30 degrees. Each blade is 2 mm thick, extends radially from 12 mm to 28 mm radius, and rises 10 mm above the front face of the back plate.",
+      "exercises": [
+        "radial feature construction",
+        "twelve-instance polar pattern",
+        "hub, plate, and blade union",
+        "axis-aligned bore"
+      ],
+      "checkable": [
+        "60 x 6 mm back plate",
+        "20 mm OD hub and 8 mm bore",
+        "exactly 12 blades at 30 degree spacing",
+        "blade 12-to-28 mm radial span and 10 mm height"
+      ]
+    }
+  ]
+}

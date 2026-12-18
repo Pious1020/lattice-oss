@@ -1,0 +1,40 @@
+[project]
+name = "lattice-advanced-cad"
+version = "0.1.0"
+license = "Apache-2.0"
+description = "Typed advanced CAD, assembly, inspection, and construction tools for Lattice."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "cadquery>=2.4",
+    "lattice-assembly-graph",
+]
+
+[project.entry-points."lattice.cad_tools.v1"]
+advanced_022_form_sculpt = "advanced_cad.runtime_provider:provide_022_form_sculpt"
+advanced_023_edit_form = "advanced_cad.runtime_provider:provide_023_edit_form"
+advanced_024_thicken = "advanced_cad.runtime_provider:provide_024_thicken"
+advanced_025_patch = "advanced_cad.runtime_provider:provide_025_patch"
+advanced_026_stitch = "advanced_cad.runtime_provider:provide_026_stitch"
+advanced_027_joint = "advanced_cad.runtime_provider:provide_027_joint"
+advanced_028_as_built_joint = "advanced_cad.runtime_provider:provide_028_as_built_joint"
+advanced_029_drive_joints = "advanced_cad.runtime_provider:provide_029_drive_joints"
+advanced_030_contact_sets = "advanced_cad.runtime_provider:provide_030_contact_sets"
+advanced_031_measure = "advanced_cad.runtime_provider:provide_031_measure"
+advanced_032_section_analysis = "advanced_cad.runtime_provider:provide_032_section_analysis"
+advanced_033_interference = "advanced_cad.runtime_provider:provide_033_interference"
+advanced_034_construct_plane = "advanced_cad.runtime_provider:provide_034_construct_plane"
+advanced_035_construct_axis = "advanced_cad.runtime_provider:provide_035_construct_axis"
+advanced_036_construct_point = "advanced_cad.runtime_provider:provide_036_construct_point"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["advanced_cad", "lattice/cad_tools"]
+
+[tool.uv.sources]
+lattice-assembly-graph = { workspace = true }
+
+[tool.lattice.package]
+publish = false

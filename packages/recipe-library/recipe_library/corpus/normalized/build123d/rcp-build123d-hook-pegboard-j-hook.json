@@ -1,0 +1,75 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "build123d_example",
+    "hook",
+    "planar_mount",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "build123d_example",
+      "hook"
+    ],
+    "interface_kinds": [
+      "planar_mount"
+    ],
+    "part_family": "hook",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "build123d pegboard j hook translation",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "79cc59147304ab6c8fe261b65b79daffcd6ccff71247a64a4fd609ccfb8b265e",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 0,
+    "marker": "build123d",
+    "numeric_literals_seen": 46,
+    "top_level_assignments_seen": 12
+  },
+  "parameters": [
+    {
+      "default": 50.0,
+      "key": "height_mm",
+      "kind": "number",
+      "maximum": 200.0,
+      "minimum": 10.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 5.0,
+      "key": "thickness_mm",
+      "kind": "number",
+      "maximum": 20.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 18.0,
+      "key": "width_mm",
+      "kind": "number",
+      "maximum": 80.0,
+      "minimum": 4.0,
+      "required": false,
+      "unit": "mm"
+    }
+  ],
+  "raw_path": "examples/pegboard_j_hook.py",
+  "raw_sha256": "148c9b788315cdb520a211f5b995106a6a6c43cc02a6aa7705272ef4cfc42982",
+  "recipe_id": "rcp-build123d-hook-pegboard-j-hook",
+  "retrieval_date": "2026-07-14",
+  "source_name": "build123d",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "72cecc0f8950507e6cf4d150b0413ca4c7561d6d",
+  "upstream_url": "https://github.com/gumyr/build123d"
+}

@@ -1,0 +1,228 @@
+name: ContextFish
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: contextfish-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  RUSTUP_TOOLCHAIN: '1.88.0'
+
+jobs:
+  rust-quality-and-bench:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    env:
+      CARGO_INCREMENTAL: '0'
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Configure isolated Cargo target directory
+        run: echo "CARGO_TARGET_DIR=$RUNNER_TEMP/contextfish-target" >> "$GITHUB_ENV"
+      - name: Install exact Rust quality toolchain
+        shell: bash
+        run: |
+          rustup toolchain install 1.88.0 --profile minimal --component clippy,rustfmt
+          test "$(rustc --version)" = 'rustc 1.88.0 (6b00bc388 2025-06-23)'
+          test "$(cargo --version)" = 'cargo 1.88.0 (873a06493 2025-05-10)'
+          test "$(cargo clippy --version | cut -d' ' -f1-2)" = 'clippy 0.1.88'
+          test "$(cargo fmt --version | cut -d' ' -f1-2)" = 'rustfmt 1.8.0-stable'
+      - name: Check ContextFish formatting
+        run: cargo fmt --manifest-path crates/contextfish/Cargo.toml --all -- --check
+      - name: Lint ContextFish with warnings denied
+        run: cargo clippy --manifest-path crates/contextfish/Cargo.toml --locked --all-targets --all-features -- -D warnings
+      - name: Run ContextFish Rust tests
+        run: cargo test --manifest-path crates/contextfish/Cargo.toml --locked --all-targets --all-features
+      - name: Run ContextFish documentation tests
+        run: cargo test --manifest-path crates/contextfish/Cargo.toml --locked --doc --all-features
+      - name: Run ContextBench twice with node-bounded limits
+        shell: bash
+        run: |
+          for report in contextbench-first.json contextbench-second.json; do
+            cargo run --release --locked --manifest-path crates/contextfish/Cargo.toml -- \
+              bench \
+              --corpus packages/evals/fixtures/contextbench/v1 \
+              --repeat 2 \
+              --nodes 4096 > "$RUNNER_TEMP/$report"
+          done
+      - name: Verify stable ContextBench result signature
+        shell: bash
+        run: |
+          python3 - \
+            packages/evals/fixtures/contextbench/v1/manifest.json \
+            "$RUNNER_TEMP/contextbench-first.json" \
+            "$RUNNER_TEMP/contextbench-second.json" <<'PY'
+          import hashlib
+          import json
+          from pathlib import Path
+          import sys
+
+          manifest = json.loads(Path(sys.argv[1]).read_bytes())
+          excluded = frozenset(manifest["signature_excludes"])
+
+          def stable(value):
+              if isinstance(value, dict):
+                  return {
+                      key: stable(child)
+                      for key, child in sorted(value.items())
+                      if key not in excluded
+                  }
+              if isinstance(value, list):
+                  return [stable(child) for child in value]
+              return value
+
+          reports = [stable(json.loads(Path(path).read_bytes())) for path in sys.argv[2:]]
+          assert reports[0] == reports[1], "node-bounded ContextBench result drifted"
+          canonical = json.dumps(
+              reports[0], sort_keys=True, separators=(",", ":"), allow_nan=False
+          ).encode()
+          print("contextbench_stable_sha256=" + hashlib.sha256(canonical).hexdigest())
+          PY
+
+  python-shadow-and-fixtures:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    env:
+      UV_BUILD_CONSTRAINT: scripts/ci/supply_chain/python-build-tool.lock
+      UV_PYTHON: '3.12.12'
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install \
+            --disable-pip-version-check \
+            --only-binary=:all: \
+            --require-hashes \
+            --requirement scripts/ci/supply_chain/uv-tool.lock
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install exact Python
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked Python workspace
+        run: uv sync --locked --all-packages
+      - name: Lint the ContextFish Python seam and evaluator
+        run: |
+          uv run ruff check \
+            packages/agent-orchestrator/agent_orchestrator/contextfish_shadow.py \
+            packages/agent-orchestrator/agent_orchestrator/coordinator.py \
+            packages/agent-orchestrator/agent_orchestrator/production.py \
+            packages/agent-orchestrator/tests/test_contextfish_shadow.py \
+            packages/evals/tests/test_contextbench.py \
+            tests/ci_contracts/test_contextfish_ci.py
+      - name: Test the ContextFish Python seam and evaluator
+        run: |
+          uv run pytest -q \
+            packages/agent-orchestrator/tests/test_contextfish_shadow.py \
+            packages/agent-orchestrator/tests/test_assistant_coordinator.py \
+            packages/agent-orchestrator/tests/test_production_tools.py \
+            packages/evals/tests/test_contextbench.py \
+            tests/ci_contracts/test_contextfish_ci.py
+
+  rust-audit-and-sbom:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Configure isolated Cargo target directory
+        run: echo "CARGO_TARGET_DIR=$RUNNER_TEMP/contextfish-audit-target" >> "$GITHUB_ENV"
+      - name: Record reproducible source epoch
+        run: echo "SOURCE_DATE_EPOCH=$(git show -s --format=%ct HEAD)" >> "$GITHUB_ENV"
+      - name: Prepare bounded evidence directory
+        run: mkdir -p "$RUNNER_TEMP/contextfish-supply-chain"
+      - name: Install exact Rust audit toolchain
+        shell: bash
+        run: |
+          rustup toolchain install 1.88.0 --profile minimal
+          test "$(rustc --version)" = 'rustc 1.88.0 (6b00bc388 2025-06-23)'
+          test "$(cargo --version)" = 'cargo 1.88.0 (873a06493 2025-05-10)'
+          cargo install cargo-audit --version 0.22.2 --locked
+          test "$(cargo-audit --version)" = 'cargo-audit 0.22.2'
+      - name: Audit the locked ContextFish dependency graph
+        id: rust_audit
+        continue-on-error: true
+        run: |
+          cargo audit \
+            --file crates/contextfish/Cargo.lock \
+            --json > "$RUNNER_TEMP/contextfish-supply-chain/cargo-audit.json"
+      - name: Export the full locked ContextFish metadata graph
+        run: |
+          cargo metadata \
+            --manifest-path crates/contextfish/Cargo.toml \
+            --locked \
+            --format-version 1 > "$RUNNER_TEMP/contextfish-rust-metadata.json"
+      - name: Fetch locked ContextFish source archives
+        run: cargo fetch --manifest-path crates/contextfish/Cargo.toml --locked
+      - name: Generate and validate deterministic ContextFish license notices
+        shell: bash
+        run: |
+          first="$RUNNER_TEMP/contextfish-third-party-first.json"
+          second="$RUNNER_TEMP/contextfish-third-party-second.json"
+          for output in "$first" "$second"; do
+            python3 scripts/ci/supply_chain/dependency_notices.py generate \
+              --ecosystem rust \
+              --lock-path crates/contextfish/Cargo.lock \
+              --output "$output"
+            python3 scripts/ci/supply_chain/dependency_notices.py validate \
+              "$output" \
+              --ecosystem rust \
+              --lock-path crates/contextfish/Cargo.lock \
+              --verify-sources
+          done
+          cmp -s "$first" "$second"
+          cmp -s "$first" crates/contextfish/THIRD_PARTY_LICENSES.json
+          cp \
+            "$first" \
+            "$RUNNER_TEMP/contextfish-supply-chain/THIRD_PARTY_LICENSES.json"
+      - name: Generate and validate deterministic ContextFish SPDX SBOMs
+        shell: bash
+        run: |
+          for output in contextfish-first.spdx.json contextfish-second.spdx.json; do
+            python3 scripts/ci/supply_chain/generate_sbom.py \
+              --ecosystem rust \
+              --input "$RUNNER_TEMP/contextfish-rust-metadata.json" \
+              --output "$RUNNER_TEMP/$output" \
+              --validate
+          done
+          cmp -s \
+            "$RUNNER_TEMP/contextfish-first.spdx.json" \
+            "$RUNNER_TEMP/contextfish-second.spdx.json"
+          cp \
+            "$RUNNER_TEMP/contextfish-first.spdx.json" \
+            "$RUNNER_TEMP/contextfish-supply-chain/contextfish.spdx.json"
+          cp \
+            crates/contextfish/Cargo.lock \
+            "$RUNNER_TEMP/contextfish-supply-chain/Cargo.lock"
+      - name: Upload ContextFish supply-chain evidence
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: contextfish-supply-chain-${{ github.sha }}
+          path: ${{ runner.temp }}/contextfish-supply-chain
+          if-no-files-found: error
+          retention-days: 7
+      - name: Enforce ContextFish vulnerability audit after evidence upload
+        if: ${{ always() }}
+        run: test '${{ steps.rust_audit.outcome }}' = 'success'

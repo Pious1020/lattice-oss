@@ -1,0 +1,26 @@
+{
+  "key": "rpi-hq-cam-v1",
+  "name": "Raspberry Pi HQ Camera",
+  "kind": "reference",
+  "bbox_mm": [38.0, 38.0, 18.4],
+  "mass_g": 34.0,
+  "datasheet_url": "https://datasheets.raspberrypi.com/hqcam/raspberry-pi-hq-camera-product-brief.pdf",
+  "interfaces": [
+    {
+      "name": "mount-holes",
+      "kind": "hole_pattern",
+      "spec": {
+        "pattern": "rect",
+        "nx": 2,
+        "ny": 2,
+        "dx_mm": 30.0,
+        "dy_mm": 30.0,
+        "hole_dia_mm": 2.7,
+        "depth_mm": "thru",
+        "origin_in_frame": [0.0, 0.0, 0.0],
+        "normal": [0.0, 0.0, -1.0]
+      },
+      "mates_with_kinds": ["boss_pattern", "hole_pattern"]
+    }
+  ]
+}

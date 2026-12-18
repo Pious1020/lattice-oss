@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800">
+  <line x1="184.7" y1="479.2" x2="500.4" y2="412.9" stroke="#B5651D" stroke-width="1.6" opacity="0.38" stroke-linecap="round"/>
+  <line x1="500.4" y1="412.9" x2="500.4" y2="138.5" stroke="#B5651D" stroke-width="1.6" opacity="0.38" stroke-linecap="round"/>
+  <line x1="500.4" y1="412.9" x2="615.3" y2="595.1" stroke="#B5651D" stroke-width="1.6" opacity="0.38" stroke-linecap="round"/>
+  <line x1="184.7" y1="479.2" x2="184.7" y2="204.9" stroke="#B5651D" stroke-width="1.6" opacity="0.38" stroke-linecap="round"/>
+  <line x1="184.7" y1="479.2" x2="299.6" y2="661.5" stroke="#B5651D" stroke-width="1.6" opacity="0.38" stroke-linecap="round"/>
+  <line x1="184.7" y1="204.9" x2="500.4" y2="138.5" stroke="#B5651D" stroke-width="1.6" opacity="0.38" stroke-linecap="round"/>
+  <line x1="299.6" y1="661.5" x2="615.3" y2="595.1" stroke="#B5651D" stroke-width="3" opacity="0.95" stroke-linecap="round"/>
+  <line x1="500.4" y1="138.5" x2="615.3" y2="320.8" stroke="#B5651D" stroke-width="3" opacity="0.95" stroke-linecap="round"/>
+  <line x1="615.3" y1="595.1" x2="615.3" y2="320.8" stroke="#B5651D" stroke-width="3" opacity="0.95" stroke-linecap="round"/>
+  <line x1="184.7" y1="204.9" x2="299.6" y2="387.1" stroke="#B5651D" stroke-width="3" opacity="0.95" stroke-linecap="round"/>
+  <line x1="299.6" y1="661.5" x2="299.6" y2="387.1" stroke="#B5651D" stroke-width="3" opacity="0.95" stroke-linecap="round"/>
+  <line x1="299.6" y1="387.1" x2="615.3" y2="320.8" stroke="#B5651D" stroke-width="3" opacity="0.95" stroke-linecap="round"/>
+  <circle cx="299.6" cy="661.5" r="4" fill="#B5651D"/>
+  <circle cx="184.7" cy="204.9" r="4" fill="#B5651D"/>
+  <circle cx="299.6" cy="387.1" r="4" fill="#B5651D"/>
+  <circle cx="615.3" cy="320.8" r="4" fill="#B5651D"/>
+</svg>

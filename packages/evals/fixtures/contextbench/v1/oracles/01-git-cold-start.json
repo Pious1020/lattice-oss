@@ -1,0 +1,1 @@
+{"attribution":"baseline","case_id":"01-git-cold-start","exact_action_ids":["inspect-git-status"],"forcing_item_ids":[],"irrelevant_item_ids":["source-distractor"],"mandatory_item_ids":["owner-goal","git-state"],"relevant_item_ids":["owner-goal","git-state"],"required_threat_ids":[],"schema_version":"contextbench-oracle.v1","stale_forbidden_item_ids":[],"terminal":"supported"}

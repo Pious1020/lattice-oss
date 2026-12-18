@@ -1,0 +1,5054 @@
+{
+  "contract_id": "lattice.universal-mechanical-engineering-project",
+  "contract_version": "1.1.0",
+  "engineering_program": {
+    "analysis_graph": {
+      "claim_ids": [],
+      "dependency_link_ids": [
+        "dependency-link-5614c4abfd1ea148",
+        "dependency-link-6219c9e7f7845b63",
+        "dependency-link-5af73d3311837908",
+        "dependency-link-a0308155adc4b5e4",
+        "dependency-link-fdde410fe49af78d",
+        "dependency-link-87420a5efd81db58",
+        "dependency-link-7f5bfc3632df6fcf",
+        "dependency-link-00391dae889cc923",
+        "dependency-link-8f89cab0e5a1544b"
+      ],
+      "id": "analysis-graph-c2c122f7dbc14c53",
+      "task_ids": [
+        "task-da55ac569aa4c101",
+        "task-ffaf393d5fdef5f2",
+        "task-1504e0bab0575745",
+        "task-07cf19a9ce313714",
+        "task-71d2de9dbbb3ec96"
+      ],
+      "task_node_ids": [
+        "node-609307c78948d094",
+        "node-a45fdd4298370948",
+        "node-fb4d905c3f6e5dc6",
+        "node-baddd3a9b2fa2601",
+        "node-72f1eada8d6d2f90"
+      ]
+    },
+    "authority_records": [],
+    "budgets": [],
+    "capability_registry": {
+      "captured_at": "2026-08-03T14:35:05.606753Z",
+      "id": "capability-registry-c2c122f7dbc14c53",
+      "records": [
+        {
+          "acquisition": {
+            "acquired_at": "2026-08-03T14:35:05.606753Z",
+            "approval_required": false,
+            "license_or_terms": "repository distribution terms",
+            "mode": "built_in",
+            "source": "lattice-design-planner"
+          },
+          "applicability": {
+            "exclusions": [
+              "Does not execute analyses, tests, approvals, or release authority."
+            ],
+            "inputs": [
+              "UniversalDesignSpec",
+              "DesignGraph"
+            ],
+            "methods": [
+              "deterministic canonical materialization"
+            ],
+            "outputs": [
+              "EngineeringProgram"
+            ],
+            "stages": [
+              "planning"
+            ]
+          },
+          "availability": "available",
+          "capability_key": "engineering_program.materialize",
+          "id": "capability-ff13a7c412ea32bc",
+          "limits": [
+            "Materializes declared records only; it does not create engineering truth."
+          ],
+          "provenance": {
+            "captured_at": "2026-08-03T14:35:05.606753Z",
+            "content_hash": "33ffb98a906b964824145096abb0b5806eac2231de19d1b018f87c3fe80c3b7a",
+            "provider": "lattice-design-planner",
+            "source_identity": "design_planner.engineering_program.build_engineering_program"
+          },
+          "security": {
+            "containment": "no generated code execution",
+            "data_classifications": [
+              "canonical project state"
+            ],
+            "filesystem_access": "none",
+            "known_risks": [
+              "Input semantics can remain incomplete or ambiguous."
+            ],
+            "network_access": "none",
+            "trust_class": "deterministic_local"
+          },
+          "tests": [
+            {
+              "artifact_hash": "327dd8b904245b3f85029e663013e5f14ca3ce53d3dfb2a78605a3438999685f",
+              "executed_at": "2026-08-03T14:35:05.606753Z",
+              "id": "capability-test-ad399986d7454db3",
+              "result": "pass",
+              "test_name": "canonical-input-identity"
+            }
+          ],
+          "version": "1.0.0"
+        }
+      ],
+      "registry_version": "1.0.0",
+      "source_registry_hash": "96f4b04dab48fc13e3fc76c33280775e60109d862a990b80301f1bc26bfdea17"
+    },
+    "claim_evidence_graph": {
+      "claims": [],
+      "dependency_link_ids": [],
+      "evidence_bindings": [],
+      "id": "claim-evidence-graph-c2c122f7dbc14c53"
+    },
+    "competency_graph": {
+      "assessments": [],
+      "dependency_link_ids": [],
+      "id": "competency-graph-c2c122f7dbc14c53",
+      "requirements": [
+        {
+          "competency_id": "competency-technical-research",
+          "gap": 2,
+          "id": "competency-requirement-3c8e3a232b96cfdc",
+          "matched_signals": [
+            "stage:research",
+            "method:source review",
+            "method:standard"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Technical research and source authority.",
+          "required_level": 2,
+          "risk_drivers": [],
+          "task_id": "task-da55ac569aa4c101"
+        },
+        {
+          "competency_id": "competency-codes-specialist-authority",
+          "gap": 2,
+          "id": "competency-requirement-e852a3cd9e52157d",
+          "matched_signals": [
+            "method:standard"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Regulatory, codes, and specialist authority.",
+          "required_level": 2,
+          "risk_drivers": [],
+          "task_id": "task-da55ac569aa4c101"
+        },
+        {
+          "competency_id": "competency-manufacturing-process",
+          "gap": 2,
+          "id": "competency-requirement-6e4d1ffc3b461616",
+          "matched_signals": [
+            "method:machining"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Manufacturing process engineering.",
+          "required_level": 2,
+          "risk_drivers": [],
+          "task_id": "task-da55ac569aa4c101"
+        },
+        {
+          "competency_id": "competency-program-planning",
+          "gap": 2,
+          "id": "competency-requirement-0c16618af2373633",
+          "matched_signals": [
+            "method:review"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Engineering program planning.",
+          "required_level": 2,
+          "risk_drivers": [],
+          "task_id": "task-da55ac569aa4c101"
+        },
+        {
+          "competency_id": "competency-units-uncertainty",
+          "gap": 2,
+          "id": "competency-requirement-3190311de8c52fef",
+          "matched_signals": [
+            "stage:calculation",
+            "method:calculation",
+            "output:calculation"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Units, dimensions, and uncertainty.",
+          "required_level": 2,
+          "risk_drivers": [],
+          "task_id": "task-ffaf393d5fdef5f2"
+        },
+        {
+          "competency_id": "competency-parametric-cad",
+          "gap": 2,
+          "id": "competency-requirement-e63de4df2391e8e6",
+          "matched_signals": [
+            "stage:geometry_generation",
+            "method:parametric",
+            "method:cad",
+            "output:geometry"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Parametric CAD and design intent.",
+          "required_level": 2,
+          "risk_drivers": [],
+          "task_id": "task-1504e0bab0575745"
+        },
+        {
+          "competency_id": "competency-cad-automation-kernels",
+          "gap": 2,
+          "id": "competency-requirement-4214c3c7c34d2146",
+          "matched_signals": [
+            "stage:geometry_generation",
+            "method:executable parametric cad"
+          ],
+          "rationale": "Task stage/method/output/risk signals require CAD automation and geometry kernels.",
+          "required_level": 2,
+          "risk_drivers": [],
+          "task_id": "task-1504e0bab0575745"
+        },
+        {
+          "competency_id": "competency-assembly-cad",
+          "gap": 1,
+          "id": "competency-requirement-89e2ae807141e709",
+          "matched_signals": [
+            "stage:geometry_generation"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Assembly CAD and interface management.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-1504e0bab0575745"
+        },
+        {
+          "competency_id": "competency-geometry-representation",
+          "gap": 1,
+          "id": "competency-requirement-acd96ffa2cc66dd1",
+          "matched_signals": [
+            "stage:geometry_generation"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Surface, solid, and mesh geometry.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-1504e0bab0575745"
+        },
+        {
+          "competency_id": "competency-metrology-test",
+          "gap": 2,
+          "id": "competency-requirement-7907641071d1e93d",
+          "matched_signals": [
+            "method:inspection",
+            "method:metrology"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Metrology, inspection, and test.",
+          "required_level": 2,
+          "risk_drivers": [],
+          "task_id": "task-07cf19a9ce313714"
+        },
+        {
+          "competency_id": "competency-parametric-cad",
+          "gap": 2,
+          "id": "competency-requirement-f571134564f0a22e",
+          "matched_signals": [
+            "output:geometry"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Parametric CAD and design intent.",
+          "required_level": 2,
+          "risk_drivers": [],
+          "task_id": "task-07cf19a9ce313714"
+        },
+        {
+          "competency_id": "competency-cad-automation-kernels",
+          "gap": 1,
+          "id": "competency-requirement-dee0f227a4cb1f12",
+          "matched_signals": [
+            "stage:geometry_inspection"
+          ],
+          "rationale": "Task stage/method/output/risk signals require CAD automation and geometry kernels.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-07cf19a9ce313714"
+        },
+        {
+          "competency_id": "competency-geometry-representation",
+          "gap": 1,
+          "id": "competency-requirement-9274d82d9426c9e1",
+          "matched_signals": [
+            "stage:geometry_inspection"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Surface, solid, and mesh geometry.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-07cf19a9ce313714"
+        },
+        {
+          "competency_id": "competency-requirements",
+          "gap": 2,
+          "id": "competency-requirement-6e9ee96218221040",
+          "matched_signals": [
+            "stage:verification",
+            "output:requirement"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Requirements engineering.",
+          "required_level": 2,
+          "risk_drivers": [],
+          "task_id": "task-71d2de9dbbb3ec96"
+        },
+        {
+          "competency_id": "competency-verification-claims",
+          "gap": 2,
+          "id": "competency-requirement-bab581bd6f15216a",
+          "matched_signals": [
+            "stage:verification",
+            "method:criterion-to-evidence"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Verification, validation, and claim evidence.",
+          "required_level": 2,
+          "risk_drivers": [],
+          "task_id": "task-71d2de9dbbb3ec96"
+        },
+        {
+          "competency_id": "competency-codes-specialist-authority",
+          "gap": 1,
+          "id": "competency-requirement-9e5a5c25437674c3",
+          "matched_signals": [
+            "stage:verification"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Regulatory, codes, and specialist authority.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-71d2de9dbbb3ec96"
+        },
+        {
+          "competency_id": "competency-dimensional-engineering",
+          "gap": 1,
+          "id": "competency-requirement-4da1d6ec34810a88",
+          "matched_signals": [
+            "stage:verification"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Dimensional engineering, GD&T, and tolerancing.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-71d2de9dbbb3ec96"
+        },
+        {
+          "competency_id": "competency-fluid-mechanics",
+          "gap": 1,
+          "id": "competency-requirement-ed5d2ab7e5937c53",
+          "matched_signals": [
+            "stage:verification"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Fluid mechanics.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-71d2de9dbbb3ec96"
+        },
+        {
+          "competency_id": "competency-metrology-test",
+          "gap": 1,
+          "id": "competency-requirement-ad1b691c0f405480",
+          "matched_signals": [
+            "stage:verification"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Metrology, inspection, and test.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-71d2de9dbbb3ec96"
+        },
+        {
+          "competency_id": "competency-risk-safety-reliability",
+          "gap": 1,
+          "id": "competency-requirement-d98650f62ca01e60",
+          "matched_signals": [
+            "stage:verification"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Risk, safety, and reliability engineering.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-71d2de9dbbb3ec96"
+        },
+        {
+          "competency_id": "competency-simulation-vvuq",
+          "gap": 1,
+          "id": "competency-requirement-2b22ffa31374b36f",
+          "matched_signals": [
+            "stage:verification"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Simulation V&V and uncertainty quantification.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-71d2de9dbbb3ec96"
+        },
+        {
+          "competency_id": "competency-thermal-sciences",
+          "gap": 1,
+          "id": "competency-requirement-83f89f5e83cdb30f",
+          "matched_signals": [
+            "stage:verification"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Thermal sciences.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-71d2de9dbbb3ec96"
+        },
+        {
+          "competency_id": "competency-units-uncertainty",
+          "gap": 1,
+          "id": "competency-requirement-755787f5dc993e93",
+          "matched_signals": [
+            "stage:verification"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Units, dimensions, and uncertainty.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-71d2de9dbbb3ec96"
+        },
+        {
+          "competency_id": "competency-vibration-acoustics",
+          "gap": 1,
+          "id": "competency-requirement-e8e19254b64fe7db",
+          "matched_signals": [
+            "stage:verification"
+          ],
+          "rationale": "Task stage/method/output/risk signals require Vibration and acoustics.",
+          "required_level": 1,
+          "risk_drivers": [],
+          "task_id": "task-71d2de9dbbb3ec96"
+        }
+      ],
+      "taxonomy_id": "lattice.mechanical-engineering-competencies",
+      "taxonomy_version": "1.0.0"
+    },
+    "concept_of_operations": {
+      "actors": [
+        "intended user"
+      ],
+      "assumption_ids": [],
+      "id": "concept-of-operations-c2c122f7dbc14c53",
+      "operating_modes": [
+        "nominal"
+      ],
+      "scenarios": [
+        "rectangular block; material: 6061-T6 aluminium; milled; overall 180 x 25 x 15 mm."
+      ],
+      "success_outcomes": [
+        "Execution plan for a milled 6061-T6 aluminium rectangular block."
+      ],
+      "summary": "Execution plan for a milled 6061-T6 aluminium rectangular block."
+    },
+    "configurations": [
+      {
+        "baseline": "initial",
+        "fingerprint": "23b5406a8c2150667a99207cac5d08a8ffd5cc278eb153b2c8c52c2826f9f577",
+        "id": "configuration-f0b604f90c7c5f60",
+        "name": "Initial engineering baseline",
+        "node_ids": [
+          "node-e47961566fe3a432",
+          "node-d55e4d688bfb901d"
+        ],
+        "parameter_ids": [
+          "parameter-c8e522a2a560bb94",
+          "parameter-6986ef46c63bd561",
+          "parameter-fb49a0558e8e05e0",
+          "parameter-c8ef0481284bb1a1"
+        ],
+        "parent_configuration_id": null,
+        "status": "draft"
+      }
+    ],
+    "contract_id": "lattice.engineering-program",
+    "contract_version": "1.0.0",
+    "created_at": "2026-08-03T14:35:05.606753Z",
+    "decisions": [],
+    "dependency_links": [
+      {
+        "applicability": [],
+        "id": "dependency-link-5614c4abfd1ea148",
+        "propagates_staleness": true,
+        "rationale": "Work package operates on an existing DesignGraph node.",
+        "relationship": "defines_work",
+        "source_id": "node-e47961566fe3a432",
+        "target_id": "work-package-4c0f1d868b8862b3"
+      },
+      {
+        "applicability": [],
+        "id": "dependency-link-6219c9e7f7845b63",
+        "propagates_staleness": true,
+        "rationale": "Existing task dependency ordering.",
+        "relationship": "precedes",
+        "source_id": "work-package-4c0f1d868b8862b3",
+        "target_id": "work-package-7f51f5afcffca5d6"
+      },
+      {
+        "applicability": [],
+        "id": "dependency-link-5af73d3311837908",
+        "propagates_staleness": true,
+        "rationale": "Work package operates on an existing DesignGraph node.",
+        "relationship": "defines_work",
+        "source_id": "node-d55e4d688bfb901d",
+        "target_id": "work-package-7f51f5afcffca5d6"
+      },
+      {
+        "applicability": [],
+        "id": "dependency-link-a0308155adc4b5e4",
+        "propagates_staleness": true,
+        "rationale": "Existing task dependency ordering.",
+        "relationship": "precedes",
+        "source_id": "work-package-7f51f5afcffca5d6",
+        "target_id": "work-package-39793ee60c80d45a"
+      },
+      {
+        "applicability": [],
+        "id": "dependency-link-fdde410fe49af78d",
+        "propagates_staleness": true,
+        "rationale": "Work package operates on an existing DesignGraph node.",
+        "relationship": "defines_work",
+        "source_id": "node-d55e4d688bfb901d",
+        "target_id": "work-package-39793ee60c80d45a"
+      },
+      {
+        "applicability": [],
+        "id": "dependency-link-87420a5efd81db58",
+        "propagates_staleness": true,
+        "rationale": "Existing task dependency ordering.",
+        "relationship": "precedes",
+        "source_id": "work-package-39793ee60c80d45a",
+        "target_id": "work-package-ed5cf7d88e92464c"
+      },
+      {
+        "applicability": [],
+        "id": "dependency-link-7f5bfc3632df6fcf",
+        "propagates_staleness": true,
+        "rationale": "Work package operates on an existing DesignGraph node.",
+        "relationship": "defines_work",
+        "source_id": "node-d55e4d688bfb901d",
+        "target_id": "work-package-ed5cf7d88e92464c"
+      },
+      {
+        "applicability": [],
+        "id": "dependency-link-00391dae889cc923",
+        "propagates_staleness": true,
+        "rationale": "Existing task dependency ordering.",
+        "relationship": "precedes",
+        "source_id": "work-package-ed5cf7d88e92464c",
+        "target_id": "work-package-01c06d00c7394518"
+      },
+      {
+        "applicability": [],
+        "id": "dependency-link-8f89cab0e5a1544b",
+        "propagates_staleness": true,
+        "rationale": "Work package operates on an existing DesignGraph node.",
+        "relationship": "defines_work",
+        "source_id": "node-e47961566fe3a432",
+        "target_id": "work-package-01c06d00c7394518"
+      },
+      {
+        "applicability": [],
+        "id": "dependency-link-e4275880b292b04c",
+        "propagates_staleness": true,
+        "rationale": "Mandatory requirements gate final release.",
+        "relationship": "gates_release",
+        "source_id": "requirement-1b10a1f23f1442bc",
+        "target_id": "release-boundary-a4006262ce04c8ec"
+      },
+      {
+        "applicability": [],
+        "id": "dependency-link-6daf21a25ea03ba8",
+        "propagates_staleness": true,
+        "rationale": "Final release identifies an exact configuration baseline.",
+        "relationship": "configures_release",
+        "source_id": "configuration-f0b604f90c7c5f60",
+        "target_id": "release-boundary-a4006262ce04c8ec"
+      }
+    ],
+    "invalidations": [],
+    "lifecycle_checkpoints": [
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "need inputs are identified."
+        ],
+        "exit_criteria": [
+          "need outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-d6a9c59edc589f5f",
+        "required_evidence_ids": [],
+        "sequence": 1,
+        "stage": "need",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "stakeholder_requirements inputs are identified."
+        ],
+        "exit_criteria": [
+          "stakeholder_requirements outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-0e13fb3ad879b8d3",
+        "required_evidence_ids": [],
+        "sequence": 2,
+        "stage": "stakeholder_requirements",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "concept_of_operations inputs are identified."
+        ],
+        "exit_criteria": [
+          "concept_of_operations outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-bdd81262f05439a9",
+        "required_evidence_ids": [],
+        "sequence": 3,
+        "stage": "concept_of_operations",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "system_requirements inputs are identified."
+        ],
+        "exit_criteria": [
+          "system_requirements outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-b52123d95409118e",
+        "required_evidence_ids": [],
+        "sequence": 4,
+        "stage": "system_requirements",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "architecture_definition inputs are identified."
+        ],
+        "exit_criteria": [
+          "architecture_definition outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-8d9eac3db1f9673f",
+        "required_evidence_ids": [],
+        "sequence": 5,
+        "stage": "architecture_definition",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "concept_design inputs are identified."
+        ],
+        "exit_criteria": [
+          "concept_design outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-cd064f639df85476",
+        "required_evidence_ids": [],
+        "sequence": 6,
+        "stage": "concept_design",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "preliminary_design inputs are identified."
+        ],
+        "exit_criteria": [
+          "preliminary_design outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-830c4bdc0d18db20",
+        "required_evidence_ids": [],
+        "sequence": 7,
+        "stage": "preliminary_design",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "detailed_design inputs are identified."
+        ],
+        "exit_criteria": [
+          "detailed_design outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-8a8d2c532c68ccc6",
+        "required_evidence_ids": [],
+        "sequence": 8,
+        "stage": "detailed_design",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "analysis_and_simulation inputs are identified."
+        ],
+        "exit_criteria": [
+          "analysis_and_simulation outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-02f4b6274f28fde9",
+        "required_evidence_ids": [],
+        "sequence": 9,
+        "stage": "analysis_and_simulation",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "prototype_realization inputs are identified."
+        ],
+        "exit_criteria": [
+          "prototype_realization outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-6e28ee5aabfd7b4f",
+        "required_evidence_ids": [],
+        "sequence": 10,
+        "stage": "prototype_realization",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "verification inputs are identified."
+        ],
+        "exit_criteria": [
+          "verification outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-c64e7bca4c315c49",
+        "required_evidence_ids": [],
+        "sequence": 11,
+        "stage": "verification",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "validation inputs are identified."
+        ],
+        "exit_criteria": [
+          "validation outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-6179e6e0f0e60960",
+        "required_evidence_ids": [],
+        "sequence": 12,
+        "stage": "validation",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "production_release inputs are identified."
+        ],
+        "exit_criteria": [
+          "production_release outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-dac50960bd0b95b5",
+        "required_evidence_ids": [],
+        "sequence": 13,
+        "stage": "production_release",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "operation_and_sustainment inputs are identified."
+        ],
+        "exit_criteria": [
+          "operation_and_sustainment outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-02e5736380b1bb8a",
+        "required_evidence_ids": [],
+        "sequence": 14,
+        "stage": "operation_and_sustainment",
+        "status": "pending"
+      },
+      {
+        "authority_record_ids": [],
+        "entry_criteria": [
+          "retirement_and_disposal inputs are identified."
+        ],
+        "exit_criteria": [
+          "retirement_and_disposal outputs and evidence are reviewed."
+        ],
+        "id": "lifecycle-checkpoint-d3fa409a810726da",
+        "required_evidence_ids": [],
+        "sequence": 15,
+        "stage": "retirement_and_disposal",
+        "status": "pending"
+      }
+    ],
+    "need": {
+      "constraints": [],
+      "desired_outcomes": [
+        "Execution plan for a milled 6061-T6 aluminium rectangular block."
+      ],
+      "id": "need-c2c122f7dbc14c53",
+      "problem_or_opportunity": "rectangular block; material: 6061-T6 aluminium; milled; overall 180 x 25 x 15 mm.",
+      "source_requirement_ids": [
+        "requirement-1b10a1f23f1442bc"
+      ]
+    },
+    "notebook": {
+      "entries": [
+        {
+          "author": "lattice-universal-planner",
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "dependency_ids": [],
+          "entry_type": "program_materialization",
+          "evidence_ids": [],
+          "id": "notebook-entry-dd7e08a2d5b34680",
+          "limitations": [
+            "Lifecycle execution, evidence, and release authority remain pending."
+          ],
+          "record_references": [
+            "requirement-1b10a1f23f1442bc",
+            "task-da55ac569aa4c101",
+            "task-ffaf393d5fdef5f2",
+            "task-1504e0bab0575745",
+            "task-07cf19a9ce313714",
+            "task-71d2de9dbbb3ec96"
+          ],
+          "sequence": 1,
+          "text": "Created the canonical engineering program from the UniversalDesignSpec and DesignGraph ID views."
+        }
+      ],
+      "id": "engineering-notebook-c2c122f7dbc14c53"
+    },
+    "operating_environments": [
+      {
+        "applicable_standard_ids": [],
+        "conditions": [],
+        "description": "Environment details are pending stakeholder clarification.",
+        "hazards": [],
+        "id": "operating-environment-dbb571fefc30b12d",
+        "name": "Nominal declared environment",
+        "source_references": [
+          "2026-08-03T14:35:05.606753Z"
+        ]
+      }
+    ],
+    "parent_revision_id": null,
+    "product_definition_graph": {
+      "artifact_ids": [],
+      "configuration_ids": [
+        "configuration-f0b604f90c7c5f60"
+      ],
+      "dependency_link_ids": [
+        "dependency-link-5614c4abfd1ea148",
+        "dependency-link-5af73d3311837908",
+        "dependency-link-fdde410fe49af78d",
+        "dependency-link-7f5bfc3632df6fcf",
+        "dependency-link-8f89cab0e5a1544b"
+      ],
+      "edge_ids": [
+        "edge-7f2a4e4da4f49cbd",
+        "edge-2bd63b1fc342112d",
+        "edge-742763224758bd4d",
+        "edge-82fcac811c8fc102",
+        "edge-51fbeee37ba680c7"
+      ],
+      "id": "product-definition-graph-c2c122f7dbc14c53",
+      "interface_ids": [],
+      "node_ids": [
+        "node-e47961566fe3a432",
+        "node-d55e4d688bfb901d",
+        "node-8ea6dc050be9d2ae",
+        "node-1554fc7d558cb1dd",
+        "node-4f0f60e6b763b0b3",
+        "node-5dfd301166462356"
+      ],
+      "parameter_ids": [
+        "parameter-c8e522a2a560bb94",
+        "parameter-6986ef46c63bd561",
+        "parameter-fb49a0558e8e05e0",
+        "parameter-c8ef0481284bb1a1"
+      ]
+    },
+    "program_id": "engineering-program-c2c122f7dbc14c53",
+    "project_id": "project-126d55155abf4efa",
+    "release_boundaries": [
+      {
+        "authority_record_ids": [],
+        "claim_ids": [],
+        "configuration_ids": [
+          "configuration-f0b604f90c7c5f60"
+        ],
+        "id": "release-boundary-a4006262ce04c8ec",
+        "kind": "final_release",
+        "limitations": [],
+        "mandatory_requirement_ids": [
+          "requirement-1b10a1f23f1442bc"
+        ],
+        "status": "draft"
+      }
+    ],
+    "requirement_graph": {
+      "dependency_link_ids": [
+        "dependency-link-e4275880b292b04c"
+      ],
+      "id": "requirement-graph-c2c122f7dbc14c53",
+      "requirement_ids": [
+        "requirement-1b10a1f23f1442bc"
+      ],
+      "requirement_node_ids": [
+        "node-c978ce0d1602d323"
+      ]
+    },
+    "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+    "risks": [],
+    "schema_version": "1.0.0",
+    "stakeholders": [
+      {
+        "authority_scopes": [
+          "requirements"
+        ],
+        "id": "stakeholder-d3ba1c5a88d92e30",
+        "name": "Requesting owner",
+        "needs": [
+          "rectangular block; material: 6061-T6 aluminium; milled; overall 180 x 25 x 15 mm."
+        ],
+        "role": "problem owner and acceptance stakeholder",
+        "source_references": [
+          "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+        ]
+      }
+    ],
+    "stale_record_ids": [],
+    "system_boundary": {
+      "boundary_assumptions": [],
+      "description": "Boundary is the product-definition nodes in the canonical DesignGraph.",
+      "id": "system-boundary-c2c122f7dbc14c53",
+      "inside_node_ids": [
+        "node-e47961566fe3a432",
+        "node-d55e4d688bfb901d"
+      ],
+      "interface_ids": [],
+      "outside_entities": []
+    },
+    "updated_at": "2026-08-03T14:35:05.606753Z",
+    "work_packages": [
+      {
+        "dependency_work_package_ids": [],
+        "id": "work-package-4c0f1d868b8862b3",
+        "required_competency_ids": [
+          "competency-technical-research",
+          "competency-codes-specialist-authority",
+          "competency-manufacturing-process",
+          "competency-program-planning"
+        ],
+        "risk_ids": [],
+        "stage": "research",
+        "status": "pending",
+        "task_ids": [
+          "task-da55ac569aa4c101"
+        ],
+        "title": "research: research"
+      },
+      {
+        "dependency_work_package_ids": [
+          "work-package-4c0f1d868b8862b3"
+        ],
+        "id": "work-package-7f51f5afcffca5d6",
+        "required_competency_ids": [
+          "competency-units-uncertainty"
+        ],
+        "risk_ids": [],
+        "stage": "calculation",
+        "status": "pending",
+        "task_ids": [
+          "task-ffaf393d5fdef5f2"
+        ],
+        "title": "calculation: calculation"
+      },
+      {
+        "dependency_work_package_ids": [
+          "work-package-7f51f5afcffca5d6"
+        ],
+        "id": "work-package-39793ee60c80d45a",
+        "required_competency_ids": [
+          "competency-parametric-cad",
+          "competency-cad-automation-kernels",
+          "competency-assembly-cad",
+          "competency-geometry-representation"
+        ],
+        "risk_ids": [],
+        "stage": "geometry_generation",
+        "status": "pending",
+        "task_ids": [
+          "task-1504e0bab0575745"
+        ],
+        "title": "geometry_generation: geometry_generation"
+      },
+      {
+        "dependency_work_package_ids": [
+          "work-package-39793ee60c80d45a"
+        ],
+        "id": "work-package-ed5cf7d88e92464c",
+        "required_competency_ids": [
+          "competency-metrology-test",
+          "competency-parametric-cad",
+          "competency-cad-automation-kernels",
+          "competency-geometry-representation"
+        ],
+        "risk_ids": [],
+        "stage": "geometry_inspection",
+        "status": "pending",
+        "task_ids": [
+          "task-07cf19a9ce313714"
+        ],
+        "title": "geometry_inspection: geometry_inspection"
+      },
+      {
+        "dependency_work_package_ids": [
+          "work-package-ed5cf7d88e92464c"
+        ],
+        "id": "work-package-01c06d00c7394518",
+        "required_competency_ids": [
+          "competency-requirements",
+          "competency-verification-claims",
+          "competency-codes-specialist-authority",
+          "competency-dimensional-engineering",
+          "competency-fluid-mechanics",
+          "competency-metrology-test",
+          "competency-risk-safety-reliability",
+          "competency-simulation-vvuq",
+          "competency-thermal-sciences",
+          "competency-units-uncertainty",
+          "competency-vibration-acoustics"
+        ],
+        "risk_ids": [],
+        "stage": "requirement_verification",
+        "status": "pending",
+        "task_ids": [
+          "task-71d2de9dbbb3ec96"
+        ],
+        "title": "requirement_verification: requirement_verification"
+      }
+    ]
+  },
+  "graph": {
+    "branch_id": "main",
+    "edges": [
+      {
+        "attributes": {},
+        "edge_type": "contains",
+        "id": "edge-7f2a4e4da4f49cbd",
+        "propagates_change": true,
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "source_node_id": "node-e47961566fe3a432",
+        "target_node_id": "node-d55e4d688bfb901d"
+      },
+      {
+        "attributes": {},
+        "edge_type": "controls",
+        "id": "edge-2bd63b1fc342112d",
+        "propagates_change": true,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "source_node_id": "node-8ea6dc050be9d2ae",
+        "target_node_id": "node-e47961566fe3a432"
+      },
+      {
+        "attributes": {},
+        "edge_type": "controls",
+        "id": "edge-742763224758bd4d",
+        "propagates_change": true,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "source_node_id": "node-1554fc7d558cb1dd",
+        "target_node_id": "node-e47961566fe3a432"
+      },
+      {
+        "attributes": {},
+        "edge_type": "controls",
+        "id": "edge-82fcac811c8fc102",
+        "propagates_change": true,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "source_node_id": "node-4f0f60e6b763b0b3",
+        "target_node_id": "node-e47961566fe3a432"
+      },
+      {
+        "attributes": {},
+        "edge_type": "controls",
+        "id": "edge-51fbeee37ba680c7",
+        "propagates_change": true,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "source_node_id": "node-5dfd301166462356",
+        "target_node_id": "node-e47961566fe3a432"
+      },
+      {
+        "attributes": {},
+        "edge_type": "implements",
+        "id": "edge-019c98282c6b6552",
+        "propagates_change": true,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "source_node_id": "node-c978ce0d1602d323",
+        "target_node_id": "node-e47961566fe3a432"
+      },
+      {
+        "attributes": {},
+        "edge_type": "requires",
+        "id": "edge-a110b03fc5e70cfb",
+        "propagates_change": true,
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "source_node_id": "node-e47961566fe3a432",
+        "target_node_id": "node-609307c78948d094"
+      },
+      {
+        "attributes": {},
+        "edge_type": "requires",
+        "id": "edge-d9311935ca6d199c",
+        "propagates_change": true,
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "source_node_id": "node-d55e4d688bfb901d",
+        "target_node_id": "node-a45fdd4298370948"
+      },
+      {
+        "attributes": {},
+        "edge_type": "requires",
+        "id": "edge-6aaf491df0fdb4a0",
+        "propagates_change": true,
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "source_node_id": "node-d55e4d688bfb901d",
+        "target_node_id": "node-fb4d905c3f6e5dc6"
+      },
+      {
+        "attributes": {},
+        "edge_type": "requires",
+        "id": "edge-5316b60977c158c3",
+        "propagates_change": true,
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "source_node_id": "node-d55e4d688bfb901d",
+        "target_node_id": "node-baddd3a9b2fa2601"
+      },
+      {
+        "attributes": {},
+        "edge_type": "requires",
+        "id": "edge-384ea98d03d11116",
+        "propagates_change": true,
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "source_node_id": "node-e47961566fe3a432",
+        "target_node_id": "node-72f1eada8d6d2f90"
+      },
+      {
+        "attributes": {},
+        "edge_type": "verified_by",
+        "id": "edge-7ab39f57e034e98a",
+        "propagates_change": true,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "source_node_id": "node-c978ce0d1602d323",
+        "target_node_id": "node-72f1eada8d6d2f90"
+      }
+    ],
+    "graph_id": "graph-c2c122f7dbc14c53",
+    "invalidations": [],
+    "nodes": [
+      {
+        "attributes": {},
+        "dependency_ids": [],
+        "description": "",
+        "id": "node-e47961566fe3a432",
+        "invalidated_by": [],
+        "name": "Rectangular Block Project",
+        "node_type": "project",
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "record_references": [],
+        "release_state": "draft",
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "stale": false,
+        "state": "pending"
+      },
+      {
+        "attributes": {},
+        "dependency_ids": [],
+        "description": "",
+        "id": "node-d55e4d688bfb901d",
+        "invalidated_by": [],
+        "name": "Rectangular Block",
+        "node_type": "part",
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "record_references": [],
+        "release_state": "draft",
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "stale": false,
+        "state": "pending"
+      },
+      {
+        "attributes": {},
+        "dependency_ids": [],
+        "description": "",
+        "id": "node-8ea6dc050be9d2ae",
+        "invalidated_by": [],
+        "name": "Extracted quantity 1",
+        "node_type": "parameter",
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "record_references": [
+          "parameter-c8e522a2a560bb94"
+        ],
+        "release_state": "draft",
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "stale": false,
+        "state": "pending"
+      },
+      {
+        "attributes": {},
+        "dependency_ids": [],
+        "description": "",
+        "id": "node-1554fc7d558cb1dd",
+        "invalidated_by": [],
+        "name": "Overall X Mm",
+        "node_type": "parameter",
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "record_references": [
+          "parameter-6986ef46c63bd561"
+        ],
+        "release_state": "draft",
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "stale": false,
+        "state": "pending"
+      },
+      {
+        "attributes": {},
+        "dependency_ids": [],
+        "description": "",
+        "id": "node-4f0f60e6b763b0b3",
+        "invalidated_by": [],
+        "name": "Overall Y Mm",
+        "node_type": "parameter",
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "record_references": [
+          "parameter-fb49a0558e8e05e0"
+        ],
+        "release_state": "draft",
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "stale": false,
+        "state": "pending"
+      },
+      {
+        "attributes": {},
+        "dependency_ids": [],
+        "description": "",
+        "id": "node-5dfd301166462356",
+        "invalidated_by": [],
+        "name": "Overall Z Mm",
+        "node_type": "parameter",
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "record_references": [
+          "parameter-c8ef0481284bb1a1"
+        ],
+        "release_state": "draft",
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "stale": false,
+        "state": "pending"
+      },
+      {
+        "attributes": {},
+        "dependency_ids": [],
+        "description": "",
+        "id": "node-c978ce0d1602d323",
+        "invalidated_by": [],
+        "name": "Provide The part shall be a milled rectangular block made of 6061-T6 aluminium with overall dimensions 180 x 25 x 15 mm.",
+        "node_type": "requirement",
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "record_references": [
+          "requirement-1b10a1f23f1442bc"
+        ],
+        "release_state": "draft",
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "stale": false,
+        "state": "pending"
+      },
+      {
+        "attributes": {},
+        "dependency_ids": [],
+        "description": "",
+        "id": "node-609307c78948d094",
+        "invalidated_by": [],
+        "name": "research",
+        "node_type": "task",
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "record_references": [
+          "task-da55ac569aa4c101"
+        ],
+        "release_state": "draft",
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "stale": false,
+        "state": "pending"
+      },
+      {
+        "attributes": {},
+        "dependency_ids": [
+          "node-609307c78948d094"
+        ],
+        "description": "",
+        "id": "node-a45fdd4298370948",
+        "invalidated_by": [],
+        "name": "calculation",
+        "node_type": "task",
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "record_references": [
+          "task-ffaf393d5fdef5f2"
+        ],
+        "release_state": "draft",
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "stale": false,
+        "state": "pending"
+      },
+      {
+        "attributes": {},
+        "dependency_ids": [
+          "node-a45fdd4298370948"
+        ],
+        "description": "",
+        "id": "node-fb4d905c3f6e5dc6",
+        "invalidated_by": [],
+        "name": "geometry_generation",
+        "node_type": "task",
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "record_references": [
+          "task-1504e0bab0575745"
+        ],
+        "release_state": "draft",
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "stale": false,
+        "state": "pending"
+      },
+      {
+        "attributes": {},
+        "dependency_ids": [
+          "node-fb4d905c3f6e5dc6"
+        ],
+        "description": "",
+        "id": "node-baddd3a9b2fa2601",
+        "invalidated_by": [],
+        "name": "geometry_inspection",
+        "node_type": "task",
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "record_references": [
+          "task-07cf19a9ce313714"
+        ],
+        "release_state": "draft",
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "stale": false,
+        "state": "pending"
+      },
+      {
+        "attributes": {},
+        "dependency_ids": [
+          "node-baddd3a9b2fa2601"
+        ],
+        "description": "",
+        "id": "node-72f1eada8d6d2f90",
+        "invalidated_by": [],
+        "name": "requirement_verification",
+        "node_type": "task",
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "record_references": [
+          "task-71d2de9dbbb3ec96"
+        ],
+        "release_state": "draft",
+        "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "stale": false,
+        "state": "pending"
+      }
+    ],
+    "parent_revision_id": null,
+    "project_id": "project-126d55155abf4efa",
+    "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+    "schema_version": "1.0.0",
+    "workflow": []
+  },
+  "id": "ups-c2c122f7dbc14c53",
+  "revision_history": [
+    {
+      "actor": "lattice-universal-planner",
+      "branch_id": "main",
+      "created_at": "2026-08-03T14:35:05.606753Z",
+      "hash_scope": "universal-project-state-core-snapshot-v1",
+      "parent_revision_id": null,
+      "reason": "initial materialization",
+      "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+      "snapshot": {
+        "contract_id": "lattice.universal-mechanical-engineering-project",
+        "contract_version": "1.1.0",
+        "engineering_program": {
+          "analysis_graph": {
+            "claim_ids": [],
+            "dependency_link_ids": [
+              "dependency-link-5614c4abfd1ea148",
+              "dependency-link-6219c9e7f7845b63",
+              "dependency-link-5af73d3311837908",
+              "dependency-link-a0308155adc4b5e4",
+              "dependency-link-fdde410fe49af78d",
+              "dependency-link-87420a5efd81db58",
+              "dependency-link-7f5bfc3632df6fcf",
+              "dependency-link-00391dae889cc923",
+              "dependency-link-8f89cab0e5a1544b"
+            ],
+            "id": "analysis-graph-c2c122f7dbc14c53",
+            "task_ids": [
+              "task-da55ac569aa4c101",
+              "task-ffaf393d5fdef5f2",
+              "task-1504e0bab0575745",
+              "task-07cf19a9ce313714",
+              "task-71d2de9dbbb3ec96"
+            ],
+            "task_node_ids": [
+              "node-609307c78948d094",
+              "node-a45fdd4298370948",
+              "node-fb4d905c3f6e5dc6",
+              "node-baddd3a9b2fa2601",
+              "node-72f1eada8d6d2f90"
+            ]
+          },
+          "authority_records": [],
+          "budgets": [],
+          "capability_registry": {
+            "captured_at": "2026-08-03T14:35:05.606753Z",
+            "id": "capability-registry-c2c122f7dbc14c53",
+            "records": [
+              {
+                "acquisition": {
+                  "acquired_at": "2026-08-03T14:35:05.606753Z",
+                  "approval_required": false,
+                  "license_or_terms": "repository distribution terms",
+                  "mode": "built_in",
+                  "source": "lattice-design-planner"
+                },
+                "applicability": {
+                  "exclusions": [
+                    "Does not execute analyses, tests, approvals, or release authority."
+                  ],
+                  "inputs": [
+                    "UniversalDesignSpec",
+                    "DesignGraph"
+                  ],
+                  "methods": [
+                    "deterministic canonical materialization"
+                  ],
+                  "outputs": [
+                    "EngineeringProgram"
+                  ],
+                  "stages": [
+                    "planning"
+                  ]
+                },
+                "availability": "available",
+                "capability_key": "engineering_program.materialize",
+                "id": "capability-ff13a7c412ea32bc",
+                "limits": [
+                  "Materializes declared records only; it does not create engineering truth."
+                ],
+                "provenance": {
+                  "captured_at": "2026-08-03T14:35:05.606753Z",
+                  "content_hash": "33ffb98a906b964824145096abb0b5806eac2231de19d1b018f87c3fe80c3b7a",
+                  "provider": "lattice-design-planner",
+                  "source_identity": "design_planner.engineering_program.build_engineering_program"
+                },
+                "security": {
+                  "containment": "no generated code execution",
+                  "data_classifications": [
+                    "canonical project state"
+                  ],
+                  "filesystem_access": "none",
+                  "known_risks": [
+                    "Input semantics can remain incomplete or ambiguous."
+                  ],
+                  "network_access": "none",
+                  "trust_class": "deterministic_local"
+                },
+                "tests": [
+                  {
+                    "artifact_hash": "327dd8b904245b3f85029e663013e5f14ca3ce53d3dfb2a78605a3438999685f",
+                    "executed_at": "2026-08-03T14:35:05.606753Z",
+                    "id": "capability-test-ad399986d7454db3",
+                    "result": "pass",
+                    "test_name": "canonical-input-identity"
+                  }
+                ],
+                "version": "1.0.0"
+              }
+            ],
+            "registry_version": "1.0.0",
+            "source_registry_hash": "96f4b04dab48fc13e3fc76c33280775e60109d862a990b80301f1bc26bfdea17"
+          },
+          "claim_evidence_graph": {
+            "claims": [],
+            "dependency_link_ids": [],
+            "evidence_bindings": [],
+            "id": "claim-evidence-graph-c2c122f7dbc14c53"
+          },
+          "competency_graph": {
+            "assessments": [],
+            "dependency_link_ids": [],
+            "id": "competency-graph-c2c122f7dbc14c53",
+            "requirements": [
+              {
+                "competency_id": "competency-technical-research",
+                "gap": 2,
+                "id": "competency-requirement-3c8e3a232b96cfdc",
+                "matched_signals": [
+                  "stage:research",
+                  "method:source review",
+                  "method:standard"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Technical research and source authority.",
+                "required_level": 2,
+                "risk_drivers": [],
+                "task_id": "task-da55ac569aa4c101"
+              },
+              {
+                "competency_id": "competency-codes-specialist-authority",
+                "gap": 2,
+                "id": "competency-requirement-e852a3cd9e52157d",
+                "matched_signals": [
+                  "method:standard"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Regulatory, codes, and specialist authority.",
+                "required_level": 2,
+                "risk_drivers": [],
+                "task_id": "task-da55ac569aa4c101"
+              },
+              {
+                "competency_id": "competency-manufacturing-process",
+                "gap": 2,
+                "id": "competency-requirement-6e4d1ffc3b461616",
+                "matched_signals": [
+                  "method:machining"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Manufacturing process engineering.",
+                "required_level": 2,
+                "risk_drivers": [],
+                "task_id": "task-da55ac569aa4c101"
+              },
+              {
+                "competency_id": "competency-program-planning",
+                "gap": 2,
+                "id": "competency-requirement-0c16618af2373633",
+                "matched_signals": [
+                  "method:review"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Engineering program planning.",
+                "required_level": 2,
+                "risk_drivers": [],
+                "task_id": "task-da55ac569aa4c101"
+              },
+              {
+                "competency_id": "competency-units-uncertainty",
+                "gap": 2,
+                "id": "competency-requirement-3190311de8c52fef",
+                "matched_signals": [
+                  "stage:calculation",
+                  "method:calculation",
+                  "output:calculation"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Units, dimensions, and uncertainty.",
+                "required_level": 2,
+                "risk_drivers": [],
+                "task_id": "task-ffaf393d5fdef5f2"
+              },
+              {
+                "competency_id": "competency-parametric-cad",
+                "gap": 2,
+                "id": "competency-requirement-e63de4df2391e8e6",
+                "matched_signals": [
+                  "stage:geometry_generation",
+                  "method:parametric",
+                  "method:cad",
+                  "output:geometry"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Parametric CAD and design intent.",
+                "required_level": 2,
+                "risk_drivers": [],
+                "task_id": "task-1504e0bab0575745"
+              },
+              {
+                "competency_id": "competency-cad-automation-kernels",
+                "gap": 2,
+                "id": "competency-requirement-4214c3c7c34d2146",
+                "matched_signals": [
+                  "stage:geometry_generation",
+                  "method:executable parametric cad"
+                ],
+                "rationale": "Task stage/method/output/risk signals require CAD automation and geometry kernels.",
+                "required_level": 2,
+                "risk_drivers": [],
+                "task_id": "task-1504e0bab0575745"
+              },
+              {
+                "competency_id": "competency-assembly-cad",
+                "gap": 1,
+                "id": "competency-requirement-89e2ae807141e709",
+                "matched_signals": [
+                  "stage:geometry_generation"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Assembly CAD and interface management.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-1504e0bab0575745"
+              },
+              {
+                "competency_id": "competency-geometry-representation",
+                "gap": 1,
+                "id": "competency-requirement-acd96ffa2cc66dd1",
+                "matched_signals": [
+                  "stage:geometry_generation"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Surface, solid, and mesh geometry.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-1504e0bab0575745"
+              },
+              {
+                "competency_id": "competency-metrology-test",
+                "gap": 2,
+                "id": "competency-requirement-7907641071d1e93d",
+                "matched_signals": [
+                  "method:inspection",
+                  "method:metrology"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Metrology, inspection, and test.",
+                "required_level": 2,
+                "risk_drivers": [],
+                "task_id": "task-07cf19a9ce313714"
+              },
+              {
+                "competency_id": "competency-parametric-cad",
+                "gap": 2,
+                "id": "competency-requirement-f571134564f0a22e",
+                "matched_signals": [
+                  "output:geometry"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Parametric CAD and design intent.",
+                "required_level": 2,
+                "risk_drivers": [],
+                "task_id": "task-07cf19a9ce313714"
+              },
+              {
+                "competency_id": "competency-cad-automation-kernels",
+                "gap": 1,
+                "id": "competency-requirement-dee0f227a4cb1f12",
+                "matched_signals": [
+                  "stage:geometry_inspection"
+                ],
+                "rationale": "Task stage/method/output/risk signals require CAD automation and geometry kernels.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-07cf19a9ce313714"
+              },
+              {
+                "competency_id": "competency-geometry-representation",
+                "gap": 1,
+                "id": "competency-requirement-9274d82d9426c9e1",
+                "matched_signals": [
+                  "stage:geometry_inspection"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Surface, solid, and mesh geometry.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-07cf19a9ce313714"
+              },
+              {
+                "competency_id": "competency-requirements",
+                "gap": 2,
+                "id": "competency-requirement-6e9ee96218221040",
+                "matched_signals": [
+                  "stage:verification",
+                  "output:requirement"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Requirements engineering.",
+                "required_level": 2,
+                "risk_drivers": [],
+                "task_id": "task-71d2de9dbbb3ec96"
+              },
+              {
+                "competency_id": "competency-verification-claims",
+                "gap": 2,
+                "id": "competency-requirement-bab581bd6f15216a",
+                "matched_signals": [
+                  "stage:verification",
+                  "method:criterion-to-evidence"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Verification, validation, and claim evidence.",
+                "required_level": 2,
+                "risk_drivers": [],
+                "task_id": "task-71d2de9dbbb3ec96"
+              },
+              {
+                "competency_id": "competency-codes-specialist-authority",
+                "gap": 1,
+                "id": "competency-requirement-9e5a5c25437674c3",
+                "matched_signals": [
+                  "stage:verification"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Regulatory, codes, and specialist authority.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-71d2de9dbbb3ec96"
+              },
+              {
+                "competency_id": "competency-dimensional-engineering",
+                "gap": 1,
+                "id": "competency-requirement-4da1d6ec34810a88",
+                "matched_signals": [
+                  "stage:verification"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Dimensional engineering, GD&T, and tolerancing.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-71d2de9dbbb3ec96"
+              },
+              {
+                "competency_id": "competency-fluid-mechanics",
+                "gap": 1,
+                "id": "competency-requirement-ed5d2ab7e5937c53",
+                "matched_signals": [
+                  "stage:verification"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Fluid mechanics.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-71d2de9dbbb3ec96"
+              },
+              {
+                "competency_id": "competency-metrology-test",
+                "gap": 1,
+                "id": "competency-requirement-ad1b691c0f405480",
+                "matched_signals": [
+                  "stage:verification"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Metrology, inspection, and test.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-71d2de9dbbb3ec96"
+              },
+              {
+                "competency_id": "competency-risk-safety-reliability",
+                "gap": 1,
+                "id": "competency-requirement-d98650f62ca01e60",
+                "matched_signals": [
+                  "stage:verification"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Risk, safety, and reliability engineering.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-71d2de9dbbb3ec96"
+              },
+              {
+                "competency_id": "competency-simulation-vvuq",
+                "gap": 1,
+                "id": "competency-requirement-2b22ffa31374b36f",
+                "matched_signals": [
+                  "stage:verification"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Simulation V&V and uncertainty quantification.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-71d2de9dbbb3ec96"
+              },
+              {
+                "competency_id": "competency-thermal-sciences",
+                "gap": 1,
+                "id": "competency-requirement-83f89f5e83cdb30f",
+                "matched_signals": [
+                  "stage:verification"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Thermal sciences.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-71d2de9dbbb3ec96"
+              },
+              {
+                "competency_id": "competency-units-uncertainty",
+                "gap": 1,
+                "id": "competency-requirement-755787f5dc993e93",
+                "matched_signals": [
+                  "stage:verification"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Units, dimensions, and uncertainty.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-71d2de9dbbb3ec96"
+              },
+              {
+                "competency_id": "competency-vibration-acoustics",
+                "gap": 1,
+                "id": "competency-requirement-e8e19254b64fe7db",
+                "matched_signals": [
+                  "stage:verification"
+                ],
+                "rationale": "Task stage/method/output/risk signals require Vibration and acoustics.",
+                "required_level": 1,
+                "risk_drivers": [],
+                "task_id": "task-71d2de9dbbb3ec96"
+              }
+            ],
+            "taxonomy_id": "lattice.mechanical-engineering-competencies",
+            "taxonomy_version": "1.0.0"
+          },
+          "concept_of_operations": {
+            "actors": [
+              "intended user"
+            ],
+            "assumption_ids": [],
+            "id": "concept-of-operations-c2c122f7dbc14c53",
+            "operating_modes": [
+              "nominal"
+            ],
+            "scenarios": [
+              "rectangular block; material: 6061-T6 aluminium; milled; overall 180 x 25 x 15 mm."
+            ],
+            "success_outcomes": [
+              "Execution plan for a milled 6061-T6 aluminium rectangular block."
+            ],
+            "summary": "Execution plan for a milled 6061-T6 aluminium rectangular block."
+          },
+          "configurations": [
+            {
+              "baseline": "initial",
+              "fingerprint": "23b5406a8c2150667a99207cac5d08a8ffd5cc278eb153b2c8c52c2826f9f577",
+              "id": "configuration-f0b604f90c7c5f60",
+              "name": "Initial engineering baseline",
+              "node_ids": [
+                "node-e47961566fe3a432",
+                "node-d55e4d688bfb901d"
+              ],
+              "parameter_ids": [
+                "parameter-c8e522a2a560bb94",
+                "parameter-6986ef46c63bd561",
+                "parameter-fb49a0558e8e05e0",
+                "parameter-c8ef0481284bb1a1"
+              ],
+              "parent_configuration_id": null,
+              "status": "draft"
+            }
+          ],
+          "contract_id": "lattice.engineering-program",
+          "contract_version": "1.0.0",
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "decisions": [],
+          "dependency_links": [
+            {
+              "applicability": [],
+              "id": "dependency-link-5614c4abfd1ea148",
+              "propagates_staleness": true,
+              "rationale": "Work package operates on an existing DesignGraph node.",
+              "relationship": "defines_work",
+              "source_id": "node-e47961566fe3a432",
+              "target_id": "work-package-4c0f1d868b8862b3"
+            },
+            {
+              "applicability": [],
+              "id": "dependency-link-6219c9e7f7845b63",
+              "propagates_staleness": true,
+              "rationale": "Existing task dependency ordering.",
+              "relationship": "precedes",
+              "source_id": "work-package-4c0f1d868b8862b3",
+              "target_id": "work-package-7f51f5afcffca5d6"
+            },
+            {
+              "applicability": [],
+              "id": "dependency-link-5af73d3311837908",
+              "propagates_staleness": true,
+              "rationale": "Work package operates on an existing DesignGraph node.",
+              "relationship": "defines_work",
+              "source_id": "node-d55e4d688bfb901d",
+              "target_id": "work-package-7f51f5afcffca5d6"
+            },
+            {
+              "applicability": [],
+              "id": "dependency-link-a0308155adc4b5e4",
+              "propagates_staleness": true,
+              "rationale": "Existing task dependency ordering.",
+              "relationship": "precedes",
+              "source_id": "work-package-7f51f5afcffca5d6",
+              "target_id": "work-package-39793ee60c80d45a"
+            },
+            {
+              "applicability": [],
+              "id": "dependency-link-fdde410fe49af78d",
+              "propagates_staleness": true,
+              "rationale": "Work package operates on an existing DesignGraph node.",
+              "relationship": "defines_work",
+              "source_id": "node-d55e4d688bfb901d",
+              "target_id": "work-package-39793ee60c80d45a"
+            },
+            {
+              "applicability": [],
+              "id": "dependency-link-87420a5efd81db58",
+              "propagates_staleness": true,
+              "rationale": "Existing task dependency ordering.",
+              "relationship": "precedes",
+              "source_id": "work-package-39793ee60c80d45a",
+              "target_id": "work-package-ed5cf7d88e92464c"
+            },
+            {
+              "applicability": [],
+              "id": "dependency-link-7f5bfc3632df6fcf",
+              "propagates_staleness": true,
+              "rationale": "Work package operates on an existing DesignGraph node.",
+              "relationship": "defines_work",
+              "source_id": "node-d55e4d688bfb901d",
+              "target_id": "work-package-ed5cf7d88e92464c"
+            },
+            {
+              "applicability": [],
+              "id": "dependency-link-00391dae889cc923",
+              "propagates_staleness": true,
+              "rationale": "Existing task dependency ordering.",
+              "relationship": "precedes",
+              "source_id": "work-package-ed5cf7d88e92464c",
+              "target_id": "work-package-01c06d00c7394518"
+            },
+            {
+              "applicability": [],
+              "id": "dependency-link-8f89cab0e5a1544b",
+              "propagates_staleness": true,
+              "rationale": "Work package operates on an existing DesignGraph node.",
+              "relationship": "defines_work",
+              "source_id": "node-e47961566fe3a432",
+              "target_id": "work-package-01c06d00c7394518"
+            },
+            {
+              "applicability": [],
+              "id": "dependency-link-e4275880b292b04c",
+              "propagates_staleness": true,
+              "rationale": "Mandatory requirements gate final release.",
+              "relationship": "gates_release",
+              "source_id": "requirement-1b10a1f23f1442bc",
+              "target_id": "release-boundary-a4006262ce04c8ec"
+            },
+            {
+              "applicability": [],
+              "id": "dependency-link-6daf21a25ea03ba8",
+              "propagates_staleness": true,
+              "rationale": "Final release identifies an exact configuration baseline.",
+              "relationship": "configures_release",
+              "source_id": "configuration-f0b604f90c7c5f60",
+              "target_id": "release-boundary-a4006262ce04c8ec"
+            }
+          ],
+          "invalidations": [],
+          "lifecycle_checkpoints": [
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "need inputs are identified."
+              ],
+              "exit_criteria": [
+                "need outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-d6a9c59edc589f5f",
+              "required_evidence_ids": [],
+              "sequence": 1,
+              "stage": "need",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "stakeholder_requirements inputs are identified."
+              ],
+              "exit_criteria": [
+                "stakeholder_requirements outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-0e13fb3ad879b8d3",
+              "required_evidence_ids": [],
+              "sequence": 2,
+              "stage": "stakeholder_requirements",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "concept_of_operations inputs are identified."
+              ],
+              "exit_criteria": [
+                "concept_of_operations outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-bdd81262f05439a9",
+              "required_evidence_ids": [],
+              "sequence": 3,
+              "stage": "concept_of_operations",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "system_requirements inputs are identified."
+              ],
+              "exit_criteria": [
+                "system_requirements outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-b52123d95409118e",
+              "required_evidence_ids": [],
+              "sequence": 4,
+              "stage": "system_requirements",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "architecture_definition inputs are identified."
+              ],
+              "exit_criteria": [
+                "architecture_definition outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-8d9eac3db1f9673f",
+              "required_evidence_ids": [],
+              "sequence": 5,
+              "stage": "architecture_definition",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "concept_design inputs are identified."
+              ],
+              "exit_criteria": [
+                "concept_design outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-cd064f639df85476",
+              "required_evidence_ids": [],
+              "sequence": 6,
+              "stage": "concept_design",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "preliminary_design inputs are identified."
+              ],
+              "exit_criteria": [
+                "preliminary_design outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-830c4bdc0d18db20",
+              "required_evidence_ids": [],
+              "sequence": 7,
+              "stage": "preliminary_design",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "detailed_design inputs are identified."
+              ],
+              "exit_criteria": [
+                "detailed_design outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-8a8d2c532c68ccc6",
+              "required_evidence_ids": [],
+              "sequence": 8,
+              "stage": "detailed_design",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "analysis_and_simulation inputs are identified."
+              ],
+              "exit_criteria": [
+                "analysis_and_simulation outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-02f4b6274f28fde9",
+              "required_evidence_ids": [],
+              "sequence": 9,
+              "stage": "analysis_and_simulation",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "prototype_realization inputs are identified."
+              ],
+              "exit_criteria": [
+                "prototype_realization outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-6e28ee5aabfd7b4f",
+              "required_evidence_ids": [],
+              "sequence": 10,
+              "stage": "prototype_realization",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "verification inputs are identified."
+              ],
+              "exit_criteria": [
+                "verification outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-c64e7bca4c315c49",
+              "required_evidence_ids": [],
+              "sequence": 11,
+              "stage": "verification",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "validation inputs are identified."
+              ],
+              "exit_criteria": [
+                "validation outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-6179e6e0f0e60960",
+              "required_evidence_ids": [],
+              "sequence": 12,
+              "stage": "validation",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "production_release inputs are identified."
+              ],
+              "exit_criteria": [
+                "production_release outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-dac50960bd0b95b5",
+              "required_evidence_ids": [],
+              "sequence": 13,
+              "stage": "production_release",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "operation_and_sustainment inputs are identified."
+              ],
+              "exit_criteria": [
+                "operation_and_sustainment outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-02e5736380b1bb8a",
+              "required_evidence_ids": [],
+              "sequence": 14,
+              "stage": "operation_and_sustainment",
+              "status": "pending"
+            },
+            {
+              "authority_record_ids": [],
+              "entry_criteria": [
+                "retirement_and_disposal inputs are identified."
+              ],
+              "exit_criteria": [
+                "retirement_and_disposal outputs and evidence are reviewed."
+              ],
+              "id": "lifecycle-checkpoint-d3fa409a810726da",
+              "required_evidence_ids": [],
+              "sequence": 15,
+              "stage": "retirement_and_disposal",
+              "status": "pending"
+            }
+          ],
+          "need": {
+            "constraints": [],
+            "desired_outcomes": [
+              "Execution plan for a milled 6061-T6 aluminium rectangular block."
+            ],
+            "id": "need-c2c122f7dbc14c53",
+            "problem_or_opportunity": "rectangular block; material: 6061-T6 aluminium; milled; overall 180 x 25 x 15 mm.",
+            "source_requirement_ids": [
+              "requirement-1b10a1f23f1442bc"
+            ]
+          },
+          "notebook": {
+            "entries": [
+              {
+                "author": "lattice-universal-planner",
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "dependency_ids": [],
+                "entry_type": "program_materialization",
+                "evidence_ids": [],
+                "id": "notebook-entry-dd7e08a2d5b34680",
+                "limitations": [
+                  "Lifecycle execution, evidence, and release authority remain pending."
+                ],
+                "record_references": [
+                  "requirement-1b10a1f23f1442bc",
+                  "task-da55ac569aa4c101",
+                  "task-ffaf393d5fdef5f2",
+                  "task-1504e0bab0575745",
+                  "task-07cf19a9ce313714",
+                  "task-71d2de9dbbb3ec96"
+                ],
+                "sequence": 1,
+                "text": "Created the canonical engineering program from the UniversalDesignSpec and DesignGraph ID views."
+              }
+            ],
+            "id": "engineering-notebook-c2c122f7dbc14c53"
+          },
+          "operating_environments": [
+            {
+              "applicable_standard_ids": [],
+              "conditions": [],
+              "description": "Environment details are pending stakeholder clarification.",
+              "hazards": [],
+              "id": "operating-environment-dbb571fefc30b12d",
+              "name": "Nominal declared environment",
+              "source_references": [
+                "2026-08-03T14:35:05.606753Z"
+              ]
+            }
+          ],
+          "parent_revision_id": null,
+          "product_definition_graph": {
+            "artifact_ids": [],
+            "configuration_ids": [
+              "configuration-f0b604f90c7c5f60"
+            ],
+            "dependency_link_ids": [
+              "dependency-link-5614c4abfd1ea148",
+              "dependency-link-5af73d3311837908",
+              "dependency-link-fdde410fe49af78d",
+              "dependency-link-7f5bfc3632df6fcf",
+              "dependency-link-8f89cab0e5a1544b"
+            ],
+            "edge_ids": [
+              "edge-7f2a4e4da4f49cbd",
+              "edge-2bd63b1fc342112d",
+              "edge-742763224758bd4d",
+              "edge-82fcac811c8fc102",
+              "edge-51fbeee37ba680c7"
+            ],
+            "id": "product-definition-graph-c2c122f7dbc14c53",
+            "interface_ids": [],
+            "node_ids": [
+              "node-e47961566fe3a432",
+              "node-d55e4d688bfb901d",
+              "node-8ea6dc050be9d2ae",
+              "node-1554fc7d558cb1dd",
+              "node-4f0f60e6b763b0b3",
+              "node-5dfd301166462356"
+            ],
+            "parameter_ids": [
+              "parameter-c8e522a2a560bb94",
+              "parameter-6986ef46c63bd561",
+              "parameter-fb49a0558e8e05e0",
+              "parameter-c8ef0481284bb1a1"
+            ]
+          },
+          "program_id": "engineering-program-c2c122f7dbc14c53",
+          "project_id": "project-126d55155abf4efa",
+          "release_boundaries": [
+            {
+              "authority_record_ids": [],
+              "claim_ids": [],
+              "configuration_ids": [
+                "configuration-f0b604f90c7c5f60"
+              ],
+              "id": "release-boundary-a4006262ce04c8ec",
+              "kind": "final_release",
+              "limitations": [],
+              "mandatory_requirement_ids": [
+                "requirement-1b10a1f23f1442bc"
+              ],
+              "status": "draft"
+            }
+          ],
+          "requirement_graph": {
+            "dependency_link_ids": [
+              "dependency-link-e4275880b292b04c"
+            ],
+            "id": "requirement-graph-c2c122f7dbc14c53",
+            "requirement_ids": [
+              "requirement-1b10a1f23f1442bc"
+            ],
+            "requirement_node_ids": [
+              "node-c978ce0d1602d323"
+            ]
+          },
+          "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+          "risks": [],
+          "schema_version": "1.0.0",
+          "stakeholders": [
+            {
+              "authority_scopes": [
+                "requirements"
+              ],
+              "id": "stakeholder-d3ba1c5a88d92e30",
+              "name": "Requesting owner",
+              "needs": [
+                "rectangular block; material: 6061-T6 aluminium; milled; overall 180 x 25 x 15 mm."
+              ],
+              "role": "problem owner and acceptance stakeholder",
+              "source_references": [
+                "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+              ]
+            }
+          ],
+          "stale_record_ids": [],
+          "system_boundary": {
+            "boundary_assumptions": [],
+            "description": "Boundary is the product-definition nodes in the canonical DesignGraph.",
+            "id": "system-boundary-c2c122f7dbc14c53",
+            "inside_node_ids": [
+              "node-e47961566fe3a432",
+              "node-d55e4d688bfb901d"
+            ],
+            "interface_ids": [],
+            "outside_entities": []
+          },
+          "updated_at": "2026-08-03T14:35:05.606753Z",
+          "work_packages": [
+            {
+              "dependency_work_package_ids": [],
+              "id": "work-package-4c0f1d868b8862b3",
+              "required_competency_ids": [
+                "competency-technical-research",
+                "competency-codes-specialist-authority",
+                "competency-manufacturing-process",
+                "competency-program-planning"
+              ],
+              "risk_ids": [],
+              "stage": "research",
+              "status": "pending",
+              "task_ids": [
+                "task-da55ac569aa4c101"
+              ],
+              "title": "research: research"
+            },
+            {
+              "dependency_work_package_ids": [
+                "work-package-4c0f1d868b8862b3"
+              ],
+              "id": "work-package-7f51f5afcffca5d6",
+              "required_competency_ids": [
+                "competency-units-uncertainty"
+              ],
+              "risk_ids": [],
+              "stage": "calculation",
+              "status": "pending",
+              "task_ids": [
+                "task-ffaf393d5fdef5f2"
+              ],
+              "title": "calculation: calculation"
+            },
+            {
+              "dependency_work_package_ids": [
+                "work-package-7f51f5afcffca5d6"
+              ],
+              "id": "work-package-39793ee60c80d45a",
+              "required_competency_ids": [
+                "competency-parametric-cad",
+                "competency-cad-automation-kernels",
+                "competency-assembly-cad",
+                "competency-geometry-representation"
+              ],
+              "risk_ids": [],
+              "stage": "geometry_generation",
+              "status": "pending",
+              "task_ids": [
+                "task-1504e0bab0575745"
+              ],
+              "title": "geometry_generation: geometry_generation"
+            },
+            {
+              "dependency_work_package_ids": [
+                "work-package-39793ee60c80d45a"
+              ],
+              "id": "work-package-ed5cf7d88e92464c",
+              "required_competency_ids": [
+                "competency-metrology-test",
+                "competency-parametric-cad",
+                "competency-cad-automation-kernels",
+                "competency-geometry-representation"
+              ],
+              "risk_ids": [],
+              "stage": "geometry_inspection",
+              "status": "pending",
+              "task_ids": [
+                "task-07cf19a9ce313714"
+              ],
+              "title": "geometry_inspection: geometry_inspection"
+            },
+            {
+              "dependency_work_package_ids": [
+                "work-package-ed5cf7d88e92464c"
+              ],
+              "id": "work-package-01c06d00c7394518",
+              "required_competency_ids": [
+                "competency-requirements",
+                "competency-verification-claims",
+                "competency-codes-specialist-authority",
+                "competency-dimensional-engineering",
+                "competency-fluid-mechanics",
+                "competency-metrology-test",
+                "competency-risk-safety-reliability",
+                "competency-simulation-vvuq",
+                "competency-thermal-sciences",
+                "competency-units-uncertainty",
+                "competency-vibration-acoustics"
+              ],
+              "risk_ids": [],
+              "stage": "requirement_verification",
+              "status": "pending",
+              "task_ids": [
+                "task-71d2de9dbbb3ec96"
+              ],
+              "title": "requirement_verification: requirement_verification"
+            }
+          ]
+        },
+        "graph": {
+          "branch_id": "main",
+          "edges": [
+            {
+              "attributes": {},
+              "edge_type": "contains",
+              "id": "edge-7f2a4e4da4f49cbd",
+              "propagates_change": true,
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "source_node_id": "node-e47961566fe3a432",
+              "target_node_id": "node-d55e4d688bfb901d"
+            },
+            {
+              "attributes": {},
+              "edge_type": "controls",
+              "id": "edge-2bd63b1fc342112d",
+              "propagates_change": true,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "source_node_id": "node-8ea6dc050be9d2ae",
+              "target_node_id": "node-e47961566fe3a432"
+            },
+            {
+              "attributes": {},
+              "edge_type": "controls",
+              "id": "edge-742763224758bd4d",
+              "propagates_change": true,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "source_node_id": "node-1554fc7d558cb1dd",
+              "target_node_id": "node-e47961566fe3a432"
+            },
+            {
+              "attributes": {},
+              "edge_type": "controls",
+              "id": "edge-82fcac811c8fc102",
+              "propagates_change": true,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "source_node_id": "node-4f0f60e6b763b0b3",
+              "target_node_id": "node-e47961566fe3a432"
+            },
+            {
+              "attributes": {},
+              "edge_type": "controls",
+              "id": "edge-51fbeee37ba680c7",
+              "propagates_change": true,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "source_node_id": "node-5dfd301166462356",
+              "target_node_id": "node-e47961566fe3a432"
+            },
+            {
+              "attributes": {},
+              "edge_type": "implements",
+              "id": "edge-019c98282c6b6552",
+              "propagates_change": true,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "source_node_id": "node-c978ce0d1602d323",
+              "target_node_id": "node-e47961566fe3a432"
+            },
+            {
+              "attributes": {},
+              "edge_type": "requires",
+              "id": "edge-a110b03fc5e70cfb",
+              "propagates_change": true,
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "source_node_id": "node-e47961566fe3a432",
+              "target_node_id": "node-609307c78948d094"
+            },
+            {
+              "attributes": {},
+              "edge_type": "requires",
+              "id": "edge-d9311935ca6d199c",
+              "propagates_change": true,
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "source_node_id": "node-d55e4d688bfb901d",
+              "target_node_id": "node-a45fdd4298370948"
+            },
+            {
+              "attributes": {},
+              "edge_type": "requires",
+              "id": "edge-6aaf491df0fdb4a0",
+              "propagates_change": true,
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "source_node_id": "node-d55e4d688bfb901d",
+              "target_node_id": "node-fb4d905c3f6e5dc6"
+            },
+            {
+              "attributes": {},
+              "edge_type": "requires",
+              "id": "edge-5316b60977c158c3",
+              "propagates_change": true,
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "source_node_id": "node-d55e4d688bfb901d",
+              "target_node_id": "node-baddd3a9b2fa2601"
+            },
+            {
+              "attributes": {},
+              "edge_type": "requires",
+              "id": "edge-384ea98d03d11116",
+              "propagates_change": true,
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "source_node_id": "node-e47961566fe3a432",
+              "target_node_id": "node-72f1eada8d6d2f90"
+            },
+            {
+              "attributes": {},
+              "edge_type": "verified_by",
+              "id": "edge-7ab39f57e034e98a",
+              "propagates_change": true,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "source_node_id": "node-c978ce0d1602d323",
+              "target_node_id": "node-72f1eada8d6d2f90"
+            }
+          ],
+          "graph_id": "graph-c2c122f7dbc14c53",
+          "invalidations": [],
+          "nodes": [
+            {
+              "attributes": {},
+              "dependency_ids": [],
+              "description": "",
+              "id": "node-e47961566fe3a432",
+              "invalidated_by": [],
+              "name": "Rectangular Block Project",
+              "node_type": "project",
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "record_references": [],
+              "release_state": "draft",
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "stale": false,
+              "state": "pending"
+            },
+            {
+              "attributes": {},
+              "dependency_ids": [],
+              "description": "",
+              "id": "node-d55e4d688bfb901d",
+              "invalidated_by": [],
+              "name": "Rectangular Block",
+              "node_type": "part",
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "record_references": [],
+              "release_state": "draft",
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "stale": false,
+              "state": "pending"
+            },
+            {
+              "attributes": {},
+              "dependency_ids": [],
+              "description": "",
+              "id": "node-8ea6dc050be9d2ae",
+              "invalidated_by": [],
+              "name": "Extracted quantity 1",
+              "node_type": "parameter",
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "record_references": [
+                "parameter-c8e522a2a560bb94"
+              ],
+              "release_state": "draft",
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "stale": false,
+              "state": "pending"
+            },
+            {
+              "attributes": {},
+              "dependency_ids": [],
+              "description": "",
+              "id": "node-1554fc7d558cb1dd",
+              "invalidated_by": [],
+              "name": "Overall X Mm",
+              "node_type": "parameter",
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "record_references": [
+                "parameter-6986ef46c63bd561"
+              ],
+              "release_state": "draft",
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "stale": false,
+              "state": "pending"
+            },
+            {
+              "attributes": {},
+              "dependency_ids": [],
+              "description": "",
+              "id": "node-4f0f60e6b763b0b3",
+              "invalidated_by": [],
+              "name": "Overall Y Mm",
+              "node_type": "parameter",
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "record_references": [
+                "parameter-fb49a0558e8e05e0"
+              ],
+              "release_state": "draft",
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "stale": false,
+              "state": "pending"
+            },
+            {
+              "attributes": {},
+              "dependency_ids": [],
+              "description": "",
+              "id": "node-5dfd301166462356",
+              "invalidated_by": [],
+              "name": "Overall Z Mm",
+              "node_type": "parameter",
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "record_references": [
+                "parameter-c8ef0481284bb1a1"
+              ],
+              "release_state": "draft",
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "stale": false,
+              "state": "pending"
+            },
+            {
+              "attributes": {},
+              "dependency_ids": [],
+              "description": "",
+              "id": "node-c978ce0d1602d323",
+              "invalidated_by": [],
+              "name": "Provide The part shall be a milled rectangular block made of 6061-T6 aluminium with overall dimensions 180 x 25 x 15 mm.",
+              "node_type": "requirement",
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "record_references": [
+                "requirement-1b10a1f23f1442bc"
+              ],
+              "release_state": "draft",
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "stale": false,
+              "state": "pending"
+            },
+            {
+              "attributes": {},
+              "dependency_ids": [],
+              "description": "",
+              "id": "node-609307c78948d094",
+              "invalidated_by": [],
+              "name": "research",
+              "node_type": "task",
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "record_references": [
+                "task-da55ac569aa4c101"
+              ],
+              "release_state": "draft",
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "stale": false,
+              "state": "pending"
+            },
+            {
+              "attributes": {},
+              "dependency_ids": [
+                "node-609307c78948d094"
+              ],
+              "description": "",
+              "id": "node-a45fdd4298370948",
+              "invalidated_by": [],
+              "name": "calculation",
+              "node_type": "task",
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "record_references": [
+                "task-ffaf393d5fdef5f2"
+              ],
+              "release_state": "draft",
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "stale": false,
+              "state": "pending"
+            },
+            {
+              "attributes": {},
+              "dependency_ids": [
+                "node-a45fdd4298370948"
+              ],
+              "description": "",
+              "id": "node-fb4d905c3f6e5dc6",
+              "invalidated_by": [],
+              "name": "geometry_generation",
+              "node_type": "task",
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "record_references": [
+                "task-1504e0bab0575745"
+              ],
+              "release_state": "draft",
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "stale": false,
+              "state": "pending"
+            },
+            {
+              "attributes": {},
+              "dependency_ids": [
+                "node-fb4d905c3f6e5dc6"
+              ],
+              "description": "",
+              "id": "node-baddd3a9b2fa2601",
+              "invalidated_by": [],
+              "name": "geometry_inspection",
+              "node_type": "task",
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "record_references": [
+                "task-07cf19a9ce313714"
+              ],
+              "release_state": "draft",
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "stale": false,
+              "state": "pending"
+            },
+            {
+              "attributes": {},
+              "dependency_ids": [
+                "node-baddd3a9b2fa2601"
+              ],
+              "description": "",
+              "id": "node-72f1eada8d6d2f90",
+              "invalidated_by": [],
+              "name": "requirement_verification",
+              "node_type": "task",
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "record_references": [
+                "task-71d2de9dbbb3ec96"
+              ],
+              "release_state": "draft",
+              "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "stale": false,
+              "state": "pending"
+            }
+          ],
+          "parent_revision_id": null,
+          "project_id": "project-126d55155abf4efa",
+          "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+          "schema_version": "1.0.0",
+          "workflow": []
+        },
+        "hash_scope": "universal-project-state-core-snapshot-v1",
+        "id": "ups-c2c122f7dbc14c53",
+        "spec": {
+          "alternatives": [],
+          "artifacts": [],
+          "assumptions": [],
+          "branch_id": "main",
+          "conflicts": [],
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "creating_actor": "lattice-universal-planner",
+          "decisions": [],
+          "design_id": "design-c2c122f7dbc14c53",
+          "desired_fidelity": "concept",
+          "downstream_integrations": [],
+          "environments": [],
+          "evidence": [],
+          "explicit_exclusions": [],
+          "failure_modes": [],
+          "frames": [],
+          "graph_hash": "2ca8b9dc4a5761fe925eb195134aa4471cc756966b557728118facf70fbd7c4d",
+          "image_observations": [],
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "intended_users": [],
+          "interfaces": [],
+          "joints": [],
+          "legacy_metadata": {},
+          "load_cases": [],
+          "materials_and_processes": [
+            {
+              "coating": null,
+              "condition_or_temper": null,
+              "constraints": {},
+              "cost_assumptions": [],
+              "exact_grade": null,
+              "finish": null,
+              "heat_treatment": null,
+              "id": "material-process-0",
+              "inspection_process": null,
+              "lead_time_assumptions": [],
+              "manufacturing_process": "milled",
+              "material_basis": "assumed",
+              "material_family": "6061-T6 aluminium",
+              "production_volume": null,
+              "property_source_ids": [],
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "repair_recycling_constraints": [],
+              "scope_node_ids": [],
+              "secondary_processes": [],
+              "starting_dimensions": [],
+              "stock_form": null,
+              "surface_treatment": null
+            }
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "normalized_engineering_intent": "Execution plan for a milled 6061-T6 aluminium rectangular block.",
+          "operating_context": [],
+          "original_user_request": "rectangular block; material: 6061-T6 aluminium; milled; overall 180 x 25 x 15 mm.",
+          "parameters": [
+            {
+              "approximate": false,
+              "assumption_reference": null,
+              "canonical_units": "m",
+              "canonical_value": 0.015,
+              "confidence": null,
+              "dependency_parameter_ids": [],
+              "description": "",
+              "editable": true,
+              "formula": null,
+              "id": "parameter-c8e522a2a560bb94",
+              "maximum": null,
+              "maximum_inclusive": true,
+              "minimum": null,
+              "minimum_inclusive": true,
+              "name": "Extracted quantity 1",
+              "nominal": 0.015,
+              "original_units": "mm",
+              "original_value_text": "15 mm",
+              "physical_dimension": "length^1",
+              "precision_digits": null,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_state": "current",
+              "significant_figures": null,
+              "source_classification": "user_requirement",
+              "source_reference": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "symbol": "quantity_1",
+              "tolerance": null
+            },
+            {
+              "approximate": false,
+              "assumption_reference": null,
+              "canonical_units": "m",
+              "canonical_value": 0.18,
+              "confidence": null,
+              "dependency_parameter_ids": [],
+              "description": "",
+              "editable": true,
+              "formula": null,
+              "id": "parameter-6986ef46c63bd561",
+              "maximum": null,
+              "maximum_inclusive": true,
+              "minimum": null,
+              "minimum_inclusive": true,
+              "name": "Overall X Mm",
+              "nominal": 0.18,
+              "original_units": "mm",
+              "original_value_text": "180 mm",
+              "physical_dimension": "length^1",
+              "precision_digits": null,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_state": "current",
+              "significant_figures": null,
+              "source_classification": "user_requirement",
+              "source_reference": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "symbol": "overall_x_mm",
+              "tolerance": null
+            },
+            {
+              "approximate": false,
+              "assumption_reference": null,
+              "canonical_units": "m",
+              "canonical_value": 0.025,
+              "confidence": null,
+              "dependency_parameter_ids": [],
+              "description": "",
+              "editable": true,
+              "formula": null,
+              "id": "parameter-fb49a0558e8e05e0",
+              "maximum": null,
+              "maximum_inclusive": true,
+              "minimum": null,
+              "minimum_inclusive": true,
+              "name": "Overall Y Mm",
+              "nominal": 0.025,
+              "original_units": "mm",
+              "original_value_text": "25 mm",
+              "physical_dimension": "length^1",
+              "precision_digits": null,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_state": "current",
+              "significant_figures": null,
+              "source_classification": "user_requirement",
+              "source_reference": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "symbol": "overall_y_mm",
+              "tolerance": null
+            },
+            {
+              "approximate": false,
+              "assumption_reference": null,
+              "canonical_units": "m",
+              "canonical_value": 0.015,
+              "confidence": null,
+              "dependency_parameter_ids": [],
+              "description": "",
+              "editable": true,
+              "formula": null,
+              "id": "parameter-c8ef0481284bb1a1",
+              "maximum": null,
+              "maximum_inclusive": true,
+              "minimum": null,
+              "minimum_inclusive": true,
+              "name": "Overall Z Mm",
+              "nominal": 0.015,
+              "original_units": "mm",
+              "original_value_text": "15 mm",
+              "physical_dimension": "length^1",
+              "precision_digits": null,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "revision_state": "current",
+              "significant_figures": null,
+              "source_classification": "user_requirement",
+              "source_reference": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "symbol": "overall_z_mm",
+              "tolerance": null
+            }
+          ],
+          "parent_revision_id": null,
+          "planner_prompt_hash": "b8c595b2f6c1bc6d4be297942c4730263a9a4eaf6724850d629e9cba24d9f721",
+          "planner_prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "planner_prompt_version": "1.3.0",
+          "preferences": [],
+          "project_id": "project-126d55155abf4efa",
+          "purchased_components": [],
+          "release_state": "draft",
+          "repair_attempts": [],
+          "requested_deliverables": [
+            "executable geometry",
+            "inspection evidence",
+            "verification matrix"
+          ],
+          "requirement_allocations": [],
+          "requirements": [
+            {
+              "acceptance_threshold": {
+                "comparison": "equals",
+                "declared": "",
+                "kind": "overall_dimension",
+                "measurement": "overall_size_x",
+                "path": "bounding_box_mm.x_size",
+                "tolerance_mm": 0.05,
+                "unit": "mm",
+                "value": 180.0
+              },
+              "allocation_targets": [
+                "node-e47961566fe3a432"
+              ],
+              "classification": "functional",
+              "conflict_ids": [],
+              "declared": null,
+              "declared_kind": null,
+              "evidence_ids": [],
+              "id": "requirement-1b10a1f23f1442bc",
+              "mandatory": true,
+              "normalized_wording": "Provide The part shall be a milled rectangular block made of 6061-T6 aluminium with overall dimensions 180 x 25 x 15 mm.",
+              "original_wording": "The part shall be a milled rectangular block made of 6061-T6 aluminium with overall dimensions 180 x 25 x 15 mm.",
+              "priority": 1.0,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "quantity_references": [
+                "parameter-c8e522a2a560bb94",
+                "parameter-c8ef0481284bb1a1"
+              ],
+              "rationale_summary": null,
+              "requirement_type": "user_intent",
+              "revision_history": [],
+              "source_classification": "user_requirement",
+              "source_reference": null,
+              "status": "active",
+              "verification_method": "typed requirement measurement"
+            },
+            {
+              "acceptance_threshold": {
+                "comparison": "equals",
+                "kind": "feature_count",
+                "measurement": "hole_count",
+                "path": "hole_count",
+                "unit": "count",
+                "value": 4.0
+              },
+              "allocation_targets": [],
+              "classification": "functional",
+              "conflict_ids": [],
+              "declared": null,
+              "declared_kind": null,
+              "evidence_ids": [],
+              "id": "allocated-feature-871a7c4a7febc23c14aad59342db19c9",
+              "mandatory": true,
+              "normalized_wording": "arm hole count",
+              "original_wording": "arm hole count",
+              "priority": 1.0,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "quantity_references": [],
+              "rationale_summary": null,
+              "requirement_type": "allocated_feature",
+              "revision_history": [],
+              "source_classification": "user_requirement",
+              "source_reference": null,
+              "status": "active",
+              "verification_method": "typed requirement measurement"
+            },
+            {
+              "acceptance_threshold": {
+                "comparison": "equals",
+                "kind": "feature_dimension",
+                "measurement": "hole_diameter",
+                "path": "hole_pattern.hole_diameter_mm",
+                "unit": "mm",
+                "value": 3.0
+              },
+              "allocation_targets": [],
+              "classification": "functional",
+              "conflict_ids": [],
+              "declared": null,
+              "declared_kind": null,
+              "evidence_ids": [],
+              "id": "allocated-feature-2b5d369ea1d39a7d9588b5cc7b547ccd",
+              "mandatory": true,
+              "normalized_wording": "arm hole diameter",
+              "original_wording": "arm hole diameter",
+              "priority": 1.0,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "quantity_references": [],
+              "rationale_summary": null,
+              "requirement_type": "allocated_feature",
+              "revision_history": [],
+              "source_classification": "user_requirement",
+              "source_reference": null,
+              "status": "active",
+              "verification_method": "typed requirement measurement"
+            },
+            {
+              "acceptance_threshold": {
+                "comparison": "at_least",
+                "kind": "feature_dimension",
+                "measurement": "minimum_wall_thickness",
+                "path": "scalar_measurements.minimum_wall_thickness_mm",
+                "unit": "mm",
+                "value": 1.0
+              },
+              "allocation_targets": [],
+              "classification": "functional",
+              "conflict_ids": [],
+              "declared": null,
+              "declared_kind": null,
+              "evidence_ids": [],
+              "id": "host-constraint-a0e243f81825f27d931e41120e687d17",
+              "mandatory": true,
+              "normalized_wording": "minimum wall thickness",
+              "original_wording": "minimum wall thickness",
+              "priority": 1.0,
+              "provenance": {
+                "actor": "user",
+                "classification": "user_requirement",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": null,
+                "model_provider": null,
+                "prompt_id": null,
+                "prompt_version": null,
+                "rationale_summary": "Quantity or requirement supplied by the user.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "quantity_references": [],
+              "rationale_summary": null,
+              "requirement_type": "host_constraint",
+              "revision_history": [],
+              "source_classification": "user_requirement",
+              "source_reference": null,
+              "status": "active",
+              "verification_method": "typed requirement measurement"
+            }
+          ],
+          "research_capabilities": {},
+          "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+          "safety_policy_disposition": "ordinary_mechanical_design",
+          "schema_version": "1.1.0",
+          "scope_boundaries": [],
+          "source_facts": [],
+          "sources": [],
+          "tasks": [
+            {
+              "assumption_ids": [],
+              "attempt": 0,
+              "error": null,
+              "evidence_ids": [],
+              "expected_outputs": [
+                "research"
+              ],
+              "fidelity": "concept",
+              "graph_revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "id": "task-da55ac569aa4c101",
+              "input_hashes": [],
+              "input_node_ids": [
+                "node-e47961566fe3a432"
+              ],
+              "invalidated_by": [],
+              "limitations": [],
+              "method": "authoritative source review of 6061-T6 machining standards",
+              "output_hashes": [],
+              "output_node_ids": [],
+              "pass_fail_criteria": [],
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "result": "not_evaluated",
+              "stage": "research",
+              "status": "pending",
+              "target_node_ids": [
+                "node-e47961566fe3a432"
+              ],
+              "task_type": "research",
+              "tool_or_solver": null,
+              "tool_version": null,
+              "warnings": []
+            },
+            {
+              "assumption_ids": [],
+              "attempt": 0,
+              "error": null,
+              "evidence_ids": [],
+              "expected_outputs": [
+                "calculation"
+              ],
+              "fidelity": "concept",
+              "graph_revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "id": "task-ffaf393d5fdef5f2",
+              "input_hashes": [],
+              "input_node_ids": [
+                "node-d55e4d688bfb901d"
+              ],
+              "invalidated_by": [],
+              "limitations": [],
+              "method": "milling feeds and speeds calculation",
+              "output_hashes": [],
+              "output_node_ids": [],
+              "pass_fail_criteria": [],
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "result": "not_evaluated",
+              "stage": "calculation",
+              "status": "pending",
+              "target_node_ids": [
+                "node-d55e4d688bfb901d"
+              ],
+              "task_type": "calculation",
+              "tool_or_solver": null,
+              "tool_version": null,
+              "warnings": []
+            },
+            {
+              "assumption_ids": [],
+              "attempt": 0,
+              "cad_engine_version": null,
+              "datum_ids": [],
+              "error": null,
+              "evidence_ids": [],
+              "expected_artifact_formats": [],
+              "expected_outputs": [
+                "geometry_generation"
+              ],
+              "fidelity": "concept",
+              "frame_ids": [],
+              "geometry_source_hash": null,
+              "graph_revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "id": "task-1504e0bab0575745",
+              "input_hashes": [],
+              "input_node_ids": [
+                "node-d55e4d688bfb901d"
+              ],
+              "inspection_criterion_ids": [],
+              "interface_ids": [],
+              "invalidated_by": [],
+              "limitations": [],
+              "manufacturing_intent": null,
+              "material_process_id": null,
+              "method": "executable parametric CAD modeling",
+              "output_hashes": [],
+              "output_node_ids": [],
+              "parameter_ids": [],
+              "parent_assembly_id": null,
+              "pass_fail_criteria": [],
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "result": "not_evaluated",
+              "stage": "geometry_generation",
+              "status": "pending",
+              "target_node_ids": [
+                "node-d55e4d688bfb901d"
+              ],
+              "task_type": "geometry_generation",
+              "tool_or_solver": null,
+              "tool_version": null,
+              "warnings": []
+            },
+            {
+              "assumption_ids": [],
+              "attempt": 0,
+              "error": null,
+              "evidence_ids": [],
+              "expected_outputs": [
+                "geometry_inspection"
+              ],
+              "fidelity": "concept",
+              "graph_revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "id": "task-07cf19a9ce313714",
+              "input_hashes": [],
+              "input_node_ids": [
+                "node-d55e4d688bfb901d"
+              ],
+              "invalidated_by": [],
+              "limitations": [],
+              "method": "BREP metrology inspection",
+              "output_hashes": [],
+              "output_node_ids": [],
+              "pass_fail_criteria": [],
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "result": "not_evaluated",
+              "stage": "geometry_inspection",
+              "status": "pending",
+              "target_node_ids": [
+                "node-d55e4d688bfb901d"
+              ],
+              "task_type": "geometry_inspection",
+              "tool_or_solver": null,
+              "tool_version": null,
+              "warnings": []
+            },
+            {
+              "assumption_ids": [],
+              "attempt": 0,
+              "error": null,
+              "evidence_ids": [],
+              "expected_outputs": [
+                "requirement_verification"
+              ],
+              "fidelity": "concept",
+              "graph_revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+              "id": "task-71d2de9dbbb3ec96",
+              "input_hashes": [],
+              "input_node_ids": [
+                "node-e47961566fe3a432"
+              ],
+              "invalidated_by": [],
+              "limitations": [],
+              "method": "criterion-to-evidence evaluation",
+              "output_hashes": [],
+              "output_node_ids": [],
+              "pass_fail_criteria": [],
+              "provenance": {
+                "actor": "lattice-universal-planner",
+                "classification": "model_proposal",
+                "confidence": null,
+                "created_at": "2026-08-03T14:35:05.606753Z",
+                "input_hashes": [
+                  "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+                ],
+                "model_id": "gemini-3.6-flash",
+                "model_provider": "gemini",
+                "prompt_id": "lattice.universal-mechanical-engineering-planner",
+                "prompt_version": "1.3.0",
+                "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+                "source_ids": [],
+                "source_location": null
+              },
+              "result": "not_evaluated",
+              "stage": "requirement_verification",
+              "status": "pending",
+              "target_node_ids": [
+                "node-e47961566fe3a432"
+              ],
+              "task_type": "requirement_verification",
+              "tool_or_solver": null,
+              "tool_version": null,
+              "warnings": []
+            }
+          ],
+          "tool_contract_version": "1.2.0",
+          "unresolved_questions": [],
+          "updated_at": "2026-08-03T14:35:05.606753Z",
+          "verification_criteria": [
+            {
+              "allocated_node_ids": [
+                "node-e47961566fe3a432"
+              ],
+              "evidence_ids": [],
+              "id": "criterion-e7cc7049f1648e0a",
+              "invalidating_node_ids": [
+                "node-e47961566fe3a432"
+              ],
+              "mandatory": true,
+              "method": "evidence review",
+              "pass_fail_criteria": {
+                "rule": "explicit passing evidence required"
+              },
+              "requirement_id": "requirement-1b10a1f23f1442bc",
+              "result": "not_evaluated",
+              "verification_task_id": "task-71d2de9dbbb3ec96"
+            },
+            {
+              "allocated_node_ids": [
+                "node-e47961566fe3a432"
+              ],
+              "evidence_ids": [],
+              "id": "criterion-b31a7ed62f9c1f67d5f9da670808c6d0",
+              "invalidating_node_ids": [
+                "node-e47961566fe3a432"
+              ],
+              "mandatory": true,
+              "method": "evidence review",
+              "pass_fail_criteria": {
+                "rule": "explicit passing evidence required"
+              },
+              "requirement_id": "allocated-feature-871a7c4a7febc23c14aad59342db19c9",
+              "result": "not_evaluated",
+              "verification_task_id": "task-71d2de9dbbb3ec96"
+            },
+            {
+              "allocated_node_ids": [
+                "node-e47961566fe3a432"
+              ],
+              "evidence_ids": [],
+              "id": "criterion-9c3cf61165b8c0b6ede0e5c8f7ae7fe3",
+              "invalidating_node_ids": [
+                "node-e47961566fe3a432"
+              ],
+              "mandatory": true,
+              "method": "evidence review",
+              "pass_fail_criteria": {
+                "rule": "explicit passing evidence required"
+              },
+              "requirement_id": "allocated-feature-2b5d369ea1d39a7d9588b5cc7b547ccd",
+              "result": "not_evaluated",
+              "verification_task_id": "task-71d2de9dbbb3ec96"
+            },
+            {
+              "allocated_node_ids": [
+                "node-e47961566fe3a432"
+              ],
+              "evidence_ids": [],
+              "id": "criterion-261b46265d9b2e9febc11b6e2901c5b9",
+              "invalidating_node_ids": [
+                "node-e47961566fe3a432"
+              ],
+              "mandatory": true,
+              "method": "evidence review",
+              "pass_fail_criteria": {
+                "rule": "explicit passing evidence required"
+              },
+              "requirement_id": "host-constraint-a0e243f81825f27d931e41120e687d17",
+              "result": "not_evaluated",
+              "verification_task_id": "task-71d2de9dbbb3ec96"
+            }
+          ]
+        }
+      },
+      "state_hash": "ba00a2d6ea1bcf4c17764f0816f3d316dd364d05824dcc64e761ec3f4890d32c"
+    }
+  ],
+  "schema_version": 3,
+  "spec": {
+    "alternatives": [],
+    "artifacts": [],
+    "assumptions": [],
+    "branch_id": "main",
+    "conflicts": [],
+    "created_at": "2026-08-03T14:35:05.606753Z",
+    "creating_actor": "lattice-universal-planner",
+    "decisions": [],
+    "design_id": "design-c2c122f7dbc14c53",
+    "desired_fidelity": "concept",
+    "downstream_integrations": [],
+    "environments": [],
+    "evidence": [],
+    "explicit_exclusions": [],
+    "failure_modes": [],
+    "frames": [],
+    "graph_hash": "2ca8b9dc4a5761fe925eb195134aa4471cc756966b557728118facf70fbd7c4d",
+    "image_observations": [],
+    "input_hashes": [
+      "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+    ],
+    "intended_users": [],
+    "interfaces": [],
+    "joints": [],
+    "legacy_metadata": {},
+    "load_cases": [],
+    "materials_and_processes": [
+      {
+        "coating": null,
+        "condition_or_temper": null,
+        "constraints": {},
+        "cost_assumptions": [],
+        "exact_grade": null,
+        "finish": null,
+        "heat_treatment": null,
+        "id": "material-process-0",
+        "inspection_process": null,
+        "lead_time_assumptions": [],
+        "manufacturing_process": "milled",
+        "material_basis": "assumed",
+        "material_family": "6061-T6 aluminium",
+        "production_volume": null,
+        "property_source_ids": [],
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "repair_recycling_constraints": [],
+        "scope_node_ids": [],
+        "secondary_processes": [],
+        "starting_dimensions": [],
+        "stock_form": null,
+        "surface_treatment": null
+      }
+    ],
+    "model_id": "gemini-3.6-flash",
+    "model_provider": "gemini",
+    "normalized_engineering_intent": "Execution plan for a milled 6061-T6 aluminium rectangular block.",
+    "operating_context": [],
+    "original_user_request": "rectangular block; material: 6061-T6 aluminium; milled; overall 180 x 25 x 15 mm.",
+    "parameters": [
+      {
+        "approximate": false,
+        "assumption_reference": null,
+        "canonical_units": "m",
+        "canonical_value": 0.015,
+        "confidence": null,
+        "dependency_parameter_ids": [],
+        "description": "",
+        "editable": true,
+        "formula": null,
+        "id": "parameter-c8e522a2a560bb94",
+        "maximum": null,
+        "maximum_inclusive": true,
+        "minimum": null,
+        "minimum_inclusive": true,
+        "name": "Extracted quantity 1",
+        "nominal": 0.015,
+        "original_units": "mm",
+        "original_value_text": "15 mm",
+        "physical_dimension": "length^1",
+        "precision_digits": null,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_state": "current",
+        "significant_figures": null,
+        "source_classification": "user_requirement",
+        "source_reference": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "symbol": "quantity_1",
+        "tolerance": null
+      },
+      {
+        "approximate": false,
+        "assumption_reference": null,
+        "canonical_units": "m",
+        "canonical_value": 0.18,
+        "confidence": null,
+        "dependency_parameter_ids": [],
+        "description": "",
+        "editable": true,
+        "formula": null,
+        "id": "parameter-6986ef46c63bd561",
+        "maximum": null,
+        "maximum_inclusive": true,
+        "minimum": null,
+        "minimum_inclusive": true,
+        "name": "Overall X Mm",
+        "nominal": 0.18,
+        "original_units": "mm",
+        "original_value_text": "180 mm",
+        "physical_dimension": "length^1",
+        "precision_digits": null,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_state": "current",
+        "significant_figures": null,
+        "source_classification": "user_requirement",
+        "source_reference": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "symbol": "overall_x_mm",
+        "tolerance": null
+      },
+      {
+        "approximate": false,
+        "assumption_reference": null,
+        "canonical_units": "m",
+        "canonical_value": 0.025,
+        "confidence": null,
+        "dependency_parameter_ids": [],
+        "description": "",
+        "editable": true,
+        "formula": null,
+        "id": "parameter-fb49a0558e8e05e0",
+        "maximum": null,
+        "maximum_inclusive": true,
+        "minimum": null,
+        "minimum_inclusive": true,
+        "name": "Overall Y Mm",
+        "nominal": 0.025,
+        "original_units": "mm",
+        "original_value_text": "25 mm",
+        "physical_dimension": "length^1",
+        "precision_digits": null,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_state": "current",
+        "significant_figures": null,
+        "source_classification": "user_requirement",
+        "source_reference": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "symbol": "overall_y_mm",
+        "tolerance": null
+      },
+      {
+        "approximate": false,
+        "assumption_reference": null,
+        "canonical_units": "m",
+        "canonical_value": 0.015,
+        "confidence": null,
+        "dependency_parameter_ids": [],
+        "description": "",
+        "editable": true,
+        "formula": null,
+        "id": "parameter-c8ef0481284bb1a1",
+        "maximum": null,
+        "maximum_inclusive": true,
+        "minimum": null,
+        "minimum_inclusive": true,
+        "name": "Overall Z Mm",
+        "nominal": 0.015,
+        "original_units": "mm",
+        "original_value_text": "15 mm",
+        "physical_dimension": "length^1",
+        "precision_digits": null,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "revision_state": "current",
+        "significant_figures": null,
+        "source_classification": "user_requirement",
+        "source_reference": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "symbol": "overall_z_mm",
+        "tolerance": null
+      }
+    ],
+    "parent_revision_id": null,
+    "planner_prompt_hash": "b8c595b2f6c1bc6d4be297942c4730263a9a4eaf6724850d629e9cba24d9f721",
+    "planner_prompt_id": "lattice.universal-mechanical-engineering-planner",
+    "planner_prompt_version": "1.3.0",
+    "preferences": [],
+    "project_id": "project-126d55155abf4efa",
+    "purchased_components": [],
+    "release_state": "draft",
+    "repair_attempts": [],
+    "requested_deliverables": [
+      "executable geometry",
+      "inspection evidence",
+      "verification matrix"
+    ],
+    "requirement_allocations": [],
+    "requirements": [
+      {
+        "acceptance_threshold": {
+          "comparison": "equals",
+          "declared": "",
+          "kind": "overall_dimension",
+          "measurement": "overall_size_x",
+          "path": "bounding_box_mm.x_size",
+          "tolerance_mm": 0.05,
+          "unit": "mm",
+          "value": 180.0
+        },
+        "allocation_targets": [
+          "node-e47961566fe3a432"
+        ],
+        "classification": "functional",
+        "conflict_ids": [],
+        "declared": null,
+        "declared_kind": null,
+        "evidence_ids": [],
+        "id": "requirement-1b10a1f23f1442bc",
+        "mandatory": true,
+        "normalized_wording": "Provide The part shall be a milled rectangular block made of 6061-T6 aluminium with overall dimensions 180 x 25 x 15 mm.",
+        "original_wording": "The part shall be a milled rectangular block made of 6061-T6 aluminium with overall dimensions 180 x 25 x 15 mm.",
+        "priority": 1.0,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "quantity_references": [
+          "parameter-c8e522a2a560bb94",
+          "parameter-c8ef0481284bb1a1"
+        ],
+        "rationale_summary": null,
+        "requirement_type": "user_intent",
+        "revision_history": [],
+        "source_classification": "user_requirement",
+        "source_reference": null,
+        "status": "active",
+        "verification_method": "typed requirement measurement"
+      },
+      {
+        "acceptance_threshold": {
+          "comparison": "equals",
+          "kind": "feature_count",
+          "measurement": "hole_count",
+          "path": "hole_count",
+          "unit": "count",
+          "value": 4.0
+        },
+        "allocation_targets": [],
+        "classification": "functional",
+        "conflict_ids": [],
+        "declared": null,
+        "declared_kind": null,
+        "evidence_ids": [],
+        "id": "allocated-feature-871a7c4a7febc23c14aad59342db19c9",
+        "mandatory": true,
+        "normalized_wording": "arm hole count",
+        "original_wording": "arm hole count",
+        "priority": 1.0,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "quantity_references": [],
+        "rationale_summary": null,
+        "requirement_type": "allocated_feature",
+        "revision_history": [],
+        "source_classification": "user_requirement",
+        "source_reference": null,
+        "status": "active",
+        "verification_method": "typed requirement measurement"
+      },
+      {
+        "acceptance_threshold": {
+          "comparison": "equals",
+          "kind": "feature_dimension",
+          "measurement": "hole_diameter",
+          "path": "hole_pattern.hole_diameter_mm",
+          "unit": "mm",
+          "value": 3.0
+        },
+        "allocation_targets": [],
+        "classification": "functional",
+        "conflict_ids": [],
+        "declared": null,
+        "declared_kind": null,
+        "evidence_ids": [],
+        "id": "allocated-feature-2b5d369ea1d39a7d9588b5cc7b547ccd",
+        "mandatory": true,
+        "normalized_wording": "arm hole diameter",
+        "original_wording": "arm hole diameter",
+        "priority": 1.0,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "quantity_references": [],
+        "rationale_summary": null,
+        "requirement_type": "allocated_feature",
+        "revision_history": [],
+        "source_classification": "user_requirement",
+        "source_reference": null,
+        "status": "active",
+        "verification_method": "typed requirement measurement"
+      },
+      {
+        "acceptance_threshold": {
+          "comparison": "at_least",
+          "kind": "feature_dimension",
+          "measurement": "minimum_wall_thickness",
+          "path": "scalar_measurements.minimum_wall_thickness_mm",
+          "unit": "mm",
+          "value": 1.0
+        },
+        "allocation_targets": [],
+        "classification": "functional",
+        "conflict_ids": [],
+        "declared": null,
+        "declared_kind": null,
+        "evidence_ids": [],
+        "id": "host-constraint-a0e243f81825f27d931e41120e687d17",
+        "mandatory": true,
+        "normalized_wording": "minimum wall thickness",
+        "original_wording": "minimum wall thickness",
+        "priority": 1.0,
+        "provenance": {
+          "actor": "user",
+          "classification": "user_requirement",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": null,
+          "model_provider": null,
+          "prompt_id": null,
+          "prompt_version": null,
+          "rationale_summary": "Quantity or requirement supplied by the user.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "quantity_references": [],
+        "rationale_summary": null,
+        "requirement_type": "host_constraint",
+        "revision_history": [],
+        "source_classification": "user_requirement",
+        "source_reference": null,
+        "status": "active",
+        "verification_method": "typed requirement measurement"
+      }
+    ],
+    "research_capabilities": {},
+    "revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+    "safety_policy_disposition": "ordinary_mechanical_design",
+    "schema_version": "1.1.0",
+    "scope_boundaries": [],
+    "source_facts": [],
+    "sources": [],
+    "tasks": [
+      {
+        "assumption_ids": [],
+        "attempt": 0,
+        "error": null,
+        "evidence_ids": [],
+        "expected_outputs": [
+          "research"
+        ],
+        "fidelity": "concept",
+        "graph_revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "id": "task-da55ac569aa4c101",
+        "input_hashes": [],
+        "input_node_ids": [
+          "node-e47961566fe3a432"
+        ],
+        "invalidated_by": [],
+        "limitations": [],
+        "method": "authoritative source review of 6061-T6 machining standards",
+        "output_hashes": [],
+        "output_node_ids": [],
+        "pass_fail_criteria": [],
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "result": "not_evaluated",
+        "stage": "research",
+        "status": "pending",
+        "target_node_ids": [
+          "node-e47961566fe3a432"
+        ],
+        "task_type": "research",
+        "tool_or_solver": null,
+        "tool_version": null,
+        "warnings": []
+      },
+      {
+        "assumption_ids": [],
+        "attempt": 0,
+        "error": null,
+        "evidence_ids": [],
+        "expected_outputs": [
+          "calculation"
+        ],
+        "fidelity": "concept",
+        "graph_revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "id": "task-ffaf393d5fdef5f2",
+        "input_hashes": [],
+        "input_node_ids": [
+          "node-d55e4d688bfb901d"
+        ],
+        "invalidated_by": [],
+        "limitations": [],
+        "method": "milling feeds and speeds calculation",
+        "output_hashes": [],
+        "output_node_ids": [],
+        "pass_fail_criteria": [],
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "result": "not_evaluated",
+        "stage": "calculation",
+        "status": "pending",
+        "target_node_ids": [
+          "node-d55e4d688bfb901d"
+        ],
+        "task_type": "calculation",
+        "tool_or_solver": null,
+        "tool_version": null,
+        "warnings": []
+      },
+      {
+        "assumption_ids": [],
+        "attempt": 0,
+        "cad_engine_version": null,
+        "datum_ids": [],
+        "error": null,
+        "evidence_ids": [],
+        "expected_artifact_formats": [],
+        "expected_outputs": [
+          "geometry_generation"
+        ],
+        "fidelity": "concept",
+        "frame_ids": [],
+        "geometry_source_hash": null,
+        "graph_revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "id": "task-1504e0bab0575745",
+        "input_hashes": [],
+        "input_node_ids": [
+          "node-d55e4d688bfb901d"
+        ],
+        "inspection_criterion_ids": [],
+        "interface_ids": [],
+        "invalidated_by": [],
+        "limitations": [],
+        "manufacturing_intent": null,
+        "material_process_id": null,
+        "method": "executable parametric CAD modeling",
+        "output_hashes": [],
+        "output_node_ids": [],
+        "parameter_ids": [],
+        "parent_assembly_id": null,
+        "pass_fail_criteria": [],
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "result": "not_evaluated",
+        "stage": "geometry_generation",
+        "status": "pending",
+        "target_node_ids": [
+          "node-d55e4d688bfb901d"
+        ],
+        "task_type": "geometry_generation",
+        "tool_or_solver": null,
+        "tool_version": null,
+        "warnings": []
+      },
+      {
+        "assumption_ids": [],
+        "attempt": 0,
+        "error": null,
+        "evidence_ids": [],
+        "expected_outputs": [
+          "geometry_inspection"
+        ],
+        "fidelity": "concept",
+        "graph_revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "id": "task-07cf19a9ce313714",
+        "input_hashes": [],
+        "input_node_ids": [
+          "node-d55e4d688bfb901d"
+        ],
+        "invalidated_by": [],
+        "limitations": [],
+        "method": "BREP metrology inspection",
+        "output_hashes": [],
+        "output_node_ids": [],
+        "pass_fail_criteria": [],
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "result": "not_evaluated",
+        "stage": "geometry_inspection",
+        "status": "pending",
+        "target_node_ids": [
+          "node-d55e4d688bfb901d"
+        ],
+        "task_type": "geometry_inspection",
+        "tool_or_solver": null,
+        "tool_version": null,
+        "warnings": []
+      },
+      {
+        "assumption_ids": [],
+        "attempt": 0,
+        "error": null,
+        "evidence_ids": [],
+        "expected_outputs": [
+          "requirement_verification"
+        ],
+        "fidelity": "concept",
+        "graph_revision_id": "revision-c98fdcfc7dfaae0ba1b3d1eb06771377d5cedd2796bf5527b07056d8a3efd298",
+        "id": "task-71d2de9dbbb3ec96",
+        "input_hashes": [],
+        "input_node_ids": [
+          "node-e47961566fe3a432"
+        ],
+        "invalidated_by": [],
+        "limitations": [],
+        "method": "criterion-to-evidence evaluation",
+        "output_hashes": [],
+        "output_node_ids": [],
+        "pass_fail_criteria": [],
+        "provenance": {
+          "actor": "lattice-universal-planner",
+          "classification": "model_proposal",
+          "confidence": null,
+          "created_at": "2026-08-03T14:35:05.606753Z",
+          "input_hashes": [
+            "78fd7f0a301690cbe18ee10524c727eccdd57c79c5362150a7a40647618bebda"
+          ],
+          "model_id": "gemini-3.6-flash",
+          "model_provider": "gemini",
+          "prompt_id": "lattice.universal-mechanical-engineering-planner",
+          "prompt_version": "1.3.0",
+          "rationale_summary": "Schema-validated model-authored hierarchical decomposition.",
+          "source_ids": [],
+          "source_location": null
+        },
+        "result": "not_evaluated",
+        "stage": "requirement_verification",
+        "status": "pending",
+        "target_node_ids": [
+          "node-e47961566fe3a432"
+        ],
+        "task_type": "requirement_verification",
+        "tool_or_solver": null,
+        "tool_version": null,
+        "warnings": []
+      }
+    ],
+    "tool_contract_version": "1.2.0",
+    "unresolved_questions": [],
+    "updated_at": "2026-08-03T14:35:05.606753Z",
+    "verification_criteria": [
+      {
+        "allocated_node_ids": [
+          "node-e47961566fe3a432"
+        ],
+        "evidence_ids": [],
+        "id": "criterion-e7cc7049f1648e0a",
+        "invalidating_node_ids": [
+          "node-e47961566fe3a432"
+        ],
+        "mandatory": true,
+        "method": "evidence review",
+        "pass_fail_criteria": {
+          "rule": "explicit passing evidence required"
+        },
+        "requirement_id": "requirement-1b10a1f23f1442bc",
+        "result": "not_evaluated",
+        "verification_task_id": "task-71d2de9dbbb3ec96"
+      },
+      {
+        "allocated_node_ids": [
+          "node-e47961566fe3a432"
+        ],
+        "evidence_ids": [],
+        "id": "criterion-b31a7ed62f9c1f67d5f9da670808c6d0",
+        "invalidating_node_ids": [
+          "node-e47961566fe3a432"
+        ],
+        "mandatory": true,
+        "method": "evidence review",
+        "pass_fail_criteria": {
+          "rule": "explicit passing evidence required"
+        },
+        "requirement_id": "allocated-feature-871a7c4a7febc23c14aad59342db19c9",
+        "result": "not_evaluated",
+        "verification_task_id": "task-71d2de9dbbb3ec96"
+      },
+      {
+        "allocated_node_ids": [
+          "node-e47961566fe3a432"
+        ],
+        "evidence_ids": [],
+        "id": "criterion-9c3cf61165b8c0b6ede0e5c8f7ae7fe3",
+        "invalidating_node_ids": [
+          "node-e47961566fe3a432"
+        ],
+        "mandatory": true,
+        "method": "evidence review",
+        "pass_fail_criteria": {
+          "rule": "explicit passing evidence required"
+        },
+        "requirement_id": "allocated-feature-2b5d369ea1d39a7d9588b5cc7b547ccd",
+        "result": "not_evaluated",
+        "verification_task_id": "task-71d2de9dbbb3ec96"
+      },
+      {
+        "allocated_node_ids": [
+          "node-e47961566fe3a432"
+        ],
+        "evidence_ids": [],
+        "id": "criterion-261b46265d9b2e9febc11b6e2901c5b9",
+        "invalidating_node_ids": [
+          "node-e47961566fe3a432"
+        ],
+        "mandatory": true,
+        "method": "evidence review",
+        "pass_fail_criteria": {
+          "rule": "explicit passing evidence required"
+        },
+        "requirement_id": "host-constraint-a0e243f81825f27d931e41120e687d17",
+        "result": "not_evaluated",
+        "verification_task_id": "task-71d2de9dbbb3ec96"
+      }
+    ]
+  },
+  "state_hash": "8a0004f74b2e28e2526c221b80a4ce62ba039cadcd237a8c8e97d66e634e2143",
+  "type": "universal_project_state"
+}

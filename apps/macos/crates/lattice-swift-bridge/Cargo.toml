@@ -1,0 +1,51 @@
+[package]
+name = "lattice-swift-bridge"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license-file.workspace = true
+description = "Versioned C ABI between the native Swift shell and Lattice Rust runtime"
+publish = false
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "lattice-swift-bridge-viewport-smoke"
+path = "tests/support/viewport_smoke_main.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "lattice-swift-bridge-backend-owned-smoke"
+path = "tests/support/backend_owned_smoke_main.rs"
+test = false
+bench = false
+
+[[bin]]
+name = "lattice-swift-bridge-fake-backend"
+path = "tests/support/fake_backend_main.rs"
+test = false
+bench = false
+
+[dependencies]
+futures-util = "0.3"
+lattice-core = { path = "../lattice-core" }
+lattice-viewport = { path = "../lattice-viewport" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "time"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "0.6.2"
+objc2-app-kit = { version = "0.3.2", default-features = false, features = [
+    "std",
+    "NSView",
+    "NSWindow",
+] }
+
+[dev-dependencies]
+wiremock = "0.6"
+
+[lints.rust]
+unsafe_op_in_unsafe_fn = "deny"

@@ -1,0 +1,692 @@
+{
+  "$defs": {
+    "ClauseCompletionReceipt": {
+      "additionalProperties": false,
+      "description": "Exact immutable evidence binding for one satisfied source clause.",
+      "properties": {
+        "achieved_state": {
+          "$ref": "#/$defs/ClosureEvidenceState"
+        },
+        "clause_id": {
+          "title": "Clause Id",
+          "type": "string"
+        },
+        "configuration_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Configuration Hashes",
+          "type": "array"
+        },
+        "evidence_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Evidence Hashes",
+          "type": "array"
+        },
+        "evidence_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "independent_actor_ids": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Independent Actor Ids",
+          "type": "array"
+        },
+        "issued_at": {
+          "title": "Issued At",
+          "type": "string"
+        },
+        "program_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Program Hashes",
+          "type": "array"
+        },
+        "receipt_hash": {
+          "default": "",
+          "title": "Receipt Hash",
+          "type": "string"
+        },
+        "receipt_id": {
+          "title": "Receipt Id",
+          "type": "string"
+        },
+        "repository_commit": {
+          "title": "Repository Commit",
+          "type": "string"
+        },
+        "repository_remote": {
+          "title": "Repository Remote",
+          "type": "string"
+        },
+        "repository_tree_sha256": {
+          "title": "Repository Tree Sha256",
+          "type": "string"
+        },
+        "source_clause_sha256": {
+          "title": "Source Clause Sha256",
+          "type": "string"
+        },
+        "toolchain_hashes": {
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Toolchain Hashes",
+          "type": "array"
+        }
+      },
+      "required": [
+        "receipt_id",
+        "clause_id",
+        "source_clause_sha256",
+        "achieved_state",
+        "repository_remote",
+        "repository_commit",
+        "repository_tree_sha256",
+        "program_hashes",
+        "configuration_hashes",
+        "toolchain_hashes",
+        "evidence_hashes",
+        "evidence_ids",
+        "independent_actor_ids",
+        "issued_at"
+      ],
+      "title": "ClauseCompletionReceipt",
+      "type": "object"
+    },
+    "ClosureEvidenceArtifact": {
+      "additionalProperties": false,
+      "description": "Content-addressed retained evidence referenced by ledger clauses.",
+      "properties": {
+        "artifact_sha256": {
+          "title": "Artifact Sha256",
+          "type": "string"
+        },
+        "command": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Command"
+        },
+        "created_at": {
+          "title": "Created At",
+          "type": "string"
+        },
+        "description": {
+          "title": "Description",
+          "type": "string"
+        },
+        "evidence_id": {
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "external_uri": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "External Uri"
+        },
+        "producer_actor_id": {
+          "title": "Producer Actor Id",
+          "type": "string"
+        },
+        "repository_path": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Repository Path"
+        },
+        "result_summary": {
+          "title": "Result Summary",
+          "type": "string"
+        },
+        "source_commit": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Source Commit"
+        },
+        "supports_state": {
+          "$ref": "#/$defs/ClosureEvidenceState"
+        }
+      },
+      "required": [
+        "evidence_id",
+        "supports_state",
+        "description",
+        "producer_actor_id",
+        "created_at",
+        "artifact_sha256",
+        "result_summary"
+      ],
+      "title": "ClosureEvidenceArtifact",
+      "type": "object"
+    },
+    "ClosureEvidenceState": {
+      "description": "Ordered capability/evidence states required by the owner contract.",
+      "enum": [
+        "represented",
+        "implemented",
+        "integrated",
+        "independently_verified",
+        "live_demonstrated",
+        "physically_validated",
+        "authority_accepted"
+      ],
+      "title": "ClosureEvidenceState",
+      "type": "string"
+    },
+    "ClosurePathReferences": {
+      "additionalProperties": false,
+      "description": "Repository-relative proof references grouped by consumer surface.",
+      "properties": {
+        "artifacts": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Artifacts",
+          "type": "array"
+        },
+        "code": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Code",
+          "type": "array"
+        },
+        "documentation": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Documentation",
+          "type": "array"
+        },
+        "schemas": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Schemas",
+          "type": "array"
+        },
+        "tests": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Tests",
+          "type": "array"
+        },
+        "ui": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Ui",
+          "type": "array"
+        }
+      },
+      "title": "ClosurePathReferences",
+      "type": "object"
+    },
+    "ExternalBlockerCategory": {
+      "description": "Dependencies that software cannot honestly perform by itself.",
+      "enum": [
+        "credential",
+        "commercial",
+        "hardware",
+        "license",
+        "supplier_or_lab",
+        "specialist",
+        "regulatory",
+        "human_authority"
+      ],
+      "title": "ExternalBlockerCategory",
+      "type": "string"
+    },
+    "ExternalClosureBlocker": {
+      "additionalProperties": false,
+      "description": "Exact external dependency retained for a currently incomplete clause.",
+      "properties": {
+        "category": {
+          "$ref": "#/$defs/ExternalBlockerCategory"
+        },
+        "evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Evidence Ids",
+          "type": "array"
+        },
+        "exact_dependency": {
+          "title": "Exact Dependency",
+          "type": "string"
+        },
+        "first_observed_at": {
+          "title": "First Observed At",
+          "type": "string"
+        },
+        "responsible_external_actor": {
+          "title": "Responsible External Actor",
+          "type": "string"
+        },
+        "resumable_action": {
+          "title": "Resumable Action",
+          "type": "string"
+        }
+      },
+      "required": [
+        "category",
+        "exact_dependency",
+        "responsible_external_actor",
+        "first_observed_at",
+        "resumable_action"
+      ],
+      "title": "ExternalClosureBlocker",
+      "type": "object"
+    },
+    "IntegrationBaseline": {
+      "additionalProperties": false,
+      "description": "Exact stacked input retained by the mission ledger.",
+      "properties": {
+        "base_ref": {
+          "title": "Base Ref",
+          "type": "string"
+        },
+        "base_sha": {
+          "title": "Base Sha",
+          "type": "string"
+        },
+        "commit_count": {
+          "minimum": 1,
+          "title": "Commit Count",
+          "type": "integer"
+        },
+        "head_ref": {
+          "title": "Head Ref",
+          "type": "string"
+        },
+        "head_sha": {
+          "title": "Head Sha",
+          "type": "string"
+        },
+        "integration_disposition": {
+          "title": "Integration Disposition",
+          "type": "string"
+        },
+        "pull_request": {
+          "minimum": 1,
+          "title": "Pull Request",
+          "type": "integer"
+        },
+        "required_checks_green": {
+          "title": "Required Checks Green",
+          "type": "boolean"
+        },
+        "reviewed": {
+          "title": "Reviewed",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "pull_request",
+        "base_ref",
+        "base_sha",
+        "head_ref",
+        "head_sha",
+        "commit_count",
+        "reviewed",
+        "required_checks_green",
+        "integration_disposition"
+      ],
+      "title": "IntegrationBaseline",
+      "type": "object"
+    },
+    "ScopeClosureClause": {
+      "additionalProperties": false,
+      "description": "One exact owner requirement and its current evidence state.",
+      "properties": {
+        "authority_evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Authority Evidence Ids",
+          "type": "array"
+        },
+        "blocker": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ExternalClosureBlocker"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "clause_id": {
+          "title": "Clause Id",
+          "type": "string"
+        },
+        "completion_receipt": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/ClauseCompletionReceipt"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null
+        },
+        "current_state": {
+          "$ref": "#/$defs/ClosureEvidenceState",
+          "default": "represented"
+        },
+        "dependency_clause_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Dependency Clause Ids",
+          "type": "array"
+        },
+        "implementation_evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Implementation Evidence Ids",
+          "type": "array"
+        },
+        "independent_evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Independent Evidence Ids",
+          "type": "array"
+        },
+        "independent_oracle_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Independent Oracle Ids",
+          "type": "array"
+        },
+        "independent_reviewer_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Independent Reviewer Ids",
+          "type": "array"
+        },
+        "integration_evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Integration Evidence Ids",
+          "type": "array"
+        },
+        "known_counterexamples": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Known Counterexamples",
+          "type": "array"
+        },
+        "live_evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Live Evidence Ids",
+          "type": "array"
+        },
+        "next_action": {
+          "title": "Next Action",
+          "type": "string"
+        },
+        "owner": {
+          "title": "Owner",
+          "type": "string"
+        },
+        "physical_evidence_ids": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Physical Evidence Ids",
+          "type": "array"
+        },
+        "production_entry_points": {
+          "default": [],
+          "items": {
+            "type": "string"
+          },
+          "title": "Production Entry Points",
+          "type": "array"
+        },
+        "references": {
+          "$ref": "#/$defs/ClosurePathReferences"
+        },
+        "required_state": {
+          "$ref": "#/$defs/ClosureEvidenceState"
+        },
+        "source_clause": {
+          "title": "Source Clause",
+          "type": "string"
+        },
+        "source_clause_sha256": {
+          "default": "",
+          "title": "Source Clause Sha256",
+          "type": "string"
+        },
+        "source_end_line": {
+          "minimum": 1,
+          "title": "Source End Line",
+          "type": "integer"
+        },
+        "source_kind": {
+          "$ref": "#/$defs/ScopeSourceKind"
+        },
+        "source_ordinal": {
+          "minimum": 1,
+          "title": "Source Ordinal",
+          "type": "integer"
+        },
+        "source_section": {
+          "title": "Source Section",
+          "type": "string"
+        },
+        "source_start_line": {
+          "minimum": 1,
+          "title": "Source Start Line",
+          "type": "integer"
+        }
+      },
+      "required": [
+        "clause_id",
+        "source_section",
+        "source_ordinal",
+        "source_start_line",
+        "source_end_line",
+        "source_kind",
+        "source_clause",
+        "owner",
+        "required_state",
+        "next_action"
+      ],
+      "title": "ScopeClosureClause",
+      "type": "object"
+    },
+    "ScopeSourceKind": {
+      "description": "Syntactic source kind used to reproduce the owner brief exactly.",
+      "enum": [
+        "section",
+        "paragraph",
+        "list_item"
+      ],
+      "title": "ScopeSourceKind",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "description": "Complete exact-clause ledger for a production-closure mission.",
+  "properties": {
+    "clauses": {
+      "items": {
+        "$ref": "#/$defs/ScopeClosureClause"
+      },
+      "minItems": 1,
+      "title": "Clauses",
+      "type": "array"
+    },
+    "contract_id": {
+      "default": "lattice.scope-closure-ledger",
+      "title": "Contract Id",
+      "type": "string"
+    },
+    "contract_version": {
+      "default": "1.0.0",
+      "title": "Contract Version",
+      "type": "string"
+    },
+    "created_at": {
+      "title": "Created At",
+      "type": "string"
+    },
+    "evidence_artifacts": {
+      "default": [],
+      "items": {
+        "$ref": "#/$defs/ClosureEvidenceArtifact"
+      },
+      "title": "Evidence Artifacts",
+      "type": "array"
+    },
+    "integration_baselines": {
+      "items": {
+        "$ref": "#/$defs/IntegrationBaseline"
+      },
+      "minItems": 1,
+      "title": "Integration Baselines",
+      "type": "array"
+    },
+    "ledger_hash": {
+      "default": "",
+      "title": "Ledger Hash",
+      "type": "string"
+    },
+    "ledger_id": {
+      "title": "Ledger Id",
+      "type": "string"
+    },
+    "mission_id": {
+      "title": "Mission Id",
+      "type": "string"
+    },
+    "repository_remote": {
+      "title": "Repository Remote",
+      "type": "string"
+    },
+    "schema_version": {
+      "default": "1.0.0",
+      "title": "Schema Version",
+      "type": "string"
+    },
+    "source_document_id": {
+      "title": "Source Document Id",
+      "type": "string"
+    },
+    "source_document_sha256": {
+      "title": "Source Document Sha256",
+      "type": "string"
+    },
+    "source_scope_end_line": {
+      "minimum": 1,
+      "title": "Source Scope End Line",
+      "type": "integer"
+    },
+    "source_scope_ends_with_newline": {
+      "title": "Source Scope Ends With Newline",
+      "type": "boolean"
+    },
+    "source_scope_sha256": {
+      "title": "Source Scope Sha256",
+      "type": "string"
+    },
+    "source_scope_start_line": {
+      "minimum": 1,
+      "title": "Source Scope Start Line",
+      "type": "integer"
+    },
+    "updated_at": {
+      "title": "Updated At",
+      "type": "string"
+    }
+  },
+  "required": [
+    "ledger_id",
+    "mission_id",
+    "source_document_id",
+    "source_document_sha256",
+    "source_scope_sha256",
+    "source_scope_start_line",
+    "source_scope_end_line",
+    "source_scope_ends_with_newline",
+    "repository_remote",
+    "created_at",
+    "updated_at",
+    "integration_baselines",
+    "clauses"
+  ],
+  "title": "ScopeClosureLedger",
+  "type": "object"
+}

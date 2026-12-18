@@ -1,0 +1,312 @@
+name: Supply chain
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supply-chain-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  audit-sbom-provenance:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    env:
+      RUSTUP_TOOLCHAIN: '1.88.0'
+      UV_BUILD_CONSTRAINT: scripts/ci/supply_chain/python-build-tool.lock
+      UV_PYTHON: '3.12.12'
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Record reproducible source epoch
+        run: |
+          echo "SOURCE_DATE_EPOCH=$(git show -s --format=%ct HEAD)" >> "$GITHUB_ENV"
+          echo "CARGO_TARGET_DIR=$RUNNER_TEMP/lattice-cargo" >> "$GITHUB_ENV"
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: --require-hashes --requirement scripts/ci/supply_chain/uv-tool.lock
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version | cut -d' ' -f1-2)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install Python
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked dependencies
+        run: uv sync --locked --all-packages --extra cad
+      - name: Install exact Python audit tool
+        run: |
+          managed_python=$(uv python find "$UV_PYTHON")
+          test "$("$managed_python" -c 'import platform; print(platform.python_version())')" = "$UV_PYTHON"
+          uv venv --python "$managed_python" "$RUNNER_TEMP/audit"
+          uv pip install --python "$RUNNER_TEMP/audit/bin/python" --require-hashes --requirement scripts/ci/supply_chain/pip-audit-tool.lock
+          test "$("$RUNNER_TEMP/audit/bin/python" -c 'import platform; print(platform.python_version())')" = "$UV_PYTHON"
+          test "$("$RUNNER_TEMP/audit/bin/pip-audit" --version | head -1)" = 'pip-audit 2.9.0'
+      - name: Export fully locked Python dependency set
+        run: uv export --locked --extra cad --all-packages --no-emit-workspace --format requirements-txt --output-file "$RUNNER_TEMP/python-lock.txt"
+      - name: Python vulnerability audit
+        id: python_audit
+        continue-on-error: true
+        run: |
+          "$RUNNER_TEMP/audit/bin/pip-audit" --strict --progress-spinner off --disable-pip --format json --output "$RUNNER_TEMP/pip-audit.json" --requirement "$RUNNER_TEMP/python-lock.txt"
+      - name: Python build-tool vulnerability audit
+        id: python_build_audit
+        continue-on-error: true
+        run: |
+          "$RUNNER_TEMP/audit/bin/pip-audit" --strict --progress-spinner off --disable-pip --format json --output "$RUNNER_TEMP/pip-build-audit.json" --requirement scripts/ci/supply_chain/python-build-tool.lock
+      - name: Install exact Rust toolchain
+        run: |
+          rustup toolchain install 1.88.0 --profile minimal
+          test "$(rustc --version)" = 'rustc 1.88.0 (6b00bc388 2025-06-23)'
+          test "$(cargo --version)" = 'cargo 1.88.0 (873a06493 2025-05-10)'
+      - name: Rust vulnerability audit
+        id: rust_audit
+        continue-on-error: true
+        working-directory: apps/macos
+        run: |
+          cargo install cargo-audit --version 0.22.2 --locked
+          test "$(cargo-audit --version)" = 'cargo-audit 0.22.2'
+          cargo audit --file Cargo.lock --json > "$RUNNER_TEMP/cargo-audit.json"
+      - name: Export Rust metadata
+        working-directory: apps/macos
+        run: cargo metadata --locked --format-version 1 > "$RUNNER_TEMP/rust-metadata.json"
+      - name: Fetch complete locked Rust dependency source set
+        working-directory: apps/macos
+        run: cargo fetch --manifest-path Cargo.toml --locked
+      - name: Generate and validate runner-profile dependency license inventories
+        shell: bash
+        run: |
+          python_inventory="$RUNNER_TEMP/python-third-party-licenses.json"
+          python_repeat="$RUNNER_TEMP/python-third-party-licenses-repeat.json"
+          rust_inventory="$RUNNER_TEMP/rust-third-party-licenses.json"
+          rust_repeat="$RUNNER_TEMP/rust-third-party-licenses-repeat.json"
+          for output in "$python_inventory" "$python_repeat"; do
+            uv run --no-sync python scripts/ci/supply_chain/dependency_notices.py generate \
+              --ecosystem python \
+              --output "$output"
+            uv run --no-sync python scripts/ci/supply_chain/dependency_notices.py validate \
+              "$output" \
+              --ecosystem python \
+              --verify-sources
+          done
+          cmp -s "$python_inventory" "$python_repeat"
+          for output in "$rust_inventory" "$rust_repeat"; do
+            uv run --no-sync python scripts/ci/supply_chain/dependency_notices.py generate \
+              --ecosystem rust \
+              --output "$output"
+            uv run --no-sync python scripts/ci/supply_chain/dependency_notices.py validate \
+              "$output" \
+              --ecosystem rust \
+              --verify-sources
+          done
+          cmp -s "$rust_inventory" "$rust_repeat"
+          cmp -s "$rust_inventory" apps/macos/Resources/RUST_THIRD_PARTY_LICENSES.json
+      - name: Detect committed JavaScript lockfiles
+        id: javascript-locks
+        shell: bash
+        run: |
+          mapfile -t locks < <(git ls-files -- 'package-lock.json' ':(glob)**/package-lock.json' 'yarn.lock' ':(glob)**/yarn.lock' 'pnpm-lock.yaml' ':(glob)**/pnpm-lock.yaml' | sort -u)
+          : > "$RUNNER_TEMP/javascript-locks.list"
+          for lock in "${locks[@]}"; do
+            case "$lock" in
+              *package-lock.json) printf '%s\n' "$lock" >> "$RUNNER_TEMP/javascript-locks.list" ;;
+              *) echo "Unsupported committed JavaScript lockfile: $lock"; exit 1 ;;
+            esac
+          done
+          if [[ -s "$RUNNER_TEMP/javascript-locks.list" ]]; then
+            echo 'npm=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'npm=false' >> "$GITHUB_OUTPUT"
+          fi
+      - name: Install exact Node.js when npm audit applies
+        if: ${{ steps.javascript-locks.outputs.npm == 'true' }}
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 24.5.0
+      - name: Verify exact Node.js and npm when audit applies
+        if: ${{ steps.javascript-locks.outputs.npm == 'true' }}
+        run: |
+          test "$(node --version)" = 'v24.5.0'
+          test "$(npm --version)" = '11.5.1'
+      - name: Generate deterministic SPDX SBOMs
+        id: javascript_audit
+        shell: bash
+        run: |
+          uv run python scripts/ci/supply_chain/generate_sbom.py --ecosystem python --input uv.lock --output "$RUNNER_TEMP/python.spdx.json" --validate
+          uv run python scripts/ci/supply_chain/generate_sbom.py --ecosystem python-build --input scripts/ci/supply_chain/python-build-tool.lock --output "$RUNNER_TEMP/python-build.spdx.json" --validate
+          uv run python scripts/ci/supply_chain/generate_sbom.py --ecosystem rust --input "$RUNNER_TEMP/rust-metadata.json" --output "$RUNNER_TEMP/rust.spdx.json" --validate
+          mapfile -t js_locks < "$RUNNER_TEMP/javascript-locks.list"
+          : > "$RUNNER_TEMP/javascript-sboms.list"
+          : > "$RUNNER_TEMP/javascript-audits.list"
+          npm_audit_failed=false
+          if ((${#js_locks[@]})); then
+            for index in "${!js_locks[@]}"; do
+              lock="${js_locks[$index]}"
+              audit_output="$RUNNER_TEMP/npm-audit-$index.json"
+              if ! (cd "$(dirname "$lock")" && npm audit --audit-level=high --package-lock-only --json) > "$audit_output"; then
+                npm_audit_failed=true
+              fi
+              printf '%s\n' "$audit_output" >> "$RUNNER_TEMP/javascript-audits.list"
+              output="$RUNNER_TEMP/javascript-$index.spdx.json"
+              uv run python scripts/ci/supply_chain/generate_sbom.py --ecosystem javascript --input "$lock" --output "$output" --validate
+              printf '%s\n' "$output" >> "$RUNNER_TEMP/javascript-sboms.list"
+            done
+          else
+            echo 'No committed JavaScript lockfile; JavaScript audit/SBOM not applicable.'
+          fi
+          echo "failed=$npm_audit_failed" >> "$GITHUB_OUTPUT"
+      - name: Build Rust release evidence artifact
+        working-directory: apps/macos
+        run: cargo build --locked --release -p lattice-swift-bridge
+      - name: Write provenance
+        shell: bash
+        run: |
+          artifact="$CARGO_TARGET_DIR/release/liblattice_swift_bridge.so"
+          test -f "$artifact"
+          sbom_args=(--sbom "$RUNNER_TEMP/python.spdx.json" --sbom "$RUNNER_TEMP/python-build.spdx.json" --sbom "$RUNNER_TEMP/rust.spdx.json")
+          audit_report_args=(--audit-report "$RUNNER_TEMP/pip-audit.json" --audit-report "$RUNNER_TEMP/pip-build-audit.json" --audit-report "$RUNNER_TEMP/cargo-audit.json")
+          command_args=()
+          lockfile_args=(--lockfile uv.lock --lockfile apps/macos/Cargo.lock --lockfile scripts/ci/supply_chain/uv-tool.lock --lockfile scripts/ci/supply_chain/pip-audit-tool.lock --lockfile scripts/ci/supply_chain/python-build-tool.lock)
+          toolchain_args=(
+            --toolchain "audit-python=$("$RUNNER_TEMP/audit/bin/python" --version)"
+            --toolchain "pip-audit=$("$RUNNER_TEMP/audit/bin/pip-audit" --version | head -1)"
+            --toolchain "cargo-audit=$(cargo-audit --version)"
+          )
+          while IFS= read -r js_lock; do
+            [[ -n "$js_lock" ]] || continue
+            lockfile_args+=(--lockfile "$js_lock")
+          done < "$RUNNER_TEMP/javascript-locks.list"
+          while IFS= read -r js_sbom; do
+            [[ -n "$js_sbom" ]] || continue
+            sbom_args+=(--sbom "$js_sbom")
+            command_args+=(--command 'npm 11.5.1 audit --audit-level=high --package-lock-only')
+          done < "$RUNNER_TEMP/javascript-sboms.list"
+          while IFS= read -r js_audit; do
+            [[ -n "$js_audit" ]] && audit_report_args+=(--audit-report "$js_audit")
+          done < "$RUNNER_TEMP/javascript-audits.list"
+          if [[ -s "$RUNNER_TEMP/javascript-locks.list" ]]; then
+            toolchain_args+=(--toolchain "node=$(node --version)" --toolchain "npm=$(npm --version)")
+          fi
+          uv run python scripts/ci/supply_chain/provenance.py --output "$RUNNER_TEMP/provenance.json" \
+            --command 'uv sync --locked --all-packages --extra cad' \
+            --command 'uv export --locked --extra cad --all-packages --no-emit-workspace --format requirements-txt' \
+            --command 'pip-audit 2.9.0 --strict --disable-pip --requirement python-lock.txt' \
+            --command 'pip-audit 2.9.0 --strict --disable-pip --requirement scripts/ci/supply_chain/python-build-tool.lock' \
+            --command 'cargo metadata --locked --format-version 1' \
+            --command 'cargo-audit 0.22.2 --file Cargo.lock --json' \
+            --command 'dependency_notices.py generate --ecosystem python --output python-third-party-licenses.json' \
+            --command 'dependency_notices.py validate python-third-party-licenses.json --ecosystem python --verify-sources' \
+            --command 'dependency_notices.py generate --ecosystem rust --output rust-third-party-licenses.json' \
+            --command 'dependency_notices.py validate rust-third-party-licenses.json --ecosystem rust --verify-sources' \
+            --command 'generate_sbom.py --ecosystem python --input uv.lock' \
+            --command 'generate_sbom.py --ecosystem python-build --input scripts/ci/supply_chain/python-build-tool.lock' \
+            --command 'generate_sbom.py --ecosystem rust --input rust-metadata.json' \
+            --command 'cargo build --locked --release -p lattice-swift-bridge' \
+            --artifact "$artifact" \
+            --artifact "$RUNNER_TEMP/python-third-party-licenses.json" \
+            --artifact "$RUNNER_TEMP/rust-third-party-licenses.json" \
+            "${lockfile_args[@]}" \
+            "${command_args[@]}" \
+            "${toolchain_args[@]}" \
+            "${audit_report_args[@]}" \
+            "${sbom_args[@]}"
+          mkdir -p "$RUNNER_TEMP/supply-chain-evidence"
+          cp "$RUNNER_TEMP"/{python.spdx.json,python-build.spdx.json,rust.spdx.json,python-third-party-licenses.json,rust-third-party-licenses.json,pip-audit.json,pip-build-audit.json,cargo-audit.json,provenance.json} "$RUNNER_TEMP/supply-chain-evidence/"
+          while IFS= read -r js_sbom; do
+            [[ -n "$js_sbom" ]] && cp "$js_sbom" "$RUNNER_TEMP/supply-chain-evidence/"
+          done < "$RUNNER_TEMP/javascript-sboms.list"
+          while IFS= read -r js_audit; do
+            [[ -n "$js_audit" ]] && cp "$js_audit" "$RUNNER_TEMP/supply-chain-evidence/"
+          done < "$RUNNER_TEMP/javascript-audits.list"
+          cp "$artifact" "$RUNNER_TEMP/supply-chain-evidence/liblattice_swift_bridge.so"
+      - name: Upload supply-chain evidence
+        if: ${{ always() }}
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: supply-chain-evidence-${{ github.sha }}
+          path: ${{ runner.temp }}/supply-chain-evidence
+          if-no-files-found: error
+          retention-days: 7
+      - name: Enforce vulnerability audit results after evidence upload
+        if: ${{ always() }}
+        run: |
+          test '${{ steps.python_audit.outcome }}' = 'success'
+          test '${{ steps.python_build_audit.outcome }}' = 'success'
+          test '${{ steps.rust_audit.outcome }}' = 'success'
+          test '${{ steps.javascript_audit.outputs.failed }}' = 'false'
+
+  verify-macos-python-license-inventory:
+    runs-on: macos-26
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    env:
+      UV_BUILD_CONSTRAINT: scripts/ci/supply_chain/python-build-tool.lock
+      UV_PYTHON: '3.12.12'
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - name: Install exact uv
+        shell: bash
+        run: |
+          python3 -m venv "$RUNNER_TEMP/uv"
+          "$RUNNER_TEMP/uv/bin/python" -m pip install --disable-pip-version-check --only-binary=:all: --require-hashes --requirement scripts/ci/supply_chain/uv-tool.lock
+          test "$("$RUNNER_TEMP/uv/bin/uv" --version | cut -d' ' -f1-2)" = 'uv 0.10.2'
+          echo "$RUNNER_TEMP/uv/bin" >> "$GITHUB_PATH"
+      - name: Install Python
+        run: uv python install "$UV_PYTHON"
+      - name: Sync locked macOS dependency profile
+        run: uv sync --locked --all-packages --extra cad
+      - name: Verify the committed artifact profile
+        run: |
+          uv run --no-sync python - <<'PY'
+          import json
+          import os
+          import platform
+          from pathlib import Path
+          import sysconfig
+
+          expected = {
+              "implementation": platform.python_implementation(),
+              "kind": "python-installed-artifacts",
+              "machine": platform.machine(),
+              "platform": sysconfig.get_platform(),
+              "soabi": str(sysconfig.get_config_var("SOABI")),
+              "system": platform.system(),
+              "version": platform.python_version(),
+          }
+          assert os.environ.get("RUNNER_ARCH") == "ARM64", expected
+          assert expected["machine"] == "arm64", expected
+          assert expected["system"] == "Darwin", expected
+          assert expected["version"] == "3.12.12", expected
+          document = json.loads(
+              Path("docs/legal/PYTHON_THIRD_PARTY_LICENSES.json").read_text()
+          )
+          assert document["source_artifact_profile"] == expected
+          PY
+      - name: Reproduce and validate the committed Python license inventory
+        shell: bash
+        run: |
+          first="$RUNNER_TEMP/python-third-party-licenses-first.json"
+          second="$RUNNER_TEMP/python-third-party-licenses-second.json"
+          for output in "$first" "$second"; do
+            uv run --no-sync python scripts/ci/supply_chain/dependency_notices.py generate \
+              --ecosystem python \
+              --output "$output"
+            uv run --no-sync python scripts/ci/supply_chain/dependency_notices.py validate \
+              "$output" \
+              --ecosystem python \
+              --verify-sources
+            cmp -s "$output" docs/legal/PYTHON_THIRD_PARTY_LICENSES.json
+          done
+          cmp -s "$first" "$second"

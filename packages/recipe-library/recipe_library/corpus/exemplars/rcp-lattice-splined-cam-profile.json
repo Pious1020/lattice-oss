@@ -1,0 +1,39 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "curved",
+    "spline",
+    "splined",
+    "profile",
+    "cam",
+    "lobe",
+    "contour",
+    "blend",
+    "flank",
+    "nose"
+  ],
+  "compatibility": {
+    "features": [],
+    "interface_kinds": [],
+    "part_family": "cam_profile",
+    "processes": [
+      "subtractive"
+    ]
+  },
+  "display_name": "Splined Cam Profile",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "172dbbed44a8296477c93fc78599d45df72827edce916a606a703a059d831803",
+  "parameter_extraction": "authored",
+  "parameters": [],
+  "raw_path": "lattice-authored/rcp-lattice-splined-cam-profile.py",
+  "raw_sha256": "172dbbed44a8296477c93fc78599d45df72827edce916a606a703a059d831803",
+  "recipe_id": "rcp-lattice-splined-cam-profile",
+  "retrieval_date": "2026-08-06",
+  "source_name": "lattice-rich",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "n/a",
+  "upstream_url": "https://github.com/Pious1020/lattice"
+}

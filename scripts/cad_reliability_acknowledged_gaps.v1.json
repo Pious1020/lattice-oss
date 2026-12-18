@@ -1,0 +1,146 @@
+{
+  "briefs": {
+    "connecting-rod": [
+      {
+        "check_kind": "acknowledged_requirement_gaps",
+        "claim": "The connecting rod is one physical piece.",
+        "expected": {
+          "one_piece_construction": true
+        },
+        "id": "connecting-rod-one-piece-construction",
+        "required_assertion_ids": [
+          "one_piece_construction"
+        ],
+        "scoreability": "scoreable",
+        "tolerance": {
+          "kind": "exact",
+          "source": "test_author",
+          "values": {}
+        },
+        "units": {
+          "one_piece_construction": "boolean"
+        },
+        "unscoreable_reason": null
+      }
+    ],
+    "four-into-one-exhaust-manifold": [
+      {
+        "check_kind": "acknowledged_requirement_gaps",
+        "claim": "The four primary runners form a smooth merge into the collector.",
+        "expected": {
+          "smooth_manifold_merge": true
+        },
+        "id": "manifold-smooth-merge-profile",
+        "required_assertion_ids": [
+          "smooth_manifold_merge"
+        ],
+        "scoreability": "scoreable",
+        "tolerance": {
+          "kind": "exact",
+          "source": "test_author",
+          "values": {}
+        },
+        "units": {
+          "smooth_manifold_merge": "boolean"
+        },
+        "unscoreable_reason": null
+      }
+    ],
+    "helical-planetary-gearset": [
+      {
+        "check_kind": "acknowledged_requirement_gaps",
+        "claim": "The planetary members physically mesh and the three planet axes are equally spaced by 120 degrees.",
+        "expected": {
+          "equal_planet_angular_spacing": true,
+          "physical_mesh_contact": true
+        },
+        "id": "planetary-physical-mesh-and-spacing",
+        "required_assertion_ids": [
+          "physical_mesh_contact",
+          "equal_planet_angular_spacing"
+        ],
+        "scoreability": "scoreable",
+        "tolerance": {
+          "kind": "exact",
+          "source": "test_author",
+          "values": {}
+        },
+        "units": {
+          "equal_planet_angular_spacing": "boolean",
+          "physical_mesh_contact": "boolean"
+        },
+        "unscoreable_reason": null
+      }
+    ],
+    "inline-four-crankshaft": [
+      {
+        "check_kind": "acknowledged_requirement_gaps",
+        "claim": "Integral counterweights are adjacent to the corresponding rod-journal throws.",
+        "expected": {
+          "counterweight_adjacency": true
+        },
+        "id": "crankshaft-counterweight-adjacency",
+        "required_assertion_ids": [
+          "counterweight_adjacency"
+        ],
+        "scoreability": "scoreable",
+        "tolerance": {
+          "kind": "exact",
+          "source": "test_author",
+          "values": {}
+        },
+        "units": {
+          "counterweight_adjacency": "boolean"
+        },
+        "unscoreable_reason": null
+      }
+    ],
+    "radial-pump-volute": [
+      {
+        "check_kind": "acknowledged_requirement_gaps",
+        "claim": "The volute has one globally continuous spiral flow passage from inlet region to outlet throat.",
+        "expected": {
+          "continuous_volute_flow_passage": true
+        },
+        "id": "volute-continuous-flow-passage",
+        "required_assertion_ids": [
+          "continuous_volute_flow_passage"
+        ],
+        "scoreability": "scoreable",
+        "tolerance": {
+          "kind": "exact",
+          "source": "test_author",
+          "values": {}
+        },
+        "units": {
+          "continuous_volute_flow_passage": "boolean"
+        },
+        "unscoreable_reason": null
+      }
+    ],
+    "turbocharger-compressor-wheel": [
+      {
+        "check_kind": "acknowledged_requirement_gaps",
+        "claim": "The compressor wheel has the requested contoured hub profile.",
+        "expected": {
+          "contoured_hub_profile": true
+        },
+        "id": "compressor-contoured-hub-profile",
+        "required_assertion_ids": [
+          "contoured_hub_profile"
+        ],
+        "scoreability": "scoreable",
+        "tolerance": {
+          "kind": "exact",
+          "source": "test_author",
+          "values": {}
+        },
+        "units": {
+          "contoured_hub_profile": "boolean"
+        },
+        "unscoreable_reason": null
+      }
+    ]
+  },
+  "contract_version": "lattice.cad-reliability-acknowledged-gaps/1"
+}

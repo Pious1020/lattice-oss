@@ -1,0 +1,79 @@
+{
+  "name": "hardware",
+  "kind": "fixture_utility",
+  "module": "hardware.py",
+  "description": "Canonical Track 9 metric fastener dimensions and reusable CadQuery hole cutters.",
+  "units": "mm",
+  "parameters": {
+    "screw_type": {
+      "type": "string",
+      "default": "M3",
+      "enum": ["M2", "M2.5", "M3", "M4", "M5"],
+      "normalization": "Clamp numeric sizes to M2-M5 and snap to the nearest supported size; use M3 for unparseable values."
+    },
+    "hole_style": {
+      "type": "string",
+      "default": "clearance",
+      "enum": [
+        "clearance",
+        "tapped",
+        "heat_set",
+        "counterbore",
+        "countersink"
+      ],
+      "normalization": "Normalize common aliases; use clearance for unrecognized values."
+    }
+  },
+  "fastener_specs": {
+    "M2": {
+      "clearance_diameter": 2.4,
+      "tapped_diameter": 1.6,
+      "heat_set_diameter": 3.2,
+      "counterbore_diameter": 4.4,
+      "counterbore_depth": 2.0,
+      "countersink_diameter": 4.4,
+      "countersink_angle": 90.0
+    },
+    "M2.5": {
+      "clearance_diameter": 2.9,
+      "tapped_diameter": 2.05,
+      "heat_set_diameter": 3.6,
+      "counterbore_diameter": 5.0,
+      "counterbore_depth": 2.5,
+      "countersink_diameter": 5.0,
+      "countersink_angle": 90.0
+    },
+    "M3": {
+      "clearance_diameter": 3.4,
+      "tapped_diameter": 2.5,
+      "heat_set_diameter": 4.6,
+      "counterbore_diameter": 6.0,
+      "counterbore_depth": 3.0,
+      "countersink_diameter": 6.0,
+      "countersink_angle": 90.0
+    },
+    "M4": {
+      "clearance_diameter": 4.5,
+      "tapped_diameter": 3.3,
+      "heat_set_diameter": 6.3,
+      "counterbore_diameter": 8.0,
+      "counterbore_depth": 4.0,
+      "countersink_diameter": 8.0,
+      "countersink_angle": 90.0
+    },
+    "M5": {
+      "clearance_diameter": 5.5,
+      "tapped_diameter": 4.2,
+      "heat_set_diameter": 7.9,
+      "counterbore_diameter": 10.0,
+      "counterbore_depth": 5.0,
+      "countersink_diameter": 10.0,
+      "countersink_angle": 90.0
+    }
+  },
+  "geometry_contract": {
+    "make_hole_cutter": "Cutter entry lies at z=0 and the cutter extends along local +Z.",
+    "cut_hole": "Cuts every pending point on the current CadQuery workplane, including workplanes on vertical faces.",
+    "heat_set_entry_allowance": 0.4
+  }
+}

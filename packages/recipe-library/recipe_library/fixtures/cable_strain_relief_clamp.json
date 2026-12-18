@@ -1,0 +1,22 @@
+{
+  "recipe_id": "fixture.cable_strain_relief_clamp",
+  "name": "Cable Strain-Relief Clamp",
+  "description": "Split-block clamp for one to four parallel round cables with controlled passage compression, at least 1 mm of lateral material around mounting entries, and stock thickened to preserve canonical recesses or tapers plus a 0.4 mm throat.",
+  "category": "fixtures/enclosure_accessories",
+  "module": "cable_strain_relief_clamp",
+  "function": "build_cable_strain_relief_clamp",
+  "parameters": {
+    "cable_diameter": {"type": "number", "default": 6.0, "minimum": 1.0, "maximum": 100.0, "unit": "mm"},
+    "cable_count": {"type": "integer", "default": 1, "minimum": 1, "maximum": 4},
+    "cable_pitch": {"type": ["number", "null"], "default": null, "minimum": 1.8, "maximum": 150.0, "unit": "mm"},
+    "clamp_depth": {"type": "number", "default": 12.0, "minimum": 6.4, "maximum": 250.0, "unit": "mm"},
+    "wall_thickness": {"type": "number", "default": 2.0, "minimum": 0.8, "maximum": 20.0, "unit": "mm"},
+    "fit_clearance": {"type": "number", "default": 0.2, "minimum": 0.0, "maximum": 3.0, "unit": "mm"},
+    "compression": {"type": "number", "default": 0.15, "minimum": 0.0, "maximum": 25.0, "unit": "mm"},
+    "exploded_gap": {"type": "number", "default": 0.0, "minimum": 0.0, "maximum": 100.0, "unit": "mm"},
+    "screw_type": {"type": "string", "default": "M3", "enum": ["M2", "M2.5", "M3", "M4", "M5"]},
+    "hole_style": {"type": "string", "default": "counterbore", "enum": ["clearance", "tapped", "heat_set", "counterbore", "countersink"]}
+  },
+  "feature_tags": ["strain_relief_clamp", "mounting_faces", "cable_channels"],
+  "tags": ["cable", "strain-relief", "clamp", "split-block", "enclosure"]
+}

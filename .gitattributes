@@ -1,0 +1,25 @@
+# Keep generated/local material out of source distributions.
+*.py text eol=lf
+*.sh text eol=lf
+*.bash text eol=lf
+*.zsh text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+/.venv/ export-ignore
+/.git/ export-ignore
+/.github/ export-ignore
+/.codex/ export-ignore
+/artifacts/ export-ignore
+/runs/ export-ignore
+/tmp/ export-ignore
+/lattice_ops/ export-ignore
+/dist/ export-ignore
+**/.pytest_cache/ export-ignore
+**/.ruff_cache/ export-ignore
+**/.mypy_cache/ export-ignore
+**/.cache/ export-ignore
+**/__pycache__/ export-ignore
+**/node_modules/ export-ignore
+**/*.pyc export-ignore
+**/target/ export-ignore
+**/.DS_Store export-ignore

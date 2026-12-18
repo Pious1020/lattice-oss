@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; frame-ancestors 'none'; object-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; font-src 'self'">
+    <meta name="theme-color" content="#0b0b0c">
+    <title>Lattice — API-backed CAD with explicit outcomes</title>
+    <meta name="description" content="Submit a supported bounded template or a general advisory brief. Lattice exposes only the geometry, checks, and packages the API produced while preserving non-success outcomes.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230b0b0c' d='M16 1 31 16 16 31 1 16z'/%3E%3Cpath fill='%23ff5a1f' d='m16 9 7 7-7 7-7-7z'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+    <!-- Three.js r128 and its examples are vendored under /vendor with hashes and license metadata. -->
+    <script defer src="vendor/three-r128.min.js"></script>
+    <script defer src="vendor/STLLoader-r128.js"></script>
+    <script defer src="vendor/OrbitControls-r128.js"></script>
+    <script defer src="hero.js"></script>
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <header class="site-header">
+        <div class="site-header-inner">
+            <a class="wordmark" href="#top" aria-label="Lattice home">
+                <span class="wordmark-mark" aria-hidden="true"></span>
+                <span>Lattice</span>
+            </a>
+            <nav class="site-nav" aria-label="Site">
+                <a href="#pipeline">Pipeline</a>
+                <a href="#proof">Proof</a>
+                <a href="#why">Why Lattice</a>
+            </nav>
+            <a class="button button-ghost button-small nav-cta" href="#workspace">Open workspace</a>
+        </div>
+    </header>
+
+    <main id="top" data-product-contract="brief-to-explicit-outcome-to-available-geometry-checks-and-artifacts">
+        <!-- The wireframe assembly is an interface illustration. Real run
+             measurements and geometry are loaded from the API below. -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-stage" id="hero-stage">
+                <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+                <div class="hero-act" data-act="1">
+                    <div class="hero-copy">
+                        <p class="eyebrow">Brief &rarr; explicit outcome &rarr; available geometry, checks, and artifacts</p>
+                        <h1 id="hero-title">CAD with explicit evidence.</h1>
+                        <p class="hero-lede">Submit a bounded part brief. Lattice reports what completed, exposes only the geometry and applicable measurements the API produced, and keeps partial, refusal, unsupported, timeout, and error outcomes visible.</p>
+                        <div class="hero-actions">
+                            <button id="demo-btn" class="button button-primary button-large js-action" type="button" aria-describedby="hero-boundary">Submit the bounded demo</button>
+                            <a id="view-workspace-btn" class="button button-ghost button-large" href="#workspace">Inspect the workspace</a>
+                        </div>
+                        <p class="hero-note" id="hero-boundary">The assembly backdrop is illustrative. Measurements, pass/fail status, artifacts, and package availability below come from the API.</p>
+                        <noscript><p class="noscript-notice">JavaScript is required to submit and reopen runs in this browser view. The workflow and output contract remain readable below.</p></noscript>
+                    </div>
+                    <div class="scroll-cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+                </div>
+
+                <div class="hero-act hero-act-side" data-act="2" aria-hidden="true">
+                    <div class="hero-panel">
+                        <p class="eyebrow">One owned lifecycle</p>
+                        <h2>Every result belongs to a generation.</h2>
+                        <ul class="hero-partlist">
+                            <li><b>Inputs</b><span>kind, SHA-256, and provenance recorded</span></li>
+                            <li><b>CAD</b><span>shown only when the run publishes registered geometry</span></li>
+                            <li><b>Evidence</b><span>applicable checks retain measurements and artifact identity</span></li>
+                            <li><b>Package</b><span>availability follows the exact server generation</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="hero-act hero-act-side" data-act="3" aria-hidden="true">
+                    <div class="hero-panel">
+                        <p class="eyebrow">Fail-closed by design</p>
+                        <div class="hero-proof">
+                            <strong>OUTCOME FIRST</strong>
+                            <span>Assembly interference appears only when the run produced that check. Missing, warning, failed, partial, and refused results remain distinct.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="page-body">
+            <!-- quiet claims strip -->
+            <section class="claims reveal" aria-label="Current browser contract">
+                <div class="claim">
+                    <strong>Generation-bound</strong>
+                    <span>outputs and status stay attached to the exact run generation that produced them.</span>
+                </div>
+                <div class="claim">
+                    <strong>SHA-256</strong>
+                    <span>registered inputs and served artifacts are checked against their recorded identities.</span>
+                </div>
+                <div class="claim">
+                    <strong>Outcome-aware</strong>
+                    <span>the browser reads pass, partial, refusal, missing, warning, and error facts from the API.</span>
+                </div>
+            </section>
+
+            <!-- pipeline -->
+            <section id="pipeline" class="pipeline reveal" aria-labelledby="pipeline-title">
+                <div class="section-head">
+                    <p class="eyebrow">How it works</p>
+                    <h2 id="pipeline-title">Four stages. Each records an explicit outcome.</h2>
+                </div>
+                <ol class="pipeline-steps">
+                    <li>
+                        <span aria-hidden="true">01</span>
+                        <strong>Design brief</strong>
+                        <p>Plain-English intent plus structured parameters become canonical state. Engineering facts enter here &mdash; never inferred from labels or filenames.</p>
+                    </li>
+                    <li>
+                        <span aria-hidden="true">02</span>
+                        <strong>Executable CAD</strong>
+                        <p>For admitted bounded flows, the server runs CAD code through the execution boundary. A completed request may still produce no geometry.</p>
+                    </li>
+                    <li>
+                        <span aria-hidden="true">03</span>
+                        <strong>Recorded software checks</strong>
+                        <p>Applicable implemented checks may measure executed geometry. Unimplemented, skipped, or missing checks remain explicit; these are not physical measurements.</p>
+                    </li>
+                    <li>
+                        <span aria-hidden="true">04</span>
+                        <strong>Reproducible package</strong>
+                        <p>When the package projection is available, it serves the registered bundle for that generation. Package presence is not physical approval.</p>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- render vs measured -->
+            <section id="proof" class="proof reveal" aria-labelledby="proof-title">
+                <div class="section-head">
+                    <p class="eyebrow">Illustration vs. scoped API evidence</p>
+                    <h2 id="proof-title">A render is illustrative.<br>A recorded measurement has a defined scope.</h2>
+                    <p class="section-lede">Applicable implemented checks can measure executed geometry and attach those software facts to the exact run. Drag to compare the two presentation modes.</p>
+                </div>
+
+                <div class="compare" id="compare-widget">
+                    <figure class="compare-pane compare-under" aria-hidden="true">
+                        <svg viewBox="0 0 960 420" preserveAspectRatio="xMidYMid slice" role="img">
+                            <defs>
+                                <pattern id="cmpGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+                                    <path d="M24 0H0V24" fill="none" stroke="rgba(236,236,238,0.05)" stroke-width="1"/>
+                                </pattern>
+                            </defs>
+                            <rect width="960" height="420" fill="#0d0d0f"/>
+                            <rect width="960" height="420" fill="url(#cmpGrid)"/>
+                            <!-- measured enclosure: front view line work -->
+                            <g stroke="#d9d9de" stroke-width="1.5" fill="none">
+                                <rect x="330" y="120" width="300" height="180" rx="4"/>
+                                <line x1="330" y1="152" x2="630" y2="152"/>
+                                <g stroke-width="1.2">
+                                    <rect x="392" y="176" width="10" height="72"/>
+                                    <rect x="418" y="176" width="10" height="72"/>
+                                    <rect x="444" y="176" width="10" height="72"/>
+                                </g>
+                                <rect x="548" y="236" width="46" height="26" rx="10"/>
+                            </g>
+                            <g stroke="rgba(217,217,222,0.55)" stroke-width="1">
+                                <line x1="571" y1="241" x2="571" y2="257"/><line x1="563" y1="249" x2="579" y2="249"/>
+                            </g>
+                            <!-- dimension: width -->
+                            <g stroke="#63636b" stroke-width="1" fill="none">
+                                <line x1="330" y1="88" x2="630" y2="88"/>
+                                <line x1="330" y1="82" x2="330" y2="112"/>
+                                <line x1="630" y1="82" x2="630" y2="112"/>
+                                <path d="M338 84.5 330 88l8 3.5M622 84.5 630 88l-8 3.5"/>
+                            </g>
+                            <text x="556" y="80" text-anchor="middle" class="cmp-dim">60.00</text>
+                            <!-- dimension: height -->
+                            <g stroke="#63636b" stroke-width="1" fill="none">
+                                <line x1="672" y1="120" x2="672" y2="300"/>
+                                <line x1="640" y1="120" x2="678" y2="120"/>
+                                <line x1="640" y1="300" x2="678" y2="300"/>
+                                <path d="M668.5 128 672 120l3.5 8M668.5 292l3.5 8 3.5-8"/>
+                            </g>
+                            <text x="694" y="216" text-anchor="middle" class="cmp-dim" transform="rotate(90 694 216)">40.00</text>
+                            <!-- callouts -->
+                            <g stroke="#63636b" stroke-width="1" fill="none">
+                                <path d="M594 249h96l26-24h30"/>
+                            </g>
+                            <circle cx="594" cy="249" r="2.5" fill="#63636b"/>
+                            <text x="750" y="219" class="cmp-note">clearance 0.30 &mdash; PASS</text>
+                            <g stroke="#63636b" stroke-width="1" fill="none">
+                                <path d="M407 254v66l-40 22h-44"/>
+                            </g>
+                            <circle cx="407" cy="254" r="2.5" fill="#63636b"/>
+                            <text x="318" y="346" text-anchor="end" class="cmp-note">vent ligament 2.00 &mdash; PASS</text>
+                            <!-- readouts kept in the right half so they show at the default reveal -->
+                            <text x="560" y="382" class="cmp-readout">interference 0.000&#8201;mm&#179;</text>
+                            <text x="775" y="382" class="cmp-readout cmp-hash">sha256&#8201;9f2c&#8230;e41a</text>
+                            <rect x="560" y="30" width="72" height="24" rx="3" fill="rgba(76,195,138,0.13)"/>
+                            <text x="596" y="46.5" text-anchor="middle" class="cmp-pass">PASS</text>
+                            <text x="648" y="46.5" class="cmp-note">measured from executed geometry</text>
+                        </svg>
+                        <figcaption class="compare-tag compare-tag-right">Measured proof</figcaption>
+                    </figure>
+
+                    <figure class="compare-pane compare-over" aria-hidden="true">
+                        <svg viewBox="0 0 960 420" preserveAspectRatio="xMidYMid slice" role="img">
+                            <defs>
+                                <linearGradient id="cmpBody" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0" stop-color="#37373b"/>
+                                    <stop offset="0.55" stop-color="#232326"/>
+                                    <stop offset="1" stop-color="#141416"/>
+                                </linearGradient>
+                                <linearGradient id="cmpSheen" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0" stop-color="rgba(255,255,255,0.14)"/>
+                                    <stop offset="0.4" stop-color="rgba(255,255,255,0)"/>
+                                </linearGradient>
+                                <radialGradient id="cmpGlow" cx="0.5" cy="0.35" r="0.75">
+                                    <stop offset="0" stop-color="#161618"/>
+                                    <stop offset="1" stop-color="#0a0a0b"/>
+                                </radialGradient>
+                            </defs>
+                            <rect width="960" height="420" fill="url(#cmpGlow)"/>
+                            <!-- plausible glossy render: same silhouette, zero measurements -->
+                            <g>
+                                <rect x="330" y="120" width="300" height="180" rx="8" fill="url(#cmpBody)"/>
+                                <rect x="330" y="120" width="300" height="180" rx="8" fill="url(#cmpSheen)"/>
+                                <rect x="330" y="120" width="300" height="34" rx="8" fill="rgba(255,90,31,0.75)"/>
+                                <g fill="rgba(10,10,10,0.55)">
+                                    <rect x="392" y="176" width="10" height="72" rx="4"/>
+                                    <rect x="418" y="176" width="10" height="72" rx="4"/>
+                                    <rect x="444" y="176" width="10" height="72" rx="4"/>
+                                </g>
+                                <rect x="548" y="236" width="46" height="26" rx="12" fill="#0d0d0f"/>
+                                <ellipse cx="480" cy="332" rx="180" ry="14" fill="rgba(0,0,0,0.45)"/>
+                            </g>
+                            <text x="46" y="382" class="cmp-readout cmp-faint">no measurements &middot; no evidence &middot; judged by eye</text>
+                            <rect x="46" y="30" width="104" height="24" rx="3" fill="rgba(236,236,238,0.07)"/>
+                            <text x="98" y="46.5" text-anchor="middle" class="cmp-chip">AI RENDER</text>
+                            <text x="166" y="46.5" class="cmp-note">looks right</text>
+                        </svg>
+                        <figcaption class="compare-tag compare-tag-left">Plausible render</figcaption>
+                    </figure>
+
+                    <div class="compare-handle" aria-hidden="true"><span></span></div>
+                    <input type="range" id="compare-range" class="compare-range" min="0" max="100" value="50" step="1" aria-label="Compare an illustrative render with a scoped software measurement drawing">
+                </div>
+                <p class="compare-hint" aria-hidden="true">drag or use arrow keys</p>
+
+                <div class="proof-contrast">
+                    <article class="proof-card pass">
+                        <header><span class="proof-tag">PASS</span><span>when checks pass</span></header>
+                        <h3>Publish owned outputs</h3>
+                        <p>The workspace loads each available projection independently for the exact generation and keeps unavailable projections explicit.</p>
+                    </article>
+                    <article class="proof-card fail">
+                        <header><span class="proof-tag">FAIL</span><span>when checks fail</span></header>
+                        <h3>Keep the failure actionable</h3>
+                        <p>Measured evidence, missing projections, and failure messages stay visible without turning a terminal request into a successful design.</p>
+                    </article>
+                </div>
+                <p class="proof-foot">The browser does not infer certification, manufacturing readiness, or physical safety. Validate outputs for the intended use.</p>
+            </section>
+
+            <!-- why -->
+            <section id="why" class="why reveal" aria-labelledby="why-title">
+                <div class="section-head">
+                    <p class="eyebrow">Why Lattice</p>
+                    <h2 id="why-title">Plausible is not proven.</h2>
+                </div>
+                <div class="why-grid">
+                    <div class="why-item">
+                        <b>Render and measurement stay separate.</b>
+                        <p>Illustrative presentation is labeled. Applicable check results come from executed geometry and retain their generation and artifact context.</p>
+                    </div>
+                    <div class="why-item">
+                        <b>Fail-closed, not fail-silent.</b>
+                        <p>A failing, warning, skipped, or unavailable check remains visible and attached to its generation instead of being converted into a pass.</p>
+                    </div>
+                    <div class="why-item">
+                        <b>Reproducible, not regenerate-and-hope.</b>
+                        <p>Durable projections retain generation identity, and registered artifact bytes are rechecked before the API serves them.</p>
+                    </div>
+                </div>
+                <div class="why-cta">
+                    <a class="button button-primary" href="#workspace">Inspect an API-backed run</a>
+                    <span>Illustrative presentation remains labeled; run facts come from the API.</span>
+                </div>
+            </section>
+
+            <!-- ============ live product workspace ============ -->
+            <section id="workspace" class="workspace-shell" aria-labelledby="workspace-title">
+                <div class="workspace-header">
+                    <div>
+                        <p class="eyebrow">Live product workspace</p>
+                        <h2 id="workspace-title">Design, inspect, iterate.</h2>
+                    </div>
+                    <p>Every output below is pinned to the generation named by the server.</p>
+                </div>
+
+                <nav class="tabs" aria-label="Run outputs" role="tablist">
+                    <button class="tab-btn active" data-tab="run" type="button" role="tab" aria-controls="tab-run" aria-selected="true">Workspace</button>
+                    <button class="tab-btn" data-tab="3d" type="button" role="tab" aria-controls="tab-3d" aria-selected="false">Geometry</button>
+                    <button class="tab-btn" data-tab="report" type="button" role="tab" aria-controls="tab-report" aria-selected="false">Report</button>
+                    <button class="tab-btn" data-tab="bom" type="button" role="tab" aria-controls="tab-bom" aria-selected="false">BOM</button>
+                </nav>
+
+                <section id="tab-run" class="tab-content" role="tabpanel" aria-hidden="false">
+                    <div class="workspace-grid">
+                        <section class="panel controls" aria-labelledby="new-design-heading">
+                            <div class="panel-heading">
+                                <h3 id="new-design-heading">Canonical input</h3>
+                                <span class="panel-kicker">source of intent</span>
+                            </div>
+                            <form id="brief-form">
+                                <div class="form-group">
+                                    <label for="product-family">Product family</label>
+                                    <select id="product-family" required>
+                                        <option value="electronics_enclosure">Electronics enclosure</option>
+                                        <option value="adapter_plate">Adapter plate</option>
+                                    </select>
+                                    <small class="note">The selected family is persisted in canonical state and routed by the server.</small>
+                                </div>
+                                <div class="form-group">
+                                    <label for="brief-text">Design brief</label>
+                                    <textarea id="brief-text" rows="3" required>Raspberry Pi 5 enclosure — request accessible ports, a 40-pin GPIO opening, board standoffs, and measured opening checks where supported.</textarea>
+                                </div>
+                                <details id="params-disclosure" class="disclosure" open>
+                                    <summary>Structured parameters <span>JSON &middot; canonical facts</span></summary>
+                                    <div class="disclosure-body">
+                                        <div class="form-group">
+                                            <label class="visually-hidden" for="brief-params">Structured parameters (JSON)</label>
+                                            <textarea id="brief-params" rows="12" spellcheck="false"></textarea>
+                                            <small class="note">Engineering facts enter canonical state here; the browser never recovers them from labels or filenames.</small>
+                                        </div>
+                                    </div>
+                                </details>
+                                <details class="disclosure">
+                                    <summary>Supporting input artifacts <span>optional &middot; SHA-256 recorded</span></summary>
+                                    <div class="disclosure-body">
+                                        <div class="form-group">
+                                            <label for="input-artifacts">Files</label>
+                                            <input id="input-artifacts" type="file" accept=".csv,.step,.stp,.pdf,.txt,.md,.json" multiple>
+                                            <small class="note">Up to 8 files, 5 MiB each. Each .csv is stored as <code>board_outline</code>, .step/.stp as <code>reference_step</code>, and .pdf/.txt/.md/.json as <code>supporting_document</code>. Other suffixes are rejected before submission.</small>
+                                        </div>
+                                        <div class="form-group">
+                                            <label for="artifact-provenance">Shared provenance <span>JSON</span></label>
+                                            <textarea id="artifact-provenance" rows="3" spellcheck="false">{"source":"user","revision":"A"}</textarea>
+                                        </div>
+                                        <label class="confirmation"><input id="reference-approval" type="checkbox"> I approve the attached STEP as the PCB reference body, bound to the canonical PCB origin, frame, and mounting interface.</label>
+                                        <small class="note">Required only when one STEP reference is attached. One approved PCB reference per enclosure run.</small>
+                                        <ul id="selected-files" class="compact-list"><li>No files selected.</li></ul>
+                                    </div>
+                                </details>
+                                <div class="form-actions">
+                                    <button id="autofill-btn" class="button button-ghost js-action" type="button">Autofill parameters</button>
+                                    <button id="run-btn" class="button button-primary js-action" type="submit">Execute design brief</button>
+                                </div>
+                            </form>
+                        </section>
+
+                        <section class="panel recent-runs" aria-labelledby="recent-heading">
+                            <div class="panel-heading">
+                                <h3 id="recent-heading">Persisted runs</h3>
+                                <button id="refresh-runs" type="button" class="button button-ghost button-small js-action">Refresh</button>
+                            </div>
+                            <p class="panel-intro">Reopen exact generations after an API restart. Success and failure remain separate.</p>
+                            <ul id="recent-runs-list" class="run-list" aria-live="polite"><li class="skeleton-row">JavaScript connects this view to the run store.</li></ul>
+                        </section>
+                    </div>
+
+                    <section id="status-section" class="panel status-panel hidden" aria-live="polite">
+                        <div class="status-heading">
+                            <div>
+                                <p class="eyebrow">Run lifecycle</p>
+                                <h2><span id="status-text">Not started</span></h2>
+                            </div>
+                            <span id="passed-badge" class="badge hidden"></span>
+                        </div>
+                        <div id="error-message" class="hidden error" role="alert"></div>
+
+                        <ol id="pipeline-state" class="pipeline-state" aria-label="Execution stages">
+                            <li data-stage="CREATED"><span>01</span>Brief</li>
+                            <li data-stage="ASSEMBLY_PLANNED"><span>02</span>Plan</li>
+                            <li data-stage="CAD_EXECUTED"><span>03</span>CAD</li>
+                            <li data-stage="VALIDATED"><span>04</span>Measure</li>
+                            <li data-stage="PACKAGED"><span>05</span>Package</li>
+                        </ol>
+
+                        <dl id="run-meta" class="meta-grid">
+                            <div><dt>Run</dt><dd id="run-id">&mdash;</dd></div>
+                            <div><dt>Generation</dt><dd id="generation-id">&mdash;</dd></div>
+                            <div><dt>Parent run</dt><dd id="parent-run-id">&mdash;</dd></div>
+                            <div><dt>Parent generation</dt><dd id="parent-generation-id">&mdash;</dd></div>
+                        </dl>
+
+                        <div id="run-results" class="hidden result-stack">
+                            <div class="summary-grid">
+                                <article><span>Lifecycle state</span><pre id="state-pre"></pre></article>
+                                <article><span>Checks summary</span><pre id="checks-pre"></pre></article>
+                            </div>
+
+                            <section id="evidence-section" class="result-section hidden">
+                                <div class="result-heading"><div><p class="eyebrow">Software evidence</p><h3>Requirements evidence</h3></div><span class="result-kicker">measured from executed geometry where implemented</span></div>
+                                <div class="table-shell"><table id="evidence-table"><thead><tr><th>Requirement</th><th>Status</th><th>Measured evidence</th></tr></thead><tbody></tbody></table></div>
+                            </section>
+
+                            <section id="failures-section" class="result-section hidden">
+                                <div class="result-heading"><div><p class="eyebrow danger-text">Hard stop</p><h3>Actionable failures</h3></div></div>
+                                <div class="table-shell"><table id="failures-table"><thead><tr><th>Check</th><th>Actionable message</th></tr></thead><tbody></tbody></table></div>
+                            </section>
+
+                            <section id="lineage-section" class="result-section hidden">
+                                <div class="result-heading"><div><p class="eyebrow">Immutable history</p><h3>Iteration lineage</h3></div></div>
+                                <pre id="lineage-pre"></pre>
+                            </section>
+
+                            <section class="result-section">
+                                <div class="result-heading"><div><p class="eyebrow">Upload ledger</p><h3>Input provenance</h3></div></div>
+                                <div class="table-shell"><table id="inputs-table"><thead><tr><th>Input</th><th>Kind</th><th>SHA-256</th><th>Provenance</th></tr></thead><tbody id="inputs-table-body"><tr><td colspan="4">No inputs.</td></tr></tbody></table></div>
+                            </section>
+
+                            <section id="parts-section" class="result-section hidden">
+                                <div class="result-heading"><div><p class="eyebrow">Make / buy / provide</p><h3>Parts &amp; materials</h3></div></div>
+                                <div class="table-shell"><table id="parts-table"><thead><tr><th>Part</th><th>Type</th><th>Qty</th><th>Details</th></tr></thead><tbody></tbody></table></div>
+                            </section>
+
+                            <section class="result-section artifact-section">
+                                <div class="result-heading">
+                                    <div><p class="eyebrow">Reproducible output</p><h3>Artifacts &amp; package</h3></div>
+                                    <a id="package-btn" class="button button-primary hidden" href="#" download>Download package.zip</a>
+                                </div>
+                                <ul id="artifacts-list" class="artifact-list"><li>No artifacts loaded.</li></ul>
+                            </section>
+
+                            <section class="iterate-section hidden" id="iterate-section">
+                                <div class="result-heading"><div><p class="eyebrow">Bounded change</p><h3>Iterate from this exact generation</h3></div><code id="iterate-generation">&mdash;</code></div>
+                                <p class="panel-intro">The selected parent remains immutable. The server owns lineage, invalidation, and child outputs.</p>
+                                <div class="form-group">
+                                    <label for="edit-target">Editable parameter from pinned state</label>
+                                    <select id="edit-target"><option value="">Loading edit targets&hellip;</option></select>
+                                </div>
+                                <div class="iterate-inputs">
+                                    <label>Entity ID<input type="text" id="iter-entity" readonly></label>
+                                    <label>Field path<input type="text" id="iter-field" readonly></label>
+                                    <label>New JSON value<input type="text" id="iter-value" placeholder="2.4"></label>
+                                </div>
+                                <label class="confirmation"><input id="confirm-iteration" type="checkbox"> Create a new child generation from the pinned parent shown above.</label>
+                                <button id="iterate-btn" class="button button-primary" type="button">Create child generation</button>
+                                <div id="iterate-error" class="error hidden" role="alert"></div>
+                            </section>
+                        </div>
+                    </section>
+                </section>
+
+                <section id="tab-3d" class="tab-content hidden" role="tabpanel" aria-hidden="true">
+                    <div class="output-toolbar"><div><p class="eyebrow">Executed geometry</p><h3>Assembly scene</h3></div><p id="scene-owner" class="output-owner">No current run output loaded.</p></div>
+                    <div id="scene-controls" class="scene-controls">
+                        <div class="view-presets" role="group" aria-label="Standard views">
+                            <button type="button" class="view-btn" data-view="iso">Iso</button>
+                            <button type="button" class="view-btn" data-view="front">Front</button>
+                            <button type="button" class="view-btn" data-view="top">Top</button>
+                            <button type="button" class="view-btn" data-view="right">Right</button>
+                        </div>
+                        <label for="explode-range">Explode</label>
+                        <input id="explode-range" type="range" min="0" max="120" value="62" step="1" aria-label="Explode the assembly">
+                        <span id="explode-readout" class="scene-readout">0.62&times;</span>
+                        <label class="scene-toggle"><input id="detailed-pcb" type="checkbox"> Detailed render</label>
+                        <span id="illustrative-render-warning" class="scene-truth-warning hidden" role="status" aria-live="polite">Illustrative render &mdash; not measured geometry</span>
+                        <span class="scene-hint">drag to orbit &middot; wheel to zoom &middot; right-drag to pan</span>
+                    </div>
+                    <div id="canvas-container"><div class="empty-output"><span>03</span><p>Run or reopen a successful generation to inspect its real STL scene.</p></div></div>
+                </section>
+
+                <section id="tab-report" class="tab-content hidden" role="tabpanel" aria-hidden="true">
+                    <div class="output-toolbar"><div><p class="eyebrow">Validation record</p><h3>Engineering report</h3></div><p id="report-owner" class="output-owner">No current run output loaded.</p></div>
+                    <article id="report-content" class="document-surface">No report loaded.</article>
+                </section>
+
+                <section id="tab-bom" class="tab-content hidden" role="tabpanel" aria-hidden="true">
+                    <div class="output-toolbar"><div><p class="eyebrow">Material plan</p><h3>Bill of materials</h3></div><p id="bom-owner" class="output-owner">No current run output loaded.</p></div>
+                    <div id="bom-content" class="document-surface">No BOM loaded.</div>
+                </section>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span>Lattice</span>
+                <p>Server-owned evidence, not structural certification. Verify outputs before physical use.</p>
+            </div>
+            <a class="button button-ghost button-small" href="#workspace">Open the workspace</a>
+        </div>
+    </footer>
+</body>
+</html>

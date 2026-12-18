@@ -1,0 +1,42 @@
+{
+  "schema_version": "lattice.assembly-bench/1",
+  "requests_measured": 1,
+  "requests_not_attempted": 0,
+  "parts_total": 5,
+  "parts_published": 3,
+  "parts_geometry_verified": 4,
+  "assemblies_interference_verified": 1,
+  "published_rate": 0.6,
+  "geometry_rate": 0.8,
+  "by_domain": {
+    "enclosure": {
+      "parts": 5,
+      "published": 3,
+      "geometry": 4
+    }
+  },
+  "total_cost_usd": 0.1858,
+  "results": [
+    {
+      "name": "enclosure",
+      "domain": "enclosure",
+      "status": "measured",
+      "part_nodes": 5,
+      "parts_published": 3,
+      "parts_geometry_verified": 4,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.1858,
+      "seconds": 465.4,
+      "refusals": [
+        {
+          "part": "Front Panel",
+          "detail": "generated-CAD execution failed with VerificationContractError: artifact technical viewport capture failed"
+        },
+        {
+          "part": "PEM Clinch Nut",
+          "detail": "generated CAD did not pass visual verification: feature:whole_artifact:fail; feature:requested-01-flanged:fail"
+        }
+      ]
+    }
+  ]
+}

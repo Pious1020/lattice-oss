@@ -1,0 +1,29 @@
+[project]
+name = "lattice-design-planner"
+version = "0.1.0"
+license = "Apache-2.0"
+description = "Structured LLM planning from product briefs into canonical Lattice design state."
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "lattice-design-state",
+    "lattice-generation-loop",
+    "lattice-model-router",
+    "lattice-recipe-library",
+    "pydantic>=2.7",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["design_planner"]
+
+[tool.uv.sources]
+lattice-design-state = { workspace = true }
+lattice-generation-loop = { workspace = true }
+lattice-model-router = { workspace = true }
+lattice-recipe-library = { workspace = true }
+
+[tool.lattice.package]
+publish = false

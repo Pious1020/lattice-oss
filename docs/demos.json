@@ -1,0 +1,27 @@
+[
+  {
+    "request": "Design a dual-axis sensor gimbal mounting plate that interfaces a FLIR Boson camera with a DJI Matrice 300 gimbal connector, ensuring center of gravity aligns within 2mm of the rotation axes and including routing channels for a micro-HDMI cable.",
+    "job_class": "MultiAxisGimbalInterface",
+    "wow_factor": "Auto-aligns CG by dynamically offsetting counterweight structures and checks wire clearance constraints during gimbal rotation limits."
+  },
+  {
+    "request": "Create a high-reduction planetary gearbox stage (5:1) with module 1.0 gears, housing a Sun gear mounted on a NEMA 23 stepper shaft and an outer ring gear integrated directly into the structural housing to minimize part count.",
+    "job_class": "IntegratedTransmission",
+    "wow_factor": "Synthesizes ring gear tooth profile directly into the housing CAD wall, verifying gear mesh clearance and contact ratio constraints automatically."
+  },
+  {
+    "request": "Generate a linear gantry carriage block for 2020 V-slot aluminum extrusions with four polycarbonate wheels, integrated tension adjustment cam screws, and dual mechanical limit switch mounts.",
+    "job_class": "LinearMotionCarriage",
+    "wow_factor": "Generates eccentric adjustment mechanics automatically and validates load path rigidity under acceleration forces."
+  },
+  {
+    "request": "Design a quadcopter arm mount matching a 16mm carbon fiber tube with integrated wire routing holes, a recessed cavity for a 40A ESC, and motor mounting holes for a 2212 brushless motor.",
+    "job_class": "UAVStructuralComponent",
+    "wow_factor": "Analyzes thermal dissipation paths for the ESC and runs wall thickness checks on the 3D-printable mounting tabs."
+  },
+  {
+    "request": "Create a rigid right-angle adapter bracket to mount a Thorlabs KM100 mirror mount onto a standard 1.5-inch optical rail carriage, ensuring optical axis height is exactly 75mm above the rail top.",
+    "job_class": "OpticalOptomechanicalAdapter",
+    "wow_factor": "Enforces alignment tolerances by automatically inserting locating pins and run-out checks."
+  }
+]

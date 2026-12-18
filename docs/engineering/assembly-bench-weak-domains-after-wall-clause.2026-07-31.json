@@ -1,0 +1,50 @@
+{
+  "schema_version": "lattice.assembly-bench/1",
+  "requests_measured": 2,
+  "requests_not_attempted": 0,
+  "parts_total": 14,
+  "parts_published": 14,
+  "parts_geometry_verified": 14,
+  "assemblies_interference_verified": 2,
+  "published_rate": 1.0,
+  "geometry_rate": 1.0,
+  "by_domain": {
+    "power transmission": {
+      "parts": 9,
+      "published": 9,
+      "geometry": 9
+    },
+    "turbomachinery": {
+      "parts": 5,
+      "published": 5,
+      "geometry": 5
+    }
+  },
+  "total_cost_usd": 0.9008,
+  "results": [
+    {
+      "name": "gearbox",
+      "domain": "power transmission",
+      "status": "measured",
+      "part_nodes": 9,
+      "parts_published": 9,
+      "parts_geometry_verified": 9,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.6304,
+      "seconds": 725.0,
+      "refusals": []
+    },
+    {
+      "name": "turbine",
+      "domain": "turbomachinery",
+      "status": "measured",
+      "part_nodes": 5,
+      "parts_published": 5,
+      "parts_geometry_verified": 5,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.2704,
+      "seconds": 363.7,
+      "refusals": []
+    }
+  ]
+}

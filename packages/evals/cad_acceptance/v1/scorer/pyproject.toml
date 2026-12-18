@@ -1,0 +1,25 @@
+[project]
+name = "lattice-cad-acceptance-scorer"
+version = "0.1.0"
+description = "Dependency-isolated, evidence-first CAD acceptance scorer"
+license = "Apache-2.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "cadquery-ocp==7.9.3.1.1",
+    "ezdxf==1.4.4",
+    "pypdf==6.14.2",
+]
+
+[project.scripts]
+cad-acceptance-score = "lattice_cad_acceptance_scorer.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/lattice_cad_acceptance_scorer"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"

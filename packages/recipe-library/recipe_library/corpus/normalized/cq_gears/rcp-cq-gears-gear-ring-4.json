@@ -1,0 +1,83 @@
+{
+  "canonical_admission_status": "quarantined",
+  "capability_tags": [
+    "additive",
+    "gear",
+    "gear_mesh",
+    "gear_ring",
+    "subtractive"
+  ],
+  "compatibility": {
+    "features": [
+      "gear",
+      "gear_ring"
+    ],
+    "interface_kinds": [
+      "gear_mesh"
+    ],
+    "part_family": "gear",
+    "processes": [
+      "additive",
+      "subtractive"
+    ]
+  },
+  "display_name": "cq_gears ring gear variant 4",
+  "license_spdx": "Apache-2.0",
+  "normalized_sha256": "cefa1166e35eb8d9fb523375cc45b44b552223010a6d4568c3ab1c24946d06ad",
+  "parameter_extraction": {
+    "bounds": "conservative finite adapter bounds",
+    "defaults": "adapter-mapped literals emitted as params.get defaults",
+    "display_or_export_calls_removed": 0,
+    "marker": "class RingGear",
+    "numeric_literals_seen": 119,
+    "top_level_assignments_seen": 0
+  },
+  "parameters": [
+    {
+      "default": 5.0,
+      "key": "bore_diameter_mm",
+      "kind": "number",
+      "maximum": 40.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 1.75,
+      "key": "module_mm",
+      "kind": "number",
+      "maximum": 5.0,
+      "minimum": 0.25,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 6.0,
+      "key": "thickness_mm",
+      "kind": "number",
+      "maximum": 30.0,
+      "minimum": 1.0,
+      "required": false,
+      "unit": "mm"
+    },
+    {
+      "default": 36,
+      "key": "tooth_count",
+      "kind": "integer",
+      "maximum": 120,
+      "minimum": 8,
+      "required": false
+    }
+  ],
+  "raw_path": "cq_gears/ring_gear.py",
+  "raw_sha256": "fda193e3639201ca4fb3832595945332b84e5aa5295b5465e79bf55b5c469573",
+  "recipe_id": "rcp-cq-gears-gear-ring-4",
+  "retrieval_date": "2026-07-14",
+  "source_name": "cq_gears",
+  "static_admission": {
+    "source_policy": "untrusted_recipe",
+    "status": "policy_validated"
+  },
+  "upstream_commit": "e73874cf17a25447a99b1e7c22a4d5af38560e9c",
+  "upstream_url": "https://github.com/meadiode/cq_gears"
+}

@@ -1,0 +1,37 @@
+{
+  "key": "nema17-v1",
+  "name": "NEMA17 Stepper Motor",
+  "kind": "reference",
+  "bbox_mm": [42.3, 42.3, 48.0],
+  "mass_g": 350.0,
+  "datasheet_url": "",
+  "interfaces": [
+    {
+      "name": "face-holes",
+      "kind": "hole_pattern",
+      "spec": {
+        "pattern": "rect",
+        "nx": 2,
+        "ny": 2,
+        "dx_mm": 31.0,
+        "dy_mm": 31.0,
+        "hole_dia_mm": 3.2,
+        "depth_mm": 4.5,
+        "origin_in_frame": [0.0, 0.0, 0.0],
+        "normal": [0.0, 0.0, -1.0]
+      },
+      "mates_with_kinds": ["hole_pattern", "boss_pattern"]
+    },
+    {
+      "name": "pilot-boss",
+      "kind": "boss_pattern",
+      "spec": {
+        "hole_dia_mm": 22.0,
+        "depth_mm": 2.0,
+        "origin_in_frame": [0.0, 0.0, 0.0],
+        "normal": [0.0, 0.0, 1.0]
+      },
+      "mates_with_kinds": ["hole_pattern"]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "command": "uv run --with pytest --package lattice-cad-runner pytest -q -o addopts='' --confcutdir=packages/cad-runner packages/cad-runner/tests/test_containment.py -k 'darwin_generated_capability_requires_the_exact_launch_probe or generated_cad_probe_cache_reset_retries_transient_profile_failure or exact_darwin_generated_probe_uses_two_phase_budget_and_bounded_logging'",
+  "cwd": ".",
+  "evidence_id": "local.cad-runner.0f1dcc64",
+  "exit_code": 0,
+  "independence": "author-controlled local execution; not independent review or remote CI",
+  "input_hashes": {
+    "pyproject.toml": "fc7b65253a81cc42ef79c6f055fe754fcc381f67a2cebd1c7abac51e0db8e61f",
+    "uv.lock": "23669aa82d8ea2bd1770f25b01db2d7ec3562fbac54b885c3fc4d33432c0ea40"
+  },
+  "platform": "Darwin 25.5.0 arm64",
+  "recorded_at": "2026-07-26T21:29:12Z",
+  "result": "3 passed, 187 deselected in 7.20s",
+  "schema_version": "1.0.0",
+  "source_commit": "0f1dcc64ee05af82ff1b9ebd9ae9485cf8894bcd",
+  "source_tree": "ab0cc3b3316e186c730be96d0bb93c412c9b693c",
+  "toolchain": {
+    "pytest": "9.1.1",
+    "python": "3.12.12",
+    "uv": "0.10.2"
+  },
+  "validated_changes": [
+    "Darwin generated-CAD profile cache reset",
+    "transient false probe recovery through the public cached wrapper"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "process": "FDM",
+  "min_wall_mm": 1.6,
+  "min_hole_dia_mm": 2.0,
+  "max_overhang_deg": 45.0,
+  "min_internal_radius_mm": 0.0,
+  "min_feature_mm": 0.4,
+  "notes": "Fused Deposition Modeling standard rules"
+}

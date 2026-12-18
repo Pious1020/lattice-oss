@@ -1,0 +1,23 @@
+[
+  {
+    "id": "claude-haiku-4-5",
+    "tier": "cheap",
+    "input_per_mtok": 1.0,
+    "output_per_mtok": 5.0,
+    "context_window": 200000
+  },
+  {
+    "id": "claude-sonnet-5",
+    "tier": "mid",
+    "input_per_mtok": 3.0,
+    "output_per_mtok": 15.0,
+    "context_window": 200000
+  },
+  {
+    "id": "claude-fable-5",
+    "tier": "strong",
+    "input_per_mtok": 15.0,
+    "output_per_mtok": 75.0,
+    "context_window": 200000
+  }
+]

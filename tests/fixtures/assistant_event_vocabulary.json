@@ -1,0 +1,25 @@
+{
+  "protocol_version": 1,
+  "native_allowlist": [
+    "accepted",
+    "clarification_required",
+    "clarification_submitted",
+    "planning",
+    "tool_started",
+    "tool_progress",
+    "tool_finished",
+    "search_started",
+    "search_progress",
+    "search_result",
+    "search_error",
+    "citation",
+    "generation_started",
+    "artifact_ready",
+    "validation",
+    "turn_status",
+    "completed",
+    "canceled",
+    "failed"
+  ],
+  "server_only": {}
+}

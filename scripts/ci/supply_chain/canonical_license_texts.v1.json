@@ -1,0 +1,47 @@
+{
+  "licenses": {
+    "Apache-2.0": {
+      "member": "Apache-2.0",
+      "path": "packages/recipe-library/recipe_library/corpus/raw/build123d/LICENSE",
+      "provenance": {
+        "commit": "72cecc0f8950507e6cf4d150b0413ca4c7561d6d",
+        "kind": "repository-license-slice",
+        "repository": "https://github.com/gumyr/build123d"
+      },
+      "source_sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "start_marker": "Apache License",
+      "text_sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a"
+    },
+    "CC0-1.0": {
+      "member": "CC0-1.0",
+      "path": "scripts/ci/supply_chain/spdx_cc0_1_0_license.txt",
+      "provenance": {
+        "git_commit": "c4a7237ec8f4654e867546f9f409749300f1bf4c",
+        "kind": "spdx-license-list-data-text",
+        "repository": "https://github.com/spdx/license-list-data",
+        "upstream_raw_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+        "version": "3.28.0"
+      },
+      "source_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "start_marker": "Creative Commons Legal Code",
+      "text_sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "MIT": {
+      "member": "MIT",
+      "path": "scripts/ci/supply_chain/spdx_mit_license.txt",
+      "provenance": {
+        "crate": "spdx",
+        "crate_sha256": "a8da593e30beb790fc9424502eb898320b44e5eb30367dbda1c1edde8e2f32d7",
+        "git_commit": "3272c98e8921771990a0a71040e1440aecd5063b",
+        "kind": "spdx-crate-license-text",
+        "repository": "https://github.com/EmbarkStudios/spdx",
+        "upstream_raw_sha256": "f67a5d7b294e9b0d112b57fc28b8d1f38adbcfae2d1441269757d1b1f0f247c5",
+        "version": "0.13.4"
+      },
+      "source_sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5",
+      "start_marker": "MIT License",
+      "text_sha256": "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    }
+  },
+  "schema_version": 1
+}

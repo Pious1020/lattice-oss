@@ -1,0 +1,268 @@
+{
+  "schema_version": "lattice.assembly-bench/1",
+  "requests_measured": 10,
+  "requests_not_attempted": 0,
+  "parts_total": 88,
+  "parts_published": 67,
+  "parts_geometry_verified": 77,
+  "assemblies_interference_verified": 9,
+  "published_rate": 0.761,
+  "geometry_rate": 0.875,
+  "by_domain": {
+    "furniture": {
+      "parts": 12,
+      "published": 11,
+      "geometry": 11
+    },
+    "enclosure": {
+      "parts": 4,
+      "published": 1,
+      "geometry": 4
+    },
+    "fixture": {
+      "parts": 12,
+      "published": 11,
+      "geometry": 11
+    },
+    "power transmission": {
+      "parts": 16,
+      "published": 10,
+      "geometry": 11
+    },
+    "robotics": {
+      "parts": 16,
+      "published": 15,
+      "geometry": 16
+    },
+    "turbomachinery": {
+      "parts": 5,
+      "published": 3,
+      "geometry": 4
+    },
+    "fluid": {
+      "parts": 9,
+      "published": 7,
+      "geometry": 8
+    },
+    "engine": {
+      "parts": 14,
+      "published": 9,
+      "geometry": 12
+    }
+  },
+  "total_cost_usd": 4.2165,
+  "results": [
+    {
+      "name": "desk",
+      "domain": "furniture",
+      "status": "measured",
+      "part_nodes": 6,
+      "parts_published": 6,
+      "parts_geometry_verified": 6,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.2281,
+      "seconds": 369.9,
+      "refusals": []
+    },
+    {
+      "name": "bookshelf",
+      "domain": "furniture",
+      "status": "measured",
+      "part_nodes": 6,
+      "parts_published": 5,
+      "parts_geometry_verified": 5,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.1813,
+      "seconds": 288.0,
+      "refusals": [
+        {
+          "part": "Back panel",
+          "detail": "generated-CAD execution failed with VerificationContractError: artifact technical viewport capture failed"
+        }
+      ]
+    },
+    {
+      "name": "enclosure",
+      "domain": "enclosure",
+      "status": "measured",
+      "part_nodes": 4,
+      "parts_published": 1,
+      "parts_geometry_verified": 4,
+      "assembly_verification": "not_attempted",
+      "total_cost_usd": 0.0517,
+      "seconds": 283.5,
+      "refusals": [
+        {
+          "part": "Display Bezel",
+          "detail": "generated-CAD reached a truthful capability limit before publication: requirement requirement-ca23b02e2dbc76ac nominated hole_count: measured 0 against a minimum of 1; one or more declared claims had "
+        },
+        {
+          "part": "Removable Lid",
+          "detail": "generated CAD did not pass visual verification: feature:whole_artifact:fail; feature:requested-01-flanged:fail; feature:requested-01-lip:fail"
+        },
+        {
+          "part": "Front Panel with Display Cutout",
+          "detail": "generated CAD did not pass visual verification: feature:requested-01-cutout:fail; feature:requested-01-opening:fail"
+        }
+      ]
+    },
+    {
+      "name": "vise",
+      "domain": "fixture",
+      "status": "measured",
+      "part_nodes": 12,
+      "parts_published": 11,
+      "parts_geometry_verified": 11,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.8561,
+      "seconds": 711.1,
+      "refusals": [
+        {
+          "part": "Screw retaining collar",
+          "detail": "generated part did not pass deterministic generation checks: generated-CAD deterministic repair attempts exhausted after 3 repairable candidates; latest score=(1, 0.0)"
+        }
+      ]
+    },
+    {
+      "name": "gearbox",
+      "domain": "power transmission",
+      "status": "measured",
+      "part_nodes": 16,
+      "parts_published": 10,
+      "parts_geometry_verified": 11,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.5231,
+      "seconds": 919.4,
+      "refusals": [
+        {
+          "part": "Housing Fastener Hardware",
+          "detail": "generated part did not pass deterministic generation checks: generated-CAD deterministic repair attempts exhausted after 3 repairable candidates; latest score=(1, 0.0)"
+        },
+        {
+          "part": "Stage 2 Pinion Gear",
+          "detail": "generated part did not pass deterministic generation checks: generated-CAD deterministic repair attempts exhausted after 3 repairable candidates; latest score=(1, 0.0)"
+        },
+        {
+          "part": "Input Shaft Front Bearing",
+          "detail": "generated part did not pass deterministic generation checks: generated-CAD deterministic repair attempts exhausted after 3 repairable candidates; latest score=(1, 0.0)"
+        },
+        {
+          "part": "Intermediate Shaft Rear Bearing",
+          "detail": "generated-CAD reached a truthful capability limit before publication: requirement requirement-c8ca3675e61372a5 nominated scalar_measurements.largest_hole_diameter_mm: measured 30 against 52; one or mo"
+        },
+        {
+          "part": "Input Shaft Rear Bearing",
+          "detail": "generated part did not pass deterministic generation checks: generated-CAD deterministic repair attempts exhausted after 3 repairable candidates; latest score=(1, 0.0)"
+        },
+        {
+          "part": "Output Shaft Rear Bearing",
+          "detail": "generated part did not pass deterministic generation checks: contained CAD execution failed (exec_error/TypeError): Workplane.extrude() got an unexpected keyword argument 'centered'"
+        }
+      ]
+    },
+    {
+      "name": "robot-arm",
+      "domain": "robotics",
+      "status": "measured",
+      "part_nodes": 5,
+      "parts_published": 4,
+      "parts_geometry_verified": 5,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.2167,
+      "seconds": 332.8,
+      "refusals": [
+        {
+          "part": "Gripper Mount",
+          "detail": "generated-CAD reached a truthful capability limit before publication: requirement requirement-47c84509947d17f2 nominated hole_pattern.hole_diameter_mm and no measurement was produced; one or more decl"
+        }
+      ]
+    },
+    {
+      "name": "quadcopter",
+      "domain": "robotics",
+      "status": "measured",
+      "part_nodes": 11,
+      "parts_published": 11,
+      "parts_geometry_verified": 11,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 1.0783,
+      "seconds": 705.1,
+      "refusals": []
+    },
+    {
+      "name": "turbine",
+      "domain": "turbomachinery",
+      "status": "measured",
+      "part_nodes": 5,
+      "parts_published": 3,
+      "parts_geometry_verified": 4,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.1432,
+      "seconds": 368.3,
+      "refusals": [
+        {
+          "part": "Shroud ring",
+          "detail": "generated-CAD reached a truthful capability limit before publication: requirement requirement-4a7b5fef7cc826a8 nominated scalar_measurements.largest_hole_diameter_mm: measured 280 against 300; one or "
+        },
+        {
+          "part": "Turbine shaft",
+          "detail": "generated part did not pass deterministic generation checks: contained CAD execution failed (exec_error/Standard_Failure): BRep_API: command not done"
+        }
+      ]
+    },
+    {
+      "name": "pump",
+      "domain": "fluid",
+      "status": "measured",
+      "part_nodes": 9,
+      "parts_published": 7,
+      "parts_geometry_verified": 8,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.4376,
+      "seconds": 573.8,
+      "refusals": [
+        {
+          "part": "Volute casing",
+          "detail": "generated part did not pass deterministic generation checks: STL watertight verification failed: STL mesh is not closed: 32 edges lack an opposite mate"
+        },
+        {
+          "part": "Shaft mechanical seal",
+          "detail": "generated-CAD reached a truthful capability limit before publication: requirement requirement-4688a4b4ad187828 nominated scalar_measurements.largest_hole_diameter_mm: measured 35 against 30; material "
+        }
+      ]
+    },
+    {
+      "name": "four-stroke",
+      "domain": "engine",
+      "status": "measured",
+      "part_nodes": 14,
+      "parts_published": 9,
+      "parts_geometry_verified": 12,
+      "assembly_verification": "verified_correct",
+      "total_cost_usd": 0.5004,
+      "seconds": 793.3,
+      "refusals": [
+        {
+          "part": "Engine Crankcase",
+          "detail": "generated CAD did not pass visual verification: feature:requested-01-hollow:not_verifiable"
+        },
+        {
+          "part": "Engine Piston",
+          "detail": "generated CAD did not pass visual verification: feature:whole_artifact:fail; feature:requested-01-skirt:fail; feature:requested-01-boss:fail"
+        },
+        {
+          "part": "Main Crankshaft Journal Bearing",
+          "detail": "generated part did not pass deterministic generation checks: generated-CAD deterministic repair attempts exhausted after 3 repairable candidates; latest score=(1, 0.0)"
+        },
+        {
+          "part": "Engine Camshaft",
+          "detail": "generated CAD did not pass visual verification: feature:requested-01-boss:fail"
+        },
+        {
+          "part": "Intake Valve",
+          "detail": "generated part did not pass deterministic generation checks: generated-CAD deterministic repair attempts exhausted after 3 repairable candidates; latest score=(1, 0.0)"
+        }
+      ]
+    }
+  ]
+}
