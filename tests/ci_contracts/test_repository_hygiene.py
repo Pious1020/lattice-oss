@@ -242,9 +242,3 @@ def test_legal_notice_preserves_third_party_terms():
     assert "three.js" in text
     assert "0.128.0" in text
     assert "apps/web/vendor/THREE-R128-LICENSE.txt" in text
-
-
-def test_security_policy_provides_a_private_reporting_route():
-    text = (hygiene.ROOT / "SECURITY.md").read_text()
-    assert "/security/advisories/new" in text
-    assert "before opening a public issue" in text

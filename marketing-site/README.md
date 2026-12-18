@@ -44,29 +44,6 @@ npm run dev
 - Social cards use the real CAD Stage capture, and a minimal favicon is in
   place. Replace both when the final logo direction is chosen.
 
-## `/admin` — gated download page
-
-`/admin` is a login-gated page holding the macOS app download. It is a separate
-root in `src/admin/AdminGate.jsx`, picked in `src/main.jsx` by pathname (no
-router dependency); `vercel.json` rewrites `/admin` to `index.html` and marks it
-`noindex`.
-
-The check runs **server-side** in `api/admin-auth.js`, a Vercel serverless
-function. The credential is not in the client bundle: the browser posts
-username/password and gets the release URL back only on success. Configuration
-is documented in `.env.example` — username, a hex SHA-256 of the password (never
-plaintext), and the artifact URL. Each has a working default in the function, and
-a set-but-malformed value fails closed.
-
-**This gate only exists where the serverless function runs.** On Vercel it does.
-On a static-only host `/api/admin-auth` never answers, and the page says so
-rather than pretending to have verified anything — it does not fall back to a
-client-side check.
-
-**The macOS download is not live.** `LATTICE_MACOS_DOWNLOAD_URL` is unset, so the
-page shows an explicit "not published yet" state instead of a dead link. Set that
-env var to a signed, notarized artifact to turn the link on.
-
 ## Full build spec
 
 The complete master prompt this was built from (brand system, content-
